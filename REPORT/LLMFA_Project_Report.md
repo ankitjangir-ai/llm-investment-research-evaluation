@@ -1,4 +1,4 @@
-# LLMFA: LLM-based fundamental analysis of 50 Indian large-cap companies
+# LLM-based scoring of annual reports of 50 Indian large-cap companies, and a backtest of the picks
 
 **An evaluation of whether an LLM scoring pipeline over annual reports picks stocks that beat Nifty 50 and Nifty 500.**
 

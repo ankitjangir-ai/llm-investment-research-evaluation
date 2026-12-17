@@ -1,4 +1,4 @@
-# LLMFA: LLM-based fundamental analysis of 50 Indian large-cap companies
+# LLM-based scoring of annual reports of 50 Indian large-cap companies, and a backtest of the picks
 
 Does a score built by an LLM from annual reports pick stocks that beat Nifty 50 and Nifty 500? This repository holds the code, inputs, frozen universe and results of one such test.
 
