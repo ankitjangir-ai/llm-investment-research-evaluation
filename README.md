@@ -18,14 +18,15 @@ Cohorts: 2025 (entry 1 Oct 2025, 1 year) and 2023 (entry 3 Oct 2023, 3 years). E
 
 ## Headline result
 
-Ratio of the portfolio return to the index return (equal weight, buy and hold):
+Top 5 portfolio against the indexes (equal weight, buy and hold):
 
-| Window | Top 5 vs Nifty 50 | Top 5 vs Nifty 500 |
-|---|---:|---:|
-| Cohort 2025, 1 year | 1.24x | 1.17x |
-| Cohort 2023, 3 years | 4.1x | 2.3x |
+| Window | Top 5 | Nifty 50 | Nifty 500 |
+|---|---:|---:|---:|
+| Cohort 2025, 1 year | +11.6% | -9.7% | -4.7% |
+| Cohort 2023, 3 years | +60.8% | +14.8% | +26.7% |
 
-The 1-year figures are ratios of ending values, because both indexes fell.
+- **1 year:** both indexes fell while the top 5 rose, about 21 percentage points ahead of the Nifty 50 and 16 ahead of the Nifty 500. (As ratios of ending values this is 1.24x and 1.17x.)
+- **3 years:** the top 5 returned 4.1x the Nifty 50's return and 2.3x the Nifty 500's.
 
 **This is not evidence that the score picks winners.** The lowest-scored 5 did about as well, the rank correlation between score and later return is negative (-0.16 to -0.23, intervals include 0), and the 2023 result leans heavily on one stock (BEL). The live-news check added nothing reliable. Two cohorts and 50 companies are a small sample. Full results, baselines, robustness and all limitations are in [`REPORT/LLMFA_Project_Report.md`](REPORT/LLMFA_Project_Report.md).
 

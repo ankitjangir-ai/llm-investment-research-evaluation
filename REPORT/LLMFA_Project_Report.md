@@ -20,7 +20,7 @@ I built a pipeline that reads 395 annual reports of 50 Indian large-cap companie
 | Cohort 2025, 1-year peak (ceiling, not a return) | 5.3x | 6.3x | 3.6x | 4.2x |
 | Cohort 2023, 3 years | 4.1x | 2.3x | 2.0x | 1.1x |
 
-Figures for the 1-year window are ratios of ending values, because both indexes fell (see section 6.1).
+In the 1-year window both indexes fell (Nifty 50 -9.7%, Nifty 500 -4.7%) while the top 5 rose 11.6%, about 21 percentage points ahead of the Nifty 50 and 16 ahead of the Nifty 500. The top 3 fell 3.8%, less than both indexes. Because the index return was negative, the 1-year x figures are ratios of ending values, not ratios of returns (see section 6.1). In the 3-year window the top 5 returned +60.8% against +14.8% (Nifty 50) and +26.7% (Nifty 500).
 
 **What this does and does not show**
 
@@ -142,7 +142,7 @@ Index returns: cohort 2025, 1 year: Nifty 50 -9.7%, Nifty 500 -4.7% (both fell).
 | 2023, 3-year peak | Top 5 | +107.5% | 3.1x | 2.6x |
 | 2023, 3-year peak | Top 3 | +69.6% | 2.0x | 1.7x |
 
-`*` = the index return was below 5%, so the figure is the ratio of ending values (100 rupees in the portfolio vs 100 rupees in the index).
+`*` = the index return was below 5%, so the figure is the ratio of ending values (100 rupees in the portfolio vs 100 rupees in the index). In the 1-year window both indexes fell while the top 5 rose; in plain terms the top 5 was +11.6% against -9.7% (Nifty 50) and -4.7% (Nifty 500).
 
 **The picks (best score first):**
 
