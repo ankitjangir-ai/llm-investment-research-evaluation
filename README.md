@@ -90,4 +90,8 @@ The Colab notebooks install their own packages.
 
 ## License
 
-See `LICENSE`.
+See `LICENSE`. The MIT licence covers only the code, report and results written for this project.
+
+## Model licence
+
+The Llama 3.1 8B model weights are not included in this repository. They are used under the Llama 3.1 Community License (Meta). This project was built with Llama.
