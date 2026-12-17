@@ -1,0 +1,332 @@
+HOW TO READ
+- Every row removes ONE question (or chart) from the 29-item score, re-ranks all companies, and takes the new top 5.
+- 'top 5 return' = the equal-weight return of that top 5 (Rs 100 split in five). 'x Nifty' = times better than the index (return / index return; with * = ratio of ending values when the index return is under 5%).
+- 'change' = the top-5 return after removal minus the top-5 return of the full 29-item score (in percentage points). NEGATIVE = the question was helping the return; POSITIVE = it was hurting.
+- 'rank signal' = Spearman correlation between the score and the later return of ALL companies (+1 = best score earned most). 'change in rank signal' = after removal minus full, with a 95% bootstrap interval.
+- Five companies per portfolio make the top-5 return jumpy: one stock can move it by 10 points or more. The rank signal uses all companies and is steadier. An interval that includes 0 means no clear effect.
+
+===== REFERENCE: the scores that are being taken apart =====
+                               window                                 score top5_ret x_Nifty50 x_Nifty500 top3_ret    rho                                            top5
+cohort 2023, 3-year return at the end 29-item score (base of this ablation)   +73.0%      4.9x       2.7x   +82.7%  0.073                ABB, M&M, SIEMENS, DIVISLAB, TCS
+cohort 2023, 3-year return at the end            main Stage A score (FINAL)   +60.8%      4.1x       2.3x   +29.1% -0.161     MAXHEALTH, CIPLA, BRITANNIA, BEL, TATAPOWER
+             cohort 2023, 3-year PEAK 29-item score (base of this ablation)  +118.3%      3.4x       2.8x  +132.3% -0.108                ABB, M&M, SIEMENS, DIVISLAB, TCS
+             cohort 2023, 3-year PEAK            main Stage A score (FINAL)  +107.5%      3.1x       2.6x   +69.6% -0.233     MAXHEALTH, CIPLA, BRITANNIA, BEL, TATAPOWER
+cohort 2025, 1-year return at the end 29-item score (base of this ablation)    +5.9%    1.17x*     1.11x*   +11.7% -0.030 SIEMENS, BHARTIHEXA, ADANIPOWER, SUNPHARMA, M&M
+cohort 2025, 1-year return at the end            main Stage A score (FINAL)   +11.6%    1.24x*     1.17x*    -3.8% -0.172     BRITANNIA, HINDZINC, CIPLA, ABB, TORNTPHARM
+             cohort 2025, 1-year PEAK 29-item score (base of this ablation)   +28.8%      4.8x       5.6x   +37.0% -0.205 SIEMENS, BHARTIHEXA, ADANIPOWER, SUNPHARMA, M&M
+             cohort 2025, 1-year PEAK            main Stage A score (FINAL)   +32.0%      5.3x       6.3x   +21.6% -0.192     BRITANNIA, HINDZINC, CIPLA, ABB, TORNTPHARM
+
+
+===== COHORT 2023, 3-YEAR RETURN AT THE END | full 29-item score: top 5 +73.0% (4.9x Nifty 50, 2.7x Nifty 500), rank signal +0.07 =====
+DROP ONE QUESTION AT A TIME (sorted: the questions whose removal lowers the return most, i.e. the ones that help most, first)
+item                              topic top5 return x Nifty 50 x Nifty 500 change (pp) change in rank signal     95% interval                          enters / leaves the top 5
+ Q02    Profit growth vs revenue growth      +38.6%       2.6x        1.4x       -34.4                -0.035 [-0.110, +0.031]                                   +LTM / -DIVISLAB
+ Q22               Governance red flags      +51.9%       3.5x        1.9x       -21.1                -0.052 [-0.147, +0.022] +ADANIGREEN, LTM, PERSISTENT / -DIVISLAB, M&M, TCS
+ Q08                    Cash conversion      +60.8%       4.1x        2.3x       -12.2                -0.015 [-0.093, +0.062]                            +PERSISTENT / -DIVISLAB
+ Q01         Revenue growth consistency      +73.0%       4.9x        2.7x        +0.0                -0.005 [-0.058, +0.045]                                                   
+ Q04              Revenue concentration      +73.0%       4.9x        2.7x        +0.0                -0.021 [-0.068, +0.022]                                                   
+ Q05                            Margins      +73.0%       4.9x        2.7x        +0.0                -0.016 [-0.062, +0.021]                                                   
+ Q03                 Earnings stability      +73.0%       4.9x        2.7x        +0.0                -0.019 [-0.071, +0.023]                                                   
+  C2 Chart: profitability and capital e      +73.0%       4.9x        2.7x        +0.0                -0.012 [-0.052, +0.021]                                                   
+ Q10                               Debt      +73.0%       4.9x        2.7x        +0.0                -0.026 [-0.092, +0.026]                                                   
+ Q07 Profit quality (operations vs othe      +73.0%       4.9x        2.7x        +0.0                -0.001 [-0.043, +0.040]                                                   
+ Q12                          Liquidity      +73.0%       4.9x        2.7x        +0.0                -0.004 [-0.057, +0.057]                                                   
+ Q20                 Capital allocation      +73.0%       4.9x        2.7x        +0.0                +0.016 [-0.015, +0.063]                                                   
+ Q14       Latest year vs previous year      +73.0%       4.9x        2.7x        +0.0                +0.027 [-0.008, +0.073]                                                   
+ Q19     Valuation outlook: stress test      +73.0%       4.9x        2.7x        +0.0                +0.003 [-0.044, +0.052]                                                   
+  C4   Chart: debt and financial safety      +73.0%       4.9x        2.7x        +0.0                -0.008 [-0.061, +0.043]                                                   
+  C1   Chart: revenue and profit growth      +73.0%       4.9x        2.7x        +0.0                -0.005 [-0.061, +0.055]                                                   
+  C3 Chart: cash flow and earnings qual      +73.0%       4.9x        2.7x        +0.0                -0.004 [-0.072, +0.071]                                                   
+ Q13          Inventory and receivables      +73.0%       4.9x        2.7x        +0.0                +0.009 [-0.027, +0.050]                                                   
+  C6 Chart: latest year vs previous yea      +73.0%       4.9x        2.7x        +0.0                -0.013 [-0.074, +0.041]                                                   
+ Q11                  Interest coverage      +76.1%       5.1x        2.9x        +3.1                +0.007 [-0.033, +0.058]                                        +LTM / -TCS
+ Q21 Shareholder returns (EPS, dividend      +76.1%       5.1x        2.9x        +3.1                -0.011 [-0.055, +0.023]                                        +LTM / -TCS
+ Q06                       ROE and ROCE      +86.3%       5.8x        3.2x       +13.2                -0.009 [-0.074, +0.053]                                 +ADANIGREEN / -TCS
+ Q09                     Free cash flow      +98.2%       6.6x        3.7x       +25.2                -0.013 [-0.080, +0.054]                                 +PERSISTENT / -TCS
+  C5 Chart: working capital and liquidi      +98.2%       6.6x        3.7x       +25.2                +0.011 [-0.042, +0.058]                                 +PERSISTENT / -TCS
+
+EACH QUESTION ALONE (the score made of this one question only; sorted by rank signal)
+item                              topic  companies top5 return x Nifty 500 rank signal   95% interval best fifth lowest fifth
+ Q21 Shareholder returns (EPS, dividend         32      +52.8%        2.0x       +0.22 [-0.15, +0.54]     +49.7%       +29.4%
+ Q05                            Margins         43     +101.0%        3.8x       +0.22 [-0.07, +0.46]     +78.8%       +45.8%
+  C2 Chart: profitability and capital e         44      +94.7%        3.6x       +0.12 [-0.17, +0.38]     +62.0%       +47.6%
+ Q10                               Debt         37     +111.2%        4.2x       +0.11 [-0.28, +0.44]    +104.4%       +77.7%
+ Q22               Governance red flags         47      +36.1%        1.4x       +0.10 [-0.17, +0.39]     +34.9%       +44.6%
+ Q08                    Cash conversion         35      +62.9%        2.4x       +0.10 [-0.30, +0.47]     +78.2%       +63.5%
+ Q02    Profit growth vs revenue growth         37      +74.8%        2.8x       +0.10 [-0.26, +0.41]     +96.8%       +68.9%
+ Q04              Revenue concentration         17      +57.8%        2.2x       +0.05 [-0.48, +0.55]     +47.0%       +56.3%
+  C3 Chart: cash flow and earnings qual         35      +77.0%        2.9x       +0.01 [-0.34, +0.37]     +84.9%       +79.9%
+ Q03                 Earnings stability         35      +34.8%        1.3x       +0.01 [-0.36, +0.37]     +71.2%       +26.2%
+  C1   Chart: revenue and profit growth         43      +35.5%        1.3x       -0.00 [-0.33, +0.31]     +44.2%       +53.4%
+  C4   Chart: debt and financial safety         42     +107.4%        4.0x       -0.01 [-0.34, +0.30]     +60.5%       +63.9%
+ Q01         Revenue growth consistency         41      +66.2%        2.5x       -0.03 [-0.37, +0.32]     +54.7%       +48.4%
+ Q09                     Free cash flow         33      +42.6%        1.6x       -0.03 [-0.38, +0.34]     +65.3%       +71.0%
+  C6 Chart: latest year vs previous yea         36      +20.5%        0.8x       -0.04 [-0.38, +0.29]     +27.3%       +48.8%
+ Q12                          Liquidity         36      +16.6%        0.6x       -0.07 [-0.42, +0.30]     +40.5%       +49.6%
+ Q06                       ROE and ROCE         43      +24.4%        0.9x       -0.09 [-0.38, +0.20]     +35.3%       +60.9%
+ Q19     Valuation outlook: stress test         24     +102.9%        3.9x       -0.17 [-0.59, +0.25]     +72.6%       +81.7%
+ Q11                  Interest coverage         35      +38.7%        1.4x       -0.19 [-0.49, +0.13]     +28.5%       +69.7%
+ Q20                 Capital allocation         17      +52.8%        2.0x       -0.22 [-0.67, +0.38]     +43.3%       +95.9%
+ Q07 Profit quality (operations vs othe         33      +34.4%        1.3x       -0.22 [-0.53, +0.11]     +21.1%       +66.6%
+ Q13          Inventory and receivables         31      +44.7%        1.7x       -0.23 [-0.61, +0.18]     +33.7%       +89.3%
+  C5 Chart: working capital and liquidi         38      +33.9%        1.3x       -0.31 [-0.60, +0.08]     +22.7%       +54.4%
+ Q14       Latest year vs previous year         30      +73.4%        2.8x       -0.32 [-0.56, -0.00]     +62.0%       +68.2%
+
+TOPIC GROUPS: drop the group / the group alone
+                                      group top5 without it change (pp) change in rank signal top5 with only it rank signal alone
+                           Growth (Q01-Q04)         +100.4%       +27.4                -0.028            +97.9%             +0.10
+                    Profitability (Q05-Q07)          +76.1%        +3.1                -0.047            +10.9%             +0.02
+                        Cash flow (Q08-Q09)          +60.8%       -12.2                -0.028            +81.2%             +0.06
+                             Debt (Q10-Q11)          +76.1%        +3.1                -0.017            +62.6%             +0.00
+                  Working capital (Q12-Q13)          +73.0%        +0.0                +0.002            +45.2%             -0.34
+              Latest vs previous year (Q14)          +73.0%        +0.0                +0.027            +73.4%             -0.32
+              Valuation questions (Q15-Q19)          +73.0%        +0.0                +0.003           +102.9%             -0.17
+Capital, shareholders, governance (Q20-Q22)          +51.9%       -21.1                -0.048            +65.9%             +0.09
+                       All 6 charts (C1-C6)          +46.8%       -26.2                +0.019            +44.4%             -0.06
+                    All questions (Q01-Q22)          +44.4%       -28.6                -0.135            +46.8%             +0.09
+
+
+===== COHORT 2023, 3-YEAR PEAK | full 29-item score: top 5 +118.3% (3.4x Nifty 50, 2.8x Nifty 500), rank signal -0.11 =====
+DROP ONE QUESTION AT A TIME (sorted: the questions whose removal lowers the return most, i.e. the ones that help most, first)
+item                              topic top5 return x Nifty 50 x Nifty 500 change (pp) change in rank signal     95% interval                          enters / leaves the top 5
+ Q02    Profit growth vs revenue growth      +92.1%       2.6x        2.2x       -26.2                -0.026 [-0.097, +0.040]                                   +LTM / -DIVISLAB
+ Q22               Governance red flags     +104.8%       3.0x        2.5x       -13.4                -0.041 [-0.139, +0.039] +ADANIGREEN, LTM, PERSISTENT / -DIVISLAB, M&M, TCS
+ Q08                    Cash conversion     +112.7%       3.2x        2.7x        -5.6                -0.022 [-0.098, +0.054]                            +PERSISTENT / -DIVISLAB
+ Q11                  Interest coverage     +118.1%       3.4x        2.8x        -0.1                +0.016 [-0.026, +0.063]                                        +LTM / -TCS
+ Q21 Shareholder returns (EPS, dividend     +118.1%       3.4x        2.8x        -0.1                -0.024 [-0.067, +0.009]                                        +LTM / -TCS
+  C4   Chart: debt and financial safety     +118.3%       3.4x        2.8x        +0.0                -0.008 [-0.066, +0.052]                                                   
+  C3 Chart: cash flow and earnings qual     +118.3%       3.4x        2.8x        +0.0                -0.008 [-0.075, +0.057]                                                   
+  C1   Chart: revenue and profit growth     +118.3%       3.4x        2.8x        +0.0                -0.000 [-0.056, +0.064]                                                   
+ Q10                               Debt     +118.3%       3.4x        2.8x        +0.0                -0.022 [-0.088, +0.035]                                                   
+ Q03                 Earnings stability     +118.3%       3.4x        2.8x        +0.0                -0.011 [-0.061, +0.035]                                                   
+ Q05                            Margins     +118.3%       3.4x        2.8x        +0.0                -0.014 [-0.066, +0.025]                                                   
+ Q04              Revenue concentration     +118.3%       3.4x        2.8x        +0.0                -0.008 [-0.057, +0.053]                                                   
+ Q07 Profit quality (operations vs othe     +118.3%       3.4x        2.8x        +0.0                -0.003 [-0.045, +0.035]                                                   
+  C6 Chart: latest year vs previous yea     +118.3%       3.4x        2.8x        +0.0                -0.024 [-0.082, +0.025]                                                   
+ Q01         Revenue growth consistency     +118.3%       3.4x        2.8x        +0.0                +0.000 [-0.038, +0.044]                                                   
+  C2 Chart: profitability and capital e     +118.3%       3.4x        2.8x        +0.0                -0.017 [-0.065, +0.025]                                                   
+ Q14       Latest year vs previous year     +118.3%       3.4x        2.8x        +0.0                +0.023 [-0.015, +0.075]                                                   
+ Q13          Inventory and receivables     +118.3%       3.4x        2.8x        +0.0                +0.002 [-0.035, +0.039]                                                   
+ Q20                 Capital allocation     +118.3%       3.4x        2.8x        +0.0                +0.019 [-0.022, +0.071]                                                   
+ Q12                          Liquidity     +118.3%       3.4x        2.8x        +0.0                -0.007 [-0.055, +0.038]                                                   
+ Q19     Valuation outlook: stress test     +118.3%       3.4x        2.8x        +0.0                +0.000 [-0.047, +0.053]                                                   
+ Q06                       ROE and ROCE     +134.4%       3.9x        3.2x       +16.1                -0.002 [-0.070, +0.069]                                 +ADANIGREEN / -TCS
+ Q09                     Free cash flow     +138.7%       4.0x        3.3x       +20.5                -0.015 [-0.084, +0.057]                                 +PERSISTENT / -TCS
+  C5 Chart: working capital and liquidi     +138.7%       4.0x        3.3x       +20.5                -0.006 [-0.052, +0.039]                                 +PERSISTENT / -TCS
+
+EACH QUESTION ALONE (the score made of this one question only; sorted by rank signal)
+item                              topic  companies top5 return x Nifty 500 rank signal   95% interval best fifth lowest fifth
+ Q08                    Cash conversion         35     +158.4%        3.8x       +0.23 [-0.18, +0.59]    +158.9%      +110.7%
+ Q21 Shareholder returns (EPS, dividend         32      +97.6%        2.3x       +0.21 [-0.16, +0.52]    +134.6%       +90.5%
+ Q09                     Free cash flow         33      +91.2%        2.2x       +0.07 [-0.27, +0.46]    +115.2%      +115.3%
+  C3 Chart: cash flow and earnings qual         35     +126.6%        3.0x       +0.07 [-0.28, +0.44]    +127.7%      +122.2%
+ Q22               Governance red flags         47      +89.0%        2.1x       +0.05 [-0.24, +0.34]     +83.8%       +87.7%
+ Q05                            Margins         43     +155.5%        3.7x       +0.04 [-0.27, +0.35]    +125.3%      +116.9%
+  C6 Chart: latest year vs previous yea         36      +72.5%        1.7x       +0.04 [-0.30, +0.35]     +72.4%       +99.0%
+  C2 Chart: profitability and capital e         44     +146.2%        3.5x       +0.00 [-0.31, +0.31]    +112.9%      +117.8%
+ Q10                               Debt         37     +158.7%        3.8x       -0.01 [-0.37, +0.34]    +150.3%      +157.3%
+ Q02    Profit growth vs revenue growth         37     +118.2%        2.8x       -0.04 [-0.36, +0.27]    +137.3%      +138.2%
+ Q06                       ROE and ROCE         43      +72.0%        1.7x       -0.09 [-0.40, +0.27]    +110.9%      +142.8%
+  C4   Chart: debt and financial safety         42     +153.9%        3.7x       -0.10 [-0.41, +0.24]    +109.7%      +142.8%
+ Q12                          Liquidity         36      +67.8%        1.6x       -0.14 [-0.47, +0.21]     +88.6%      +105.7%
+ Q13          Inventory and receivables         31     +142.5%        3.4x       -0.15 [-0.55, +0.23]    +122.9%      +138.1%
+ Q01         Revenue growth consistency         41     +112.2%        2.7x       -0.16 [-0.47, +0.15]    +105.9%      +134.5%
+  C1   Chart: revenue and profit growth         43      +96.0%        2.3x       -0.18 [-0.44, +0.09]     +94.7%      +153.5%
+ Q04              Revenue concentration         17      +93.4%        2.2x       -0.20 [-0.67, +0.37]     +84.4%      +110.7%
+ Q03                 Earnings stability         35      +86.1%        2.1x       -0.21 [-0.54, +0.18]    +123.4%      +154.2%
+  C5 Chart: working capital and liquidi         38     +127.6%        3.0x       -0.21 [-0.56, +0.17]     +94.7%       +99.2%
+ Q19     Valuation outlook: stress test         24     +147.0%        3.5x       -0.23 [-0.63, +0.24]    +115.5%      +138.0%
+ Q07 Profit quality (operations vs othe         33      +79.0%        1.9x       -0.25 [-0.58, +0.12]     +67.5%      +152.1%
+ Q11                  Interest coverage         35      +85.6%        2.0x       -0.32 [-0.62, +0.04]     +72.3%      +154.3%
+ Q14       Latest year vs previous year         30     +119.0%        2.8x       -0.38 [-0.62, -0.05]    +108.6%      +157.0%
+ Q20                 Capital allocation         17      +96.4%        2.3x       -0.38 [-0.75, +0.21]     +87.2%      +149.3%
+
+TOPIC GROUPS: drop the group / the group alone
+                                      group top5 without it change (pp) change in rank signal top5 with only it rank signal alone
+                           Growth (Q01-Q04)         +144.0%       +25.8                +0.032           +152.3%             -0.14
+                    Profitability (Q05-Q07)         +118.1%        -0.1                -0.043            +58.6%             -0.11
+                        Cash flow (Q08-Q09)         +112.7%        -5.6                -0.033           +122.7%             +0.19
+                             Debt (Q10-Q11)         +118.1%        -0.1                +0.006           +109.5%             -0.11
+                  Working capital (Q12-Q13)         +118.3%        +0.0                -0.002           +129.8%             -0.26
+              Latest vs previous year (Q14)         +118.3%        +0.0                +0.023           +119.0%             -0.38
+              Valuation questions (Q15-Q19)         +118.3%        +0.0                +0.000           +147.0%             -0.23
+Capital, shareholders, governance (Q20-Q22)         +104.8%       -13.4                -0.045           +104.1%             +0.08
+                       All 6 charts (C1-C6)          +94.4%       -23.9                -0.024            +96.8%             -0.13
+                    All questions (Q01-Q22)          +96.8%       -21.5                -0.018            +94.4%             -0.13
+
+
+===== COHORT 2025, 1-YEAR RETURN AT THE END | full 29-item score: top 5 +5.9% (1.17x* Nifty 50, 1.11x* Nifty 500), rank signal -0.03 =====
+DROP ONE QUESTION AT A TIME (sorted: the questions whose removal lowers the return most, i.e. the ones that help most, first)
+item                              topic top5 return x Nifty 50 x Nifty 500 change (pp) change in rank signal     95% interval               enters / leaves the top 5
+  C2 Chart: profitability and capital e       -5.2%     1.05x*      0.99x*       -11.1                -0.018 [-0.082, +0.033]                  +MAZDOCK / -ADANIPOWER
+ Q05                            Margins       -5.0%     1.05x*      1.00x*       -10.9                -0.045 [-0.110, +0.006]                      +TCS / -ADANIPOWER
+ Q06                       ROE and ROCE       +2.1%     1.13x*      1.07x*        -3.8                +0.004 [-0.062, +0.080] +ADANIGREEN, MAZDOCK / -ADANIPOWER, M&M
+ Q03                 Earnings stability       +3.6%     1.15x*      1.09x*        -2.3                -0.008 [-0.055, +0.038]                  +INDHOTEL / -SUNPHARMA
+  C1   Chart: revenue and profit growth       +4.1%     1.15x*      1.09x*        -1.9                -0.051 [-0.136, +0.015]                             +TCS / -M&M
+ Q02    Profit growth vs revenue growth       +5.3%     1.17x*      1.10x*        -0.6                -0.034 [-0.116, +0.032] +DIVISLAB, TCS / -ADANIPOWER, SUNPHARMA
+  C4   Chart: debt and financial safety       +5.9%     1.17x*      1.11x*        +0.0                +0.012 [-0.047, +0.076]                                        
+  C3 Chart: cash flow and earnings qual       +5.9%     1.17x*      1.11x*        +0.0                -0.014 [-0.052, +0.024]                                        
+ Q09                     Free cash flow       +5.9%     1.17x*      1.11x*        +0.0                -0.009 [-0.048, +0.026]                                        
+ Q08                    Cash conversion       +5.9%     1.17x*      1.11x*        +0.0                -0.007 [-0.061, +0.043]                                        
+  C6 Chart: latest year vs previous yea       +5.9%     1.17x*      1.11x*        +0.0                -0.024 [-0.074, +0.021]                                        
+ Q07 Profit quality (operations vs othe       +5.9%     1.17x*      1.11x*        +0.0                -0.007 [-0.042, +0.025]                                        
+ Q10                               Debt       +5.9%     1.17x*      1.11x*        +0.0                +0.016 [-0.055, +0.091]                                        
+ Q21 Shareholder returns (EPS, dividend       +5.9%     1.17x*      1.11x*        +0.0                -0.013 [-0.050, +0.019]                                        
+ Q20                 Capital allocation       +5.9%     1.17x*      1.11x*        +0.0                -0.007 [-0.036, +0.015]                                        
+ Q11                  Interest coverage       +5.9%     1.17x*      1.11x*        +0.0                +0.010 [-0.020, +0.045]                                        
+ Q04              Revenue concentration       +8.6%     1.20x*      1.14x*        +2.7                -0.026 [-0.077, +0.019]                             +HAL / -M&M
+ Q01         Revenue growth consistency       +8.6%     1.20x*      1.14x*        +2.7                -0.034 [-0.125, +0.029]                             +HAL / -M&M
+  C5 Chart: working capital and liquidi       +8.6%     1.20x*      1.14x*        +2.7                +0.021 [-0.016, +0.066]                             +HAL / -M&M
+ Q13          Inventory and receivables       +8.6%     1.20x*      1.14x*        +2.7                +0.010 [-0.046, +0.062]                             +HAL / -M&M
+ Q22               Governance red flags      +13.2%     1.25x*      1.19x*        +7.3                +0.046 [-0.031, +0.142]                      +ADANIGREEN / -M&M
+ Q12                          Liquidity      +16.2%     1.29x*      1.22x*       +10.3                +0.016 [-0.027, +0.063]                  +DIVISLAB / -SUNPHARMA
+ Q14       Latest year vs previous year      +16.2%     1.29x*      1.22x*       +10.3                -0.028 [-0.077, +0.015]                  +DIVISLAB / -SUNPHARMA
+ Q19     Valuation outlook: stress test      +16.2%     1.29x*      1.22x*       +10.3                +0.014 [-0.028, +0.061]                  +DIVISLAB / -SUNPHARMA
+
+EACH QUESTION ALONE (the score made of this one question only; sorted by rank signal)
+item                              topic  companies top5 return x Nifty 500 rank signal   95% interval best fifth lowest fifth
+ Q04              Revenue concentration         20       +1.8%      1.07x*       +0.47 [-0.06, +0.90]      -2.3%       -11.1%
+ Q21 Shareholder returns (EPS, dividend         29       +2.3%      1.07x*       +0.32 [-0.04, +0.57]      +3.4%       -14.1%
+ Q05                            Margins         44       +6.5%      1.12x*       +0.27 [+0.01, +0.50]      +0.8%       -10.7%
+  C2 Chart: profitability and capital e         46       +3.1%      1.08x*       +0.11 [-0.17, +0.39]      -2.2%        -9.3%
+ Q14       Latest year vs previous year         32       -2.9%      1.02x*       +0.11 [-0.27, +0.48]      +3.2%        -7.6%
+ Q02    Profit growth vs revenue growth         39       +5.2%      1.10x*       +0.06 [-0.30, +0.41]      -6.5%       -12.2%
+  C1   Chart: revenue and profit growth         44       -5.4%      0.99x*       +0.04 [-0.25, +0.31]      -1.1%        -6.8%
+  C6 Chart: latest year vs previous yea         37       -5.7%      0.99x*       +0.01 [-0.29, +0.32]      -1.3%        +2.5%
+ Q01         Revenue growth consistency         42       -4.6%      1.00x*       +0.01 [-0.28, +0.31]      -7.8%        +4.1%
+ Q20                 Capital allocation         21       -6.8%      0.98x*       +0.01 [-0.49, +0.54]      -7.2%        -1.1%
+ Q19     Valuation outlook: stress test         25      -10.1%      0.94x*       -0.00 [-0.39, +0.45]     -11.3%        -0.4%
+  C3 Chart: cash flow and earnings qual         36       -3.5%      1.01x*       -0.02 [-0.36, +0.34]      -0.9%        -6.0%
+ Q22               Governance red flags         47       -4.8%      1.00x*       -0.07 [-0.34, +0.22]      -9.9%        -1.7%
+ Q07 Profit quality (operations vs othe         32       -5.5%      0.99x*       -0.09 [-0.41, +0.25]     -12.1%        +1.3%
+ Q03                 Earnings stability         39      -13.9%      0.90x*       -0.09 [-0.41, +0.24]     -12.6%       -10.9%
+ Q12                          Liquidity         38       -9.5%      0.95x*       -0.12 [-0.42, +0.20]      -9.5%        +0.2%
+ Q06                       ROE and ROCE         45       -0.4%      1.05x*       -0.12 [-0.43, +0.21]      -9.3%        -0.6%
+ Q09                     Free cash flow         32       -3.5%      1.01x*       -0.12 [-0.45, +0.21]     -13.1%        +0.6%
+ Q08                    Cash conversion         36       -7.4%      0.97x*       -0.13 [-0.46, +0.23]      -7.6%        -1.6%
+ Q10                               Debt         38      -15.4%      0.89x*       -0.18 [-0.45, +0.11]      -8.5%        -1.5%
+ Q13          Inventory and receivables         34       +0.2%      1.05x*       -0.23 [-0.56, +0.12]      -1.4%        -0.2%
+  C4   Chart: debt and financial safety         43      -17.3%      0.87x*       -0.23 [-0.50, +0.06]     -13.5%        -0.1%
+ Q11                  Interest coverage         34      -13.3%      0.91x*       -0.25 [-0.54, +0.04]     -12.7%       +10.0%
+  C5 Chart: working capital and liquidi         39      -22.2%      0.82x*       -0.30 [-0.56, +0.02]     -13.1%        -0.2%
+
+TOPIC GROUPS: drop the group / the group alone
+                                      group top5 without it change (pp) change in rank signal top5 with only it rank signal alone
+                           Growth (Q01-Q04)           -4.6%       -10.5                -0.073            +11.2%             +0.11
+                    Profitability (Q05-Q07)           +2.1%        -3.8                -0.027             -3.3%             +0.05
+                        Cash flow (Q08-Q09)           +5.9%        +0.0                -0.005            -15.0%             -0.02
+                             Debt (Q10-Q11)           +5.9%        +0.0                +0.046            -12.4%             -0.21
+                  Working capital (Q12-Q13)           +8.6%        +2.7                +0.037            -16.2%             -0.40
+              Latest vs previous year (Q14)          +16.2%       +10.3                -0.028             -2.9%             +0.11
+              Valuation questions (Q15-Q19)          +16.2%       +10.3                +0.014            -10.1%             -0.00
+Capital, shareholders, governance (Q20-Q22)           +5.6%        -0.3                +0.030             +0.7%             +0.06
+                       All 6 charts (C1-C6)           +5.9%        +0.0                -0.020             -4.1%             -0.12
+                    All questions (Q01-Q22)           -4.1%       -10.0                -0.091             +5.9%             -0.05
+
+
+===== COHORT 2025, 1-YEAR PEAK | full 29-item score: top 5 +28.8% (4.8x Nifty 50, 5.6x Nifty 500), rank signal -0.20 =====
+DROP ONE QUESTION AT A TIME (sorted: the questions whose removal lowers the return most, i.e. the ones that help most, first)
+item                              topic top5 return x Nifty 50 x Nifty 500 change (pp) change in rank signal     95% interval               enters / leaves the top 5
+  C2 Chart: profitability and capital e      +16.5%       2.7x        3.2x       -12.3                -0.015 [-0.080, +0.046]                  +MAZDOCK / -ADANIPOWER
+ Q05                            Margins      +19.1%       3.2x        3.7x        -9.7                -0.023 [-0.079, +0.027]                      +TCS / -ADANIPOWER
+ Q06                       ROE and ROCE      +24.7%       4.1x        4.8x        -4.1                -0.012 [-0.081, +0.067] +ADANIGREEN, MAZDOCK / -ADANIPOWER, M&M
+ Q03                 Earnings stability      +25.0%       4.2x        4.9x        -3.8                -0.026 [-0.079, +0.025]                  +INDHOTEL / -SUNPHARMA
+ Q02    Profit growth vs revenue growth      +28.3%       4.7x        5.5x        -0.6                -0.030 [-0.110, +0.030] +DIVISLAB, TCS / -ADANIPOWER, SUNPHARMA
+ Q04              Revenue concentration      +28.3%       4.7x        5.5x        -0.5                -0.037 [-0.084, +0.004]                             +HAL / -M&M
+  C5 Chart: working capital and liquidi      +28.3%       4.7x        5.5x        -0.5                +0.015 [-0.026, +0.072]                             +HAL / -M&M
+ Q01         Revenue growth consistency      +28.3%       4.7x        5.5x        -0.5                -0.039 [-0.140, +0.035]                             +HAL / -M&M
+ Q13          Inventory and receivables      +28.3%       4.7x        5.5x        -0.5                +0.001 [-0.060, +0.053]                             +HAL / -M&M
+ Q07 Profit quality (operations vs othe      +28.8%       4.8x        5.6x        +0.0                -0.026 [-0.068, +0.008]                                        
+  C4   Chart: debt and financial safety      +28.8%       4.8x        5.6x        +0.0                -0.003 [-0.072, +0.055]                                        
+  C6 Chart: latest year vs previous yea      +28.8%       4.8x        5.6x        +0.0                -0.025 [-0.082, +0.027]                                        
+ Q09                     Free cash flow      +28.8%       4.8x        5.6x        +0.0                -0.013 [-0.056, +0.016]                                        
+ Q08                    Cash conversion      +28.8%       4.8x        5.6x        +0.0                -0.024 [-0.085, +0.019]                                        
+ Q10                               Debt      +28.8%       4.8x        5.6x        +0.0                +0.002 [-0.073, +0.067]                                        
+  C3 Chart: cash flow and earnings qual      +28.8%       4.8x        5.6x        +0.0                -0.016 [-0.062, +0.023]                                        
+ Q21 Shareholder returns (EPS, dividend      +28.8%       4.8x        5.6x        +0.0                -0.027 [-0.068, +0.005]                                        
+ Q11                  Interest coverage      +28.8%       4.8x        5.6x        +0.0                +0.015 [-0.020, +0.057]                                        
+ Q20                 Capital allocation      +28.8%       4.8x        5.6x        +0.0                -0.011 [-0.038, +0.009]                                        
+  C1   Chart: revenue and profit growth      +29.8%       5.0x        5.8x        +0.9                -0.056 [-0.144, +0.020]                             +TCS / -M&M
+ Q22               Governance red flags      +37.0%       6.2x        7.2x        +8.2                +0.026 [-0.046, +0.115]                      +ADANIGREEN / -M&M
+ Q12                          Liquidity      +38.0%       6.3x        7.4x        +9.2                +0.020 [-0.020, +0.077]                  +DIVISLAB / -SUNPHARMA
+ Q14       Latest year vs previous year      +38.0%       6.3x        7.4x        +9.2                -0.028 [-0.086, +0.022]                  +DIVISLAB / -SUNPHARMA
+ Q19     Valuation outlook: stress test      +38.0%       6.3x        7.4x        +9.2                +0.016 [-0.029, +0.072]                  +DIVISLAB / -SUNPHARMA
+
+EACH QUESTION ALONE (the score made of this one question only; sorted by rank signal)
+item                              topic  companies top5 return x Nifty 500 rank signal   95% interval best fifth lowest fifth
+ Q04              Revenue concentration         20      +27.1%        5.3x       +0.52 [+0.12, +0.77]     +22.6%       +13.3%
+ Q21 Shareholder returns (EPS, dividend         29      +21.2%        4.1x       +0.21 [-0.18, +0.53]     +23.0%       +10.0%
+ Q07 Profit quality (operations vs othe         32      +21.9%        4.3x       +0.18 [-0.14, +0.48]     +30.3%       +17.8%
+ Q20                 Capital allocation         21      +21.9%        4.3x       +0.04 [-0.40, +0.51]     +23.4%       +17.6%
+ Q22               Governance red flags         47      +14.4%        2.8x       +0.03 [-0.25, +0.32]     +22.9%       +22.2%
+ Q08                    Cash conversion         36      +26.8%        5.3x       -0.01 [-0.37, +0.35]     +24.2%       +18.6%
+ Q05                            Margins         44      +28.1%        5.5x       -0.02 [-0.29, +0.29]     +22.7%       +25.8%
+  C3 Chart: cash flow and earnings qual         36      +20.8%        4.1x       -0.03 [-0.35, +0.30]     +24.7%       +18.6%
+ Q14       Latest year vs previous year         32      +21.8%        4.3x       -0.06 [-0.42, +0.31]     +25.5%       +30.4%
+ Q06                       ROE and ROCE         45      +31.9%        6.3x       -0.07 [-0.38, +0.25]     +22.8%       +22.9%
+ Q19     Valuation outlook: stress test         25      +15.0%        2.9x       -0.07 [-0.46, +0.33]     +22.3%       +22.2%
+  C2 Chart: profitability and capital e         46      +24.6%        4.8x       -0.12 [-0.39, +0.19]     +22.3%       +25.9%
+  C1   Chart: revenue and profit growth         44      +14.7%        2.9x       -0.12 [-0.42, +0.21]     +22.1%       +30.4%
+ Q03                 Earnings stability         39      +12.2%        2.4x       -0.13 [-0.46, +0.21]     +14.4%       +27.5%
+ Q09                     Free cash flow         32      +20.8%        4.1x       -0.14 [-0.44, +0.21]     +17.3%       +22.3%
+ Q01         Revenue growth consistency         42      +19.0%        3.7x       -0.15 [-0.46, +0.21]     +19.0%       +33.4%
+  C6 Chart: latest year vs previous yea         37      +15.9%        3.1x       -0.15 [-0.44, +0.15]     +19.9%       +29.7%
+ Q02    Profit growth vs revenue growth         39      +32.4%        6.3x       -0.16 [-0.50, +0.21]     +24.2%       +30.4%
+ Q13          Inventory and receivables         34      +27.6%        5.4x       -0.19 [-0.51, +0.15]     +28.2%       +20.9%
+ Q12                          Liquidity         38      +17.9%        3.5x       -0.28 [-0.54, +0.00]     +18.3%       +37.6%
+ Q11                  Interest coverage         34      +10.1%        2.0x       -0.37 [-0.63, -0.03]     +11.1%       +30.9%
+ Q10                               Debt         38       +5.8%        1.1x       -0.37 [-0.60, -0.09]     +15.4%       +33.3%
+  C4   Chart: debt and financial safety         43       +9.8%        1.9x       -0.39 [-0.62, -0.10]     +13.2%       +33.3%
+  C5 Chart: working capital and liquidi         39       +2.9%        0.6x       -0.42 [-0.67, -0.10]     +13.6%       +33.7%
+
+TOPIC GROUPS: drop the group / the group alone
+                                      group top5 without it change (pp) change in rank signal top5 with only it rank signal alone
+                           Growth (Q01-Q04)          +14.8%       -14.0                -0.081            +35.8%             -0.04
+                    Profitability (Q05-Q07)          +24.7%        -4.1                -0.028            +25.9%             -0.00
+                        Cash flow (Q08-Q09)          +28.8%        +0.0                -0.028            +14.8%             +0.03
+                             Debt (Q10-Q11)          +28.8%        +0.0                +0.040            +11.9%             -0.43
+                  Working capital (Q12-Q13)          +28.3%        -0.5                +0.037             +7.0%             -0.55
+              Latest vs previous year (Q14)          +38.0%        +9.2                -0.028            +21.8%             -0.06
+              Valuation questions (Q15-Q19)          +38.0%        +9.2                +0.016            +15.0%             -0.07
+Capital, shareholders, governance (Q20-Q22)          +32.7%        +3.8                +0.017            +20.5%             +0.05
+                       All 6 charts (C1-C6)          +28.8%        +0.0                +0.021            +15.8%             -0.35
+                    All questions (Q01-Q22)          +15.8%       -13.0                -0.148            +28.8%             -0.18
+
+
+===== ACROSS ALL WINDOWS: does removing the question lower the return? (change in the top-5 return, percentage points) =====
+window                               topic 2023 3-year end 2023 3-year PEAK 2025 1-year end 2025 1-year PEAK  windows where removal LOWERS the return  windows where removal RAISES it average change (pp) average change in rank signal
+item                                                                                                                                                                                                                                    
+Q02        Profit growth vs revenue growth           -34.4            -26.2            -0.6             -0.6                                        4                                0               -15.4                        -0.031
+C2      Chart: profitability and capital e            +0.0             +0.0           -11.1            -12.3                                        2                                0                -5.9                        -0.015
+Q05                                Margins            +0.0             +0.0           -10.9             -9.7                                        2                                0                -5.2                        -0.024
+Q22                   Governance red flags           -21.1            -13.4            +7.3             +8.2                                        2                                2                -4.8                        -0.005
+Q08                        Cash conversion           -12.2             -5.6            +0.0             +0.0                                        2                                0                -4.4                        -0.017
+Q03                     Earnings stability            +0.0             +0.0            -2.3             -3.8                                        2                                0                -1.5                        -0.016
+C1        Chart: revenue and profit growth            +0.0             +0.0            -1.9             +0.9                                        1                                1                -0.2                        -0.028
+Q07     Profit quality (operations vs othe            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        -0.009
+Q10                                   Debt            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        -0.008
+C4        Chart: debt and financial safety            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        -0.002
+Q20                     Capital allocation            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        +0.004
+C3      Chart: cash flow and earnings qual            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        -0.010
+C6      Chart: latest year vs previous yea            +0.0             +0.0            +0.0             +0.0                                        0                                0                +0.0                        -0.022
+Q01             Revenue growth consistency            +0.0             +0.0            +2.7             -0.5                                        1                                1                +0.5                        -0.019
+Q04                  Revenue concentration            +0.0             +0.0            +2.7             -0.5                                        1                                1                +0.5                        -0.023
+Q13              Inventory and receivables            +0.0             +0.0            +2.7             -0.5                                        1                                1                +0.5                        +0.006
+Q21     Shareholder returns (EPS, dividend            +3.1             -0.1            +0.0             +0.0                                        1                                1                +0.7                        -0.019
+Q11                      Interest coverage            +3.1             -0.1            +0.0             +0.0                                        1                                1                +0.7                        +0.012
+Q14           Latest year vs previous year            +0.0             +0.0           +10.3             +9.2                                        0                                2                +4.9                        -0.002
+Q12                              Liquidity            +0.0             +0.0           +10.3             +9.2                                        0                                2                +4.9                        +0.006
+Q19         Valuation outlook: stress test            +0.0             +0.0           +10.3             +9.2                                        0                                2                +4.9                        +0.008
+Q06                           ROE and ROCE           +13.2            +16.1            -3.8             -4.1                                        2                                2                +5.4                        -0.005
+Q09                         Free cash flow           +25.2            +20.5            +0.0             +0.0                                        0                                2               +11.4                        -0.013
+C5      Chart: working capital and liquidi           +25.2            +20.5            +2.7             -0.5                                        1                                3               +12.0                        +0.010
+
+Top of the list = questions whose removal lowered the return the most (they helped most); bottom = questions whose removal raised it (they hurt). With 2 cohorts, 5 stocks per portfolio and overlapping windows, treat this as a description of THIS sample.
+
+Intervals: in 0 of 96 (item, window) cases the change in rank signal is clearly different from zero (the interval excludes 0).
+
+NOTES
+- Base = the 29-item score (22 questions + 7 charts); the price-based items (Q15-Q18, chart 7) are missing for every company because prices were off in Stage A, so they cannot be removed.
+- The base top 5 is NOT the same as the main Stage A top 5 (the main score also uses the RAG answers and the report tone); both are in the reference table.
+- Returns are equal-weight averages; costs and taxes are ignored. Peak = highest close in the window (a ceiling, not an achievable return).
+- Nothing here is used to change the locked Stage A score. Picking questions by what raised the return would be tuning on test data.

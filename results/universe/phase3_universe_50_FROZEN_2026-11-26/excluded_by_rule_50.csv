@@ -1,0 +1,16 @@
+industry,rank_in_sector,company,nifty_symbol,reasons
+Information Technology,2,Infosys Ltd,INFY,currency=USD
+Information Technology,3,HCL Technologies Ltd,HCLTECH,currency=USD
+Capital Goods,4,Siemens Ltd.,SIEMENS,corporate action: demerger with record date 07 Apr 2025 is after the latest report period end 30 Sep 2024 and on/before the sell date 03 Nov 2026
+Capital Goods,6,Siemens Energy India Limited,ENRIN,"listed 2025-06-19; missing FY [2023, 2024]"
+Automobile and Auto Components,3,Tata Motors Ltd.,TMPV,corporate action: demerger with record date 14 Oct 2025 is after the latest report period end 31 Mar 2025 and on/before the sell date 03 Nov 2026
+Automobile and Auto Components,5,HYUNDAI MOTOR INDIA LIMITED,HYUNDAI,listed 2024-10-22
+Fast Moving Consumer Goods,1,Hindustan Unilever Ltd.,HINDUNILVR,corporate action: demerger with record date 05 Dec 2025 is after the latest report period end 31 Mar 2025 and on/before the sell date 03 Nov 2026
+Fast Moving Consumer Goods,3,Nestle India Ltd.,NESTLEIND,missing FY [2024]
+Healthcare,7,Mankind Pharma Limited,MANKIND,listed 2023-05-09
+Power,7,NTPC GREEN ENERGY LIMITED,NTPCGREEN,listed 2024-11-27
+Metals & Mining,5,Vedanta Limited,VEDL,corporate action: demerger with record date 01 May 2026 is after the latest report period end 31 Mar 2025 and on/before the sell date 03 Nov 2026
+Metals & Mining,8,Lloyds Metals and Energy Limited,LLOYDSME,listed 2023-07-17
+Telecommunication,3,Bharti Hexacom Limited,BHARTIHEXA,listed 2024-04-12
+Consumer Services,6,SWIGGY LIMITED,SWIGGY,listed 2024-11-13
+Consumer Services,9,Vishal Mega Mart Limited,VMM,listed 2024-12-18

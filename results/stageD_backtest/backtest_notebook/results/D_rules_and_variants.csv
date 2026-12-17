@@ -1,0 +1,73 @@
+window,kind,portfolio,companies,ret,x_Nifty 50,x_Nifty 500
+"2025, 1y, end",rule,Rule: debt safety (Q10),5,-0.1538741621430996,0.94x*,0.89x*
+"2025, 1y, end",rule,Rule: momentum (12 months before entry),5,-0.1613420289890976,0.93x*,0.88x*
+"2025, 1y, end",rule,Rule: profitability (Q05),5,0.06479098938928322,1.18x*,1.12x*
+"2025, 1y, end",rule,Rule: revenue growth (Q01),5,-0.04618278828604896,1.06x*,1.00x*
+"2025, 1y, end",variant: component,CORE_only (N_cov + FS),5,0.05208617476304742,1.17x*,1.10x*
+"2025, 1y, end",variant: component,"FINAL_without_FS (N_cov, QL, RT)",5,-0.05118209364218398,1.05x*,1.00x*
+"2025, 1y, end",variant: component,"FINAL_without_RAG (N_cov, FS, RT)",5,0.03913169773768146,1.15x*,1.09x*
+"2025, 1y, end",variant: component,"FINAL_without_tone (N_cov, FS, QL)",5,0.0520846945979964,1.17x*,1.10x*
+"2025, 1y, end",variant: component,FS_only,5,-0.05839397741573373,1.04x*,0.99x*
+"2025, 1y, end",variant: component,N_cov_only,5,-0.03452155891874849,1.07x*,1.01x*
+"2025, 1y, end",variant: component,QL_only (RAG answers),5,-0.09868035297483184,1.00x*,0.95x*
+"2025, 1y, end",variant: component,RT_only (report tone),5,-0.25568430497903166,0.82x*,0.78x*
+"2025, 1y, end",variant: component,TEXT_only (QL + RT),5,-0.08976414738698302,1.01x*,0.95x*
+"2025, 1y, end",variant: component,blend_0.4_CORE_0.6_TEXT,5,-0.14177505720816008,0.95x*,0.90x*
+"2025, 1y, end",variant: component,blend_0.6_CORE_0.4_TEXT,5,0.11631036416818563,1.24x*,1.17x*
+"2025, 1y, end",variant: item,S1_charts_only,5,-0.04100836903962326,1.06x*,1.01x*
+"2025, 1y, end",variant: item,S1_numbers_only,5,0.05919537424379788,1.17x*,1.11x*
+"2025, 1y, end",variant: item,S1_questions_only,5,0.05919537424379788,1.17x*,1.11x*
+"2025, 1y, peak",rule,Rule: debt safety (Q10),5,0.05788206374390246,1.0x,1.1x
+"2025, 1y, peak",rule,Rule: momentum (12 months before entry),5,0.09733761789944721,1.6x,1.9x
+"2025, 1y, peak",rule,Rule: profitability (Q05),5,0.28137590667537526,4.7x,5.5x
+"2025, 1y, peak",rule,Rule: revenue growth (Q01),5,0.18978953959864325,3.2x,3.7x
+"2025, 1y, peak",variant: component,CORE_only (N_cov + FS),5,0.27903470674231057,4.6x,5.5x
+"2025, 1y, peak",variant: component,"FINAL_without_FS (N_cov, QL, RT)",5,0.2585055509685921,4.3x,5.1x
+"2025, 1y, peak",variant: component,"FINAL_without_RAG (N_cov, FS, RT)",5,0.3029461394249571,5.0x,5.9x
+"2025, 1y, peak",variant: component,"FINAL_without_tone (N_cov, FS, QL)",5,0.2905801213648862,4.8x,5.7x
+"2025, 1y, peak",variant: component,FS_only,5,0.1900825210451446,3.2x,3.7x
+"2025, 1y, peak",variant: component,N_cov_only,5,0.1940949370554045,3.2x,3.8x
+"2025, 1y, peak",variant: component,QL_only (RAG answers),5,0.36339286012913014,6.0x,7.1x
+"2025, 1y, peak",variant: component,RT_only (report tone),5,0.08858160950587042,1.5x,1.7x
+"2025, 1y, peak",variant: component,TEXT_only (QL + RT),5,0.22460306437972605,3.7x,4.4x
+"2025, 1y, peak",variant: component,blend_0.4_CORE_0.6_TEXT,5,0.17222226258773876,2.9x,3.4x
+"2025, 1y, peak",variant: component,blend_0.6_CORE_0.4_TEXT,5,0.32046541856560584,5.3x,6.3x
+"2025, 1y, peak",variant: item,S1_charts_only,5,0.1578870487959439,2.6x,3.1x
+"2025, 1y, peak",variant: item,S1_numbers_only,5,0.2882455410547531,4.8x,5.6x
+"2025, 1y, peak",variant: item,S1_questions_only,5,0.2882455410547531,4.8x,5.6x
+"2023, 3y, end",rule,Rule: debt safety (Q10),5,1.1116914679624468,7.5x,4.2x
+"2023, 3y, end",rule,Rule: momentum (12 months before entry),5,0.6678506200568763,4.5x,2.5x
+"2023, 3y, end",rule,Rule: profitability (Q05),5,1.00957078485987,6.8x,3.8x
+"2023, 3y, end",rule,Rule: revenue growth (Q01),5,0.6617270801036322,4.5x,2.5x
+"2023, 3y, end",variant: component,CORE_only (N_cov + FS),5,0.04771729629909971,0.3x,0.2x
+"2023, 3y, end",variant: component,"FINAL_without_FS (N_cov, QL, RT)",5,0.6131899737534383,4.1x,2.3x
+"2023, 3y, end",variant: component,"FINAL_without_RAG (N_cov, FS, RT)",5,0.742336766453892,5.0x,2.8x
+"2023, 3y, end",variant: component,"FINAL_without_tone (N_cov, FS, QL)",5,0.04771729629909971,0.3x,0.2x
+"2023, 3y, end",variant: component,FS_only,5,0.04771729629909971,0.3x,0.2x
+"2023, 3y, end",variant: component,N_cov_only,5,0.41733074372824064,2.8x,1.6x
+"2023, 3y, end",variant: component,QL_only (RAG answers),5,0.7565290259723075,5.1x,2.8x
+"2023, 3y, end",variant: component,RT_only (report tone),5,0.5451501587716645,3.7x,2.0x
+"2023, 3y, end",variant: component,TEXT_only (QL + RT),5,0.4046693727279559,2.7x,1.5x
+"2023, 3y, end",variant: component,blend_0.4_CORE_0.6_TEXT,5,0.608160804541622,4.1x,2.3x
+"2023, 3y, end",variant: component,blend_0.6_CORE_0.4_TEXT,5,0.6940498038047016,4.7x,2.6x
+"2023, 3y, end",variant: item,S1_charts_only,5,0.4444316249834722,3.0x,1.7x
+"2023, 3y, end",variant: item,S1_numbers_only,5,0.7300654789793304,4.9x,2.7x
+"2023, 3y, end",variant: item,S1_questions_only,5,0.4684463929993198,3.2x,1.8x
+"2023, 3y, peak",rule,Rule: debt safety (Q10),5,1.5866052511412723,4.6x,3.8x
+"2023, 3y, peak",rule,Rule: momentum (12 months before entry),5,1.3380373055720387,3.8x,3.2x
+"2023, 3y, peak",rule,Rule: profitability (Q05),5,1.5545787719729962,4.5x,3.7x
+"2023, 3y, peak",rule,Rule: revenue growth (Q01),5,1.1216540001441067,3.2x,2.7x
+"2023, 3y, peak",variant: component,CORE_only (N_cov + FS),5,0.5433280247407799,1.6x,1.3x
+"2023, 3y, peak",variant: component,"FINAL_without_FS (N_cov, QL, RT)",5,1.0924552548825546,3.1x,2.6x
+"2023, 3y, peak",variant: component,"FINAL_without_RAG (N_cov, FS, RT)",5,1.2275344757010005,3.5x,2.9x
+"2023, 3y, peak",variant: component,"FINAL_without_tone (N_cov, FS, QL)",5,0.5433280247407799,1.6x,1.3x
+"2023, 3y, peak",variant: component,FS_only,5,0.5433280247407799,1.6x,1.3x
+"2023, 3y, peak",variant: component,N_cov_only,5,0.8149390925390799,2.3x,1.9x
+"2023, 3y, peak",variant: component,QL_only (RAG answers),5,1.5897105931683178,4.6x,3.8x
+"2023, 3y, peak",variant: component,RT_only (report tone),5,1.4524060391244056,4.2x,3.5x
+"2023, 3y, peak",variant: component,TEXT_only (QL + RT),5,0.8434968567107706,2.4x,2.0x
+"2023, 3y, peak",variant: component,blend_0.4_CORE_0.6_TEXT,5,1.0752142173719035,3.1x,2.6x
+"2023, 3y, peak",variant: component,blend_0.6_CORE_0.4_TEXT,5,1.1027216460674265,3.2x,2.6x
+"2023, 3y, peak",variant: item,S1_charts_only,5,0.9677220038879927,2.8x,2.3x
+"2023, 3y, peak",variant: item,S1_numbers_only,5,1.182631232190906,3.4x,2.8x
+"2023, 3y, peak",variant: item,S1_questions_only,5,0.9436420047900926,2.7x,2.2x

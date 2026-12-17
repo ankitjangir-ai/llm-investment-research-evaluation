@@ -1,0 +1,112 @@
+item,sub_metric,what_it_measures,direction_in_code_now,A_general,B_capital_intensive,C_banks_nbfc,direction_basis,cap_or_note
+Q01,rev_cagr,Revenue CAGR over the window,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",for banks the extracted 'revenue' must be checked (interest income vs total income)
+Q01,pos_growth_share,Share of years with positive revenue growth,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q02,pat_minus_rev,PAT CAGR minus revenue CAGR,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",banks: use profit growth vs net interest income growth (not built)
+Q02,ebitda_minus_rev,EBITDA CAGR minus revenue CAGR,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",EBITDA is not meaningful for banks
+Q02,eps_cagr,EPS CAGR,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",restated for bonus/split by BONUS_RESTATE
+Q03,cv_rev_growth,Variation (CV) of revenue growth,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",needs >= 3 observations
+Q03,cv_ebitda_margin,Variation (CV) of EBITDA margin,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",banks: use variation of net interest margin (not built)
+Q03,loss_or_dip_count,Loss years plus profit dips,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+Q04,top_segment_share,Largest segment share of revenue,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",not built (no multi-segment report to validate on)
+Q04,largest_geography_share,Larger of domestic and foreign revenue share,-1,lower,lower,,"my assumption, needs approval",read from the geography table; direction assumed (less concentration is better)
+Q04,major_customer_share,Revenue share of customers above 10%,-1,lower,lower,,"my assumption, needs approval",found for few companies; not scored with < 2 companies
+Q05,op_margin_level,"Operating margin, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",banks: use net interest margin (not built)
+Q05,op_margin_change,"Operating margin, change over the window",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q05,ebitda_margin_level,"EBITDA margin, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",banks: use net interest margin (not built)
+Q05,ebitda_margin_change,"EBITDA margin, change over the window",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q05,net_margin_level,"Net margin, latest level",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q05,net_margin_change,"Net margin, change over the window",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q06,roe_level,"ROE, latest level",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q06,roe_change,"ROE, change over the window",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q06,roce_level,"ROCE, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",banks: use ROA (not built)
+Q06,roce_change,"ROCE, change over the window",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q06,asset_turnover_level,"Asset turnover, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",banks: use ROA (not built)
+Q06,asset_turnover_change,"Asset turnover, change over the window",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q07,other_income_share_pbt,Other income as share of profit before tax,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",if_available; banks: other income is normal business
+Q07,exceptional_share_pbt,Exceptional items as share of profit before tax,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+Q08,cfo_pat,Operating cash flow / PAT,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 1.5; missing if PAT <= 0; bank cash flow is not comparable
+Q08,cfo_ebitda,Operating cash flow / EBITDA,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q08,accruals_ratio,(PAT - CFO) / total assets,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q08,recv_growth_minus_rev_growth,Receivables growth minus revenue growth,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q09,fcf_margin,Free cash flow / revenue,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capital-intensive build-out years can be negative; judge with caution
+Q09,fcf_pat,Free cash flow / PAT,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+Q10,debt_equity,Interest-bearing debt / equity,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",zero debt ties at the best rank; banks: debt is the business
+Q10,net_debt_ebitda,Net debt / EBITDA,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",net cash = best; missing if EBITDA <= 0
+Q10,debt_assets,Interest-bearing debt / total assets,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+Q11,ebit_cover,EBIT / finance costs,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 20x; zero finance cost = cap; group B cap may need to be lower (assumption)
+Q11,ebitda_cover,EBITDA / finance costs,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 20x
+Q11,finance_cost_change,Change in finance costs,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q12,current_ratio,Current assets / current liabilities,1,"higher, capped at 2","higher, capped at 2",,"protocol files (questions/charts JSON, scoring table)","cap 2.0, no extra credit above"
+Q12,quick_ratio,(Current assets - inventory) / current liabilities,1,"higher, capped at 1","higher, capped at 1",,"protocol files (questions/charts JSON, scoring table)",cap 1.0
+Q12,cash_ratio,Cash / current liabilities,1,"higher, capped at 0.5","higher, capped at 0.5",,"protocol files (questions/charts JSON, scoring table)",cap 0.5
+Q13,dso,Receivable days,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+Q13,dio,Inventory days,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",not meaningful for IT and other service companies (leave missing when inventory is nil)
+Q13,nwc_revenue,(Current assets - current liabilities) / revenue,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q14,share_improved,Share of 7 core metrics that improved vs last year,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",total assets excluded (direction unclear); banks: debt and EBITDA parts do not apply
+Q15,pe,Price / earnings at entry date,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",low can mean distressed; missing if earnings <= 0
+Q15,pb,Price / book at entry date,-1,lower,lower,lower (read with ROE),"protocol files (questions/charts JSON, scoring table)",missing if equity <= 0
+Q15,ev_ebitda,EV / EBITDA at entry date,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",not computed for banks (skip_ev)
+Q16,pe_vs_own,P/E divided by own 5-year median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",needs >= 3 historical points
+Q16,pb_vs_own,P/B divided by own 5-year median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+Q16,ev_vs_own,EV/EBITDA divided by own 5-year median,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q16,pe_vs_peers,P/E divided by sector peer median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",needs peers in the universe
+Q16,pb_vs_peers,P/B divided by sector peer median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+Q16,ev_vs_peers,EV/EBITDA divided by sector peer median,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+Q17,implied_growth,Growth implied by the price (reverse DCF),-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",missing if FCF <= 0; banks: FCF not meaningful
+Q19,stressed_cover,Interest cover after a 10% revenue fall (using DOL),1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 20x; needs 2 years
+Q20,incremental_roce,Change in EBIT / change in capital employed,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",missing if capital employed did not increase
+Q21,eps_cagr,EPS CAGR,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q21,dps_growth,Dividend per share growth,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q21,dividend_year_share,Share of years with a dividend,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+Q21,share_count_change,Change in share count,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",adjusted for bonus/split
+Q22,auditor_flag,Auditor report flag 0 clean / 1 emphasis of matter / 2 qualified or going concern,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",standalone report only
+Q22,promoter_holding_change,Promoter holding change (percentage points),1,higher,higher,higher,"my assumption, needs approval",direction assumed (rising promoter stake = confidence)
+Q22,pledged_pct,Promoter shares pledged (%),-1,lower,lower,lower,"my assumption, needs approval",never found in the four reports
+Q22,contingent_to_networth,Contingent liabilities / net worth,-1,lower,lower,lower,"my assumption, needs approval",plausible range 0 to 20
+Q22,rpt_pct_revenue,Related-party transactions / revenue,-1,lower,lower,lower,"my assumption, needs approval",switched off (not validated)
+Q22,kmp_pct_pat,Key management pay / PAT,-1,lower,lower,lower,"my assumption, needs approval",plausible range 0 to 0.25; missing for some companies
+C1,revenue_growth_yoy,"Revenue growth, latest year",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C1,ebit_growth_yoy,"EBIT growth, latest year",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C1,ebitda_growth_yoy,"EBITDA growth, latest year",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C1,pat_growth_yoy,"PAT growth, latest year",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C1,cagr_revenue,Revenue CAGR,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C1,cagr_ebit,EBIT CAGR,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C1,cagr_ebitda,EBITDA CAGR,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C1,cagr_pat,PAT CAGR,1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C2,operating_profit_margin_level,"Operating margin, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C2,operating_profit_margin_change,"Operating margin, change",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C2,ebitda_margin_level,"EBITDA margin, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C2,ebitda_margin_change,"EBITDA margin, change",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C2,net_profit_margin_level,"Net margin, latest level",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C2,net_profit_margin_change,"Net margin, change",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C2,roe_level,"ROE, latest level",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C2,roe_change,"ROE, change",1,higher,higher,higher,"protocol files (questions/charts JSON, scoring table)",
+C2,roce_level,"ROCE, latest level",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C2,roce_change,"ROCE, change",1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C3,fcf_margin,Free cash flow / revenue,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C3,cash_conversion,Operating cash flow / PAT,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 1.5
+C3,ocf_to_revenue,Operating cash flow / revenue,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",
+C4,debt_to_equity,Debt / equity,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+C4,net_debt_to_ebitda,Net debt / EBITDA,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+C4,interest_coverage,EBIT / finance costs,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",capped at 20x
+C5,current_ratio,Current ratio,1,"higher, capped at 2","higher, capped at 2",,"protocol files (questions/charts JSON, scoring table)",
+C5,receivables_days,Receivable days,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+C5,inventory_days,Inventory days,-1,lower,lower (vs sector),,"protocol files (questions/charts JSON, scoring table)",
+C6,mean_dir_yoy,Mean direction-adjusted year-on-year change over 8 metrics,1,higher,higher,,"protocol files (questions/charts JSON, scoring table)",debt/cost metrics enter with their own direction; winsorised
+C7,pe_ratio_vs_peers,P/E divided by sector median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+C7,price_to_book_vs_peers,P/B divided by sector median,-1,lower,lower,lower,"protocol files (questions/charts JSON, scoring table)",
+C7,ev_to_ebitda_vs_peers,EV/EBITDA divided by sector median,-1,lower,lower,,"protocol files (questions/charts JSON, scoring table)",
+M4,rt_net_tone,"(Positive - negative words) / (positive + negative), Loughran-McDonald, management discussion text",1,higher,higher,higher,"my assumption, needs approval",same section for every company; missing if the section is not found (the current code falls back to the whole report)
+M4,rt_negative_share,Negative words / all words,-1,lower,lower,lower,"my assumption, needs approval",
+M4,rt_net_tone_change,Net tone minus last year's net tone,1,higher,higher,higher,"my assumption, needs approval",
+M5,piotroski_share_passed,Share of available Piotroski signals that pass,1,higher,higher,,"my assumption, needs approval",zero-debt tie in the leverage signal is a known bug (0 to 0 counts as a fail); gross margin uses a materials proxy
+M5,altman_z_without_RE,Altman Z'' without the retained-earnings term,1,higher,higher (vs sector),,"my assumption, needs approval",not valid for banks; dominated by cash-rich balance sheets
+M3,qual_score_<item>,"Paper judgement question, 0-100 probability-weighted score",1,higher,higher,higher,paper / my assumption,only items that separate companies (spread rule); saturated near the top today
+BANK,gross_npa_ratio,Gross NPA / gross advances,not in code,,,lower,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,net_npa_ratio,Net NPA / net advances,not in code,,,lower,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,capital_adequacy_ratio,Capital adequacy ratio,not in code,,,higher,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,net_interest_margin,Net interest margin,not in code,,,higher,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,roa,Return on assets,not in code,,,higher,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,casa_ratio,CASA / deposits,not in code,,,higher,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,cost_to_income,Operating cost / income,not in code,,,lower,"my assumption, needs approval",bank-specific metric; NOT extracted today
+BANK,provision_coverage,Provision coverage ratio,not in code,,,higher,"my assumption, needs approval",bank-specific metric; NOT extracted today

@@ -1,0 +1,235 @@
+cohort,symbol,fy,variable,value_filled,note
+2023,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,COALINDIA,2019,shareholders_equity,26860.7,"page 24, column 1, unit x1e0 (from total assets 132718.83 against 132718.83)"
+2023,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2018,operating_cash_flow,4.0,"page 154, unit x1e0 (from pat)"
+2023,HINDUNILVR,2019,operating_cash_flow,5728.0,"page 98, unit x1e0 (from pbt)"
+2023,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2023,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2023,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2023,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2023,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2023,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2023,IDEA,2021,shareholders_equity,-38228.0,"page 222, column 1, unit x1e-1 (from total assets 2034806.0 against 203480.6)"
+2023,IDEA,2022,shareholders_equity,-61964.8,"page 246, column 1, unit x1e-1 (from total assets 1940291.0 against 194029.1)"
+2023,IDEA,2023,shareholders_equity,-74359.1,"page 256, column 1, unit x1e-1 (from total assets 2072427.0 against 207242.7)"
+2023,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2023,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2023,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2023,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2023,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2023,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2019,operating_cash_flow,16391.83,"page 379, unit x1e0 (from pat)"
+2023,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2023,NTPC,2022,operating_cash_flow,41788.23,"page 478, unit x1e0 (from pbt)"
+2023,NTPC,2023,operating_cash_flow,40051.55,"page 484, unit x1e0 (from pbt)"
+2023,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2023,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2023,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2023,TATASTEEL,2023,shareholders_equity,105175.21,"page 433, column 1, unit x1e0 (from total assets 288021.74 against 288021.74)"
+2023,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2023,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2023,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2023,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2023,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,BAJAJ_AUTO,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,BHARTIHEXA,2024,operating_cash_flow,,"NOT FILLED: page 73: operating cash flow row found, but no profit row to confirm the unit"
+2025,BHARTIHEXA,2024,operating_cash_flow,,"NOT FILLED: page 73: operating cash flow row found, but no profit row to confirm the unit"
+2025,BHARTIHEXA,2024,operating_cash_flow,,"NOT FILLED: page 73: operating cash flow row found, but no profit row to confirm the unit"
+2025,COALINDIA,2019,shareholders_equity,26860.7,"page 24, column 1, unit x1e0 (from total assets 132718.83 against 132718.83)"
+2025,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HAL,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2018,operating_cash_flow,4.0,"page 154, unit x1e0 (from pat)"
+2025,HINDUNILVR,2019,operating_cash_flow,5728.0,"page 98, unit x1e0 (from pbt)"
+2025,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2020,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2021,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2025,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2025,HINDUNILVR,2022,operating_cash_flow,,"NOT FILLED: page 115: profit on the page does not match v4 by a power of ten (-7526.0 against {'pbt': 11739.0, 'pat': 8818.0})"
+2025,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2025,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2025,HINDUNILVR,2023,operating_cash_flow,,"NOT FILLED: page 161: operating cash flow row found, but no profit row to confirm the unit"
+2025,HINDUNILVR,2024,operating_cash_flow,,"NOT FILLED: page 180: profit on the page does not match v4 by a power of ten (-9416.0 against {'pbt': 13926.0, 'pat': 10282.0})"
+2025,HINDUNILVR,2024,operating_cash_flow,,"NOT FILLED: page 180: profit on the page does not match v4 by a power of ten (-9416.0 against {'pbt': 13926.0, 'pat': 10282.0})"
+2025,HINDUNILVR,2024,operating_cash_flow,,"NOT FILLED: page 180: profit on the page does not match v4 by a power of ten (-9416.0 against {'pbt': 13926.0, 'pat': 10282.0})"
+2025,HINDUNILVR,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2025,operating_cash_flow,,"NOT FILLED: page 147: profit on the page does not match v4 by a power of ten (-12453.0 against {'pbt': 14415.0, 'pat': 10671.0})"
+2025,HINDUNILVR,2025,operating_cash_flow,,"NOT FILLED: page 147: profit on the page does not match v4 by a power of ten (-12453.0 against {'pbt': 14415.0, 'pat': 10671.0})"
+2025,HINDUNILVR,2025,operating_cash_flow,,"NOT FILLED: page 147: profit on the page does not match v4 by a power of ten (-12453.0 against {'pbt': 14415.0, 'pat': 10671.0})"
+2025,HINDUNILVR,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HINDUNILVR,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,HYUNDAI,2025,operating_cash_flow,9356.725,"page 138, unit x1e-1 (from pat)"
+2025,IDEA,2021,shareholders_equity,-38228.0,"page 222, column 1, unit x1e-1 (from total assets 2034806.0 against 203480.6)"
+2025,IDEA,2022,shareholders_equity,-61964.8,"page 246, column 1, unit x1e-1 (from total assets 1940291.0 against 194029.1)"
+2025,IDEA,2023,shareholders_equity,-74359.1,"page 256, column 1, unit x1e-1 (from total assets 2072427.0 against 207242.7)"
+2025,IDEA,2024,shareholders_equity,-104166.8,"page 257, column 1, unit x1e-1 (from total assets 1849977.0 against 184997.7)"
+2025,IDEA,2025,shareholders_equity,-70320.2,"page 259, column 1, unit x1e-1 (from total assets 1978666.0 against 197866.6)"
+2025,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,INDHOTEL,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,INDHOTEL,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2018,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2019,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,ITC,2025,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2025,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2025,LTM,2023,operating_cash_flow,,"NOT FILLED: page 166: profit on the page does not match v4 by a power of ten (44103.0 against {'pbt': 5791.5, 'pat': None})"
+2025,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,NAUKRI,2018,operating_cash_flow,,NOT FILLED: no cash flow statement with an operating activities row found
+2025,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2019,operating_cash_flow,,"NOT FILLED: page 205: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2020,operating_cash_flow,,"NOT FILLED: page 226: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2025,NAUKRI,2021,operating_cash_flow,,"NOT FILLED: page 246: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2018,operating_cash_flow,,"NOT FILLED: page 380: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2019,operating_cash_flow,16391.83,"page 379, unit x1e0 (from pat)"
+2025,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2020,operating_cash_flow,,"NOT FILLED: page 321: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2021,operating_cash_flow,,"NOT FILLED: page 504: operating cash flow row found, but no profit row to confirm the unit"
+2025,NTPC,2022,operating_cash_flow,41788.23,"page 478, unit x1e0 (from pbt)"
+2025,NTPC,2023,operating_cash_flow,40051.55,"page 484, unit x1e0 (from pbt)"
+2025,NTPC,2025,operating_cash_flow,50435.95,"page 266, unit x1e0 (from pbt)"
+2025,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,PERSISTENT,2020,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2022,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2023,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,SIEMENS,2024,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2025,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2025,TATACOMM,2018,operating_cash_flow,,"NOT FILLED: page 208: operating cash flow row found, but no profit row to confirm the unit"
+2025,TATASTEEL,2023,shareholders_equity,105175.21,"page 433, column 1, unit x1e0 (from total assets 288021.74 against 288021.74)"
+2025,TATASTEEL,2024,shareholders_equity,92432.74,"page 431, column 1, unit x1e0 (from total assets 273423.5 against 273423.5)"
+2025,TATASTEEL,2025,shareholders_equity,91352.78,"page 404, column 1, unit x1e0 (from total assets 279394.8 against 279394.8)"
+2025,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2025,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2025,TMPV,2019,operating_cash_flow,,"NOT FILLED: page 50: operating cash flow row found, but no profit row to confirm the unit"
+2025,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,TMPV,2021,shareholders_equity,,NOT FILLED: no balance sheet with total equity and total assets found
+2025,WIPRO,2025,operating_cash_flow,16942.6,"page 276, unit x1e-1 (from pat)"

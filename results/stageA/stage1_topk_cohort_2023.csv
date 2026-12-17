@@ -1,0 +1,19 @@
+cohort,portfolio,K_requested,K_selected,rank,symbol,sector,score
+2023,overall_topK,3,3,1,ABB,Capital Goods,0.7663059163059163
+2023,overall_topK,3,3,2,M&M,Autos,0.7650966183574879
+2023,overall_topK,3,3,3,SIEMENS,Capital Goods,0.7650966183574879
+2023,overall_topK,5,5,1,ABB,Capital Goods,0.7663059163059163
+2023,overall_topK,5,5,2,M&M,Autos,0.7650966183574879
+2023,overall_topK,5,5,3,SIEMENS,Capital Goods,0.7650966183574879
+2023,overall_topK,5,5,4,DIVISLAB,Healthcare,0.6331521739130435
+2023,overall_topK,5,5,5,TCS,IT,0.6266000654277755
+2023,best_per_sector,10,10,1,HAL,Capital Goods,0.7343614718614719
+2023,best_per_sector,10,10,2,DMART,Consumer Services,0.7334150326797385
+2023,best_per_sector,10,10,3,COALINDIA,Oil & Gas,0.7070565907522429
+2023,best_per_sector,10,10,4,BAJAJ_AUTO,Autos,0.7000000000000001
+2023,best_per_sector,10,10,5,TCS,IT,0.6311237373737373
+2023,best_per_sector,10,10,6,BHARTIARTL,Telecom,0.6305555555555555
+2023,best_per_sector,10,10,7,ADANIPOWER,Power,0.6097853535353536
+2023,best_per_sector,10,10,8,BRITANNIA,FMCG,0.6041666666666667
+2023,best_per_sector,10,10,9,HINDZINC,Metals & Mining,0.5846825396825396
+2023,best_per_sector,10,10,10,MAXHEALTH,Healthcare,0.5617149758454106

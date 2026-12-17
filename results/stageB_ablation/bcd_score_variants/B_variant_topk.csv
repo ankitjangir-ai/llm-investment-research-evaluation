@@ -1,0 +1,1441 @@
+cohort,family,variant,portfolio,rank,symbol
+2023,component,CORE_only (N_cov + FS),top_3,1,DMART
+2023,component,CORE_only (N_cov + FS),top_3,2,TCS
+2023,component,CORE_only (N_cov + FS),top_3,3,LTM
+2023,component,CORE_only (N_cov + FS),top_5,1,DMART
+2023,component,CORE_only (N_cov + FS),top_5,2,TCS
+2023,component,CORE_only (N_cov + FS),top_5,3,LTM
+2023,component,CORE_only (N_cov + FS),top_5,4,MAXHEALTH
+2023,component,CORE_only (N_cov + FS),top_5,5,CIPLA
+2023,component,CORE_only (N_cov + FS),top_10,1,DMART
+2023,component,CORE_only (N_cov + FS),top_10,2,TCS
+2023,component,CORE_only (N_cov + FS),top_10,3,LTM
+2023,component,CORE_only (N_cov + FS),top_10,4,MAXHEALTH
+2023,component,CORE_only (N_cov + FS),top_10,5,CIPLA
+2023,component,CORE_only (N_cov + FS),top_10,6,COALINDIA
+2023,component,CORE_only (N_cov + FS),top_10,7,WIPRO
+2023,component,CORE_only (N_cov + FS),top_10,8,PERSISTENT
+2023,component,CORE_only (N_cov + FS),top_10,9,NESTLEIND
+2023,component,CORE_only (N_cov + FS),top_10,10,BEL
+2023,component,FINAL_0.5_0.5 (main),top_3,1,MAXHEALTH
+2023,component,FINAL_0.5_0.5 (main),top_3,2,CIPLA
+2023,component,FINAL_0.5_0.5 (main),top_3,3,BRITANNIA
+2023,component,FINAL_0.5_0.5 (main),top_5,1,MAXHEALTH
+2023,component,FINAL_0.5_0.5 (main),top_5,2,CIPLA
+2023,component,FINAL_0.5_0.5 (main),top_5,3,BRITANNIA
+2023,component,FINAL_0.5_0.5 (main),top_5,4,BEL
+2023,component,FINAL_0.5_0.5 (main),top_5,5,TATAPOWER
+2023,component,FINAL_0.5_0.5 (main),top_10,1,MAXHEALTH
+2023,component,FINAL_0.5_0.5 (main),top_10,2,CIPLA
+2023,component,FINAL_0.5_0.5 (main),top_10,3,BRITANNIA
+2023,component,FINAL_0.5_0.5 (main),top_10,4,BEL
+2023,component,FINAL_0.5_0.5 (main),top_10,5,TATAPOWER
+2023,component,FINAL_0.5_0.5 (main),top_10,6,COALINDIA
+2023,component,FINAL_0.5_0.5 (main),top_10,7,TATACOMM
+2023,component,FINAL_0.5_0.5 (main),top_10,8,HINDZINC
+2023,component,FINAL_0.5_0.5 (main),top_10,9,PERSISTENT
+2023,component,FINAL_0.5_0.5 (main),top_10,10,BHARTIARTL
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,1,BHARTIARTL
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,2,HINDZINC
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,3,MAXHEALTH
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,1,BHARTIARTL
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,2,HINDZINC
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,3,MAXHEALTH
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,4,TATAPOWER
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,5,CIPLA
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,1,BHARTIARTL
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,2,HINDZINC
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,3,MAXHEALTH
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,4,TATAPOWER
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,5,CIPLA
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,6,BEL
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,7,COALINDIA
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,8,IOC
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,9,TATACOMM
+2023,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,10,BRITANNIA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,1,CIPLA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,2,MAXHEALTH
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,3,HINDZINC
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,1,CIPLA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,2,MAXHEALTH
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,3,HINDZINC
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,4,BRITANNIA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,5,BEL
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,1,CIPLA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,2,MAXHEALTH
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,3,HINDZINC
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,4,BRITANNIA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,5,BEL
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,6,COALINDIA
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,7,PERSISTENT
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,8,BHARTIARTL
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,9,TRENT
+2023,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,10,WIPRO
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,1,DMART
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,2,TCS
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,3,MAXHEALTH
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,1,DMART
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,2,TCS
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,3,MAXHEALTH
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,4,LTM
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,5,CIPLA
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,1,DMART
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,2,TCS
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,3,MAXHEALTH
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,4,LTM
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,5,CIPLA
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,6,COALINDIA
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,7,WIPRO
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,8,PERSISTENT
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,9,NESTLEIND
+2023,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,10,BEL
+2023,component,FS_only,top_3,1,DMART
+2023,component,FS_only,top_3,2,CIPLA
+2023,component,FS_only,top_3,3,TCS
+2023,component,FS_only,top_5,1,DMART
+2023,component,FS_only,top_5,2,CIPLA
+2023,component,FS_only,top_5,3,TCS
+2023,component,FS_only,top_5,4,LTM
+2023,component,FS_only,top_5,5,MAXHEALTH
+2023,component,FS_only,top_10,1,DMART
+2023,component,FS_only,top_10,2,CIPLA
+2023,component,FS_only,top_10,3,TCS
+2023,component,FS_only,top_10,4,LTM
+2023,component,FS_only,top_10,5,MAXHEALTH
+2023,component,FS_only,top_10,6,BRITANNIA
+2023,component,FS_only,top_10,7,WIPRO
+2023,component,FS_only,top_10,8,PERSISTENT
+2023,component,FS_only,top_10,9,BEL
+2023,component,FS_only,top_10,10,COALINDIA
+2023,component,N_cov_only,top_3,1,HAL
+2023,component,N_cov_only,top_3,2,COALINDIA
+2023,component,N_cov_only,top_3,3,NESTLEIND
+2023,component,N_cov_only,top_5,1,HAL
+2023,component,N_cov_only,top_5,2,COALINDIA
+2023,component,N_cov_only,top_5,3,NESTLEIND
+2023,component,N_cov_only,top_5,4,DMART
+2023,component,N_cov_only,top_5,5,TCS
+2023,component,N_cov_only,top_10,1,HAL
+2023,component,N_cov_only,top_10,2,COALINDIA
+2023,component,N_cov_only,top_10,3,NESTLEIND
+2023,component,N_cov_only,top_10,4,DMART
+2023,component,N_cov_only,top_10,5,TCS
+2023,component,N_cov_only,top_10,6,MAXHEALTH
+2023,component,N_cov_only,top_10,7,VBL
+2023,component,N_cov_only,top_10,8,LTM
+2023,component,N_cov_only,top_10,9,BHARTIARTL
+2023,component,N_cov_only,top_10,10,BEL
+2023,component,QL_only (RAG answers),top_3,1,INDHOTEL
+2023,component,QL_only (RAG answers),top_3,2,MAZDOCK
+2023,component,QL_only (RAG answers),top_3,3,TMPV
+2023,component,QL_only (RAG answers),top_5,1,INDHOTEL
+2023,component,QL_only (RAG answers),top_5,2,MAZDOCK
+2023,component,QL_only (RAG answers),top_5,3,TMPV
+2023,component,QL_only (RAG answers),top_5,4,TORNTPHARM
+2023,component,QL_only (RAG answers),top_5,5,HINDZINC
+2023,component,QL_only (RAG answers),top_10,1,INDHOTEL
+2023,component,QL_only (RAG answers),top_10,2,MAZDOCK
+2023,component,QL_only (RAG answers),top_10,3,TMPV
+2023,component,QL_only (RAG answers),top_10,4,TORNTPHARM
+2023,component,QL_only (RAG answers),top_10,5,HINDZINC
+2023,component,QL_only (RAG answers),top_10,6,ABB
+2023,component,QL_only (RAG answers),top_10,7,BHARTIARTL
+2023,component,QL_only (RAG answers),top_10,8,LTM
+2023,component,QL_only (RAG answers),top_10,9,TRENT
+2023,component,QL_only (RAG answers),top_10,10,CIPLA
+2023,component,RT_only (report tone),top_3,1,BHARTIARTL
+2023,component,RT_only (report tone),top_3,2,TRENT
+2023,component,RT_only (report tone),top_3,3,CIPLA
+2023,component,RT_only (report tone),top_5,1,BHARTIARTL
+2023,component,RT_only (report tone),top_5,2,TRENT
+2023,component,RT_only (report tone),top_5,3,CIPLA
+2023,component,RT_only (report tone),top_5,4,HINDZINC
+2023,component,RT_only (report tone),top_5,5,TATAPOWER
+2023,component,RT_only (report tone),top_10,1,BHARTIARTL
+2023,component,RT_only (report tone),top_10,2,TRENT
+2023,component,RT_only (report tone),top_10,3,CIPLA
+2023,component,RT_only (report tone),top_10,4,HINDZINC
+2023,component,RT_only (report tone),top_10,5,TATAPOWER
+2023,component,RT_only (report tone),top_10,6,IOC
+2023,component,RT_only (report tone),top_10,7,ADANIENT
+2023,component,RT_only (report tone),top_10,8,BRITANNIA
+2023,component,RT_only (report tone),top_10,9,RELIANCE
+2023,component,RT_only (report tone),top_10,10,TATACOMM
+2023,component,TEXT_only (QL + RT),top_3,1,TATAPOWER
+2023,component,TEXT_only (QL + RT),top_3,2,IOC
+2023,component,TEXT_only (QL + RT),top_3,3,BRITANNIA
+2023,component,TEXT_only (QL + RT),top_5,1,TATAPOWER
+2023,component,TEXT_only (QL + RT),top_5,2,IOC
+2023,component,TEXT_only (QL + RT),top_5,3,BRITANNIA
+2023,component,TEXT_only (QL + RT),top_5,4,TATACOMM
+2023,component,TEXT_only (QL + RT),top_5,5,BHARTIARTL
+2023,component,TEXT_only (QL + RT),top_10,1,TATAPOWER
+2023,component,TEXT_only (QL + RT),top_10,2,IOC
+2023,component,TEXT_only (QL + RT),top_10,3,BRITANNIA
+2023,component,TEXT_only (QL + RT),top_10,4,TATACOMM
+2023,component,TEXT_only (QL + RT),top_10,5,BHARTIARTL
+2023,component,TEXT_only (QL + RT),top_10,6,BEL
+2023,component,TEXT_only (QL + RT),top_10,7,TRENT
+2023,component,TEXT_only (QL + RT),top_10,8,HINDZINC
+2023,component,TEXT_only (QL + RT),top_10,9,MAXHEALTH
+2023,component,TEXT_only (QL + RT),top_10,10,CIPLA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_3,1,BRITANNIA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_3,2,MAXHEALTH
+2023,component,blend_0.4_CORE_0.6_TEXT,top_3,3,CIPLA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_5,1,BRITANNIA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_5,2,MAXHEALTH
+2023,component,blend_0.4_CORE_0.6_TEXT,top_5,3,CIPLA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_5,4,TATAPOWER
+2023,component,blend_0.4_CORE_0.6_TEXT,top_5,5,BEL
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,1,BRITANNIA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,2,MAXHEALTH
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,3,CIPLA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,4,TATAPOWER
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,5,BEL
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,6,TATACOMM
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,7,HINDZINC
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,8,COALINDIA
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,9,BHARTIARTL
+2023,component,blend_0.4_CORE_0.6_TEXT,top_10,10,IOC
+2023,component,blend_0.6_CORE_0.4_TEXT,top_3,1,MAXHEALTH
+2023,component,blend_0.6_CORE_0.4_TEXT,top_3,2,CIPLA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_3,3,BRITANNIA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_5,1,MAXHEALTH
+2023,component,blend_0.6_CORE_0.4_TEXT,top_5,2,CIPLA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_5,3,BRITANNIA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_5,4,BEL
+2023,component,blend_0.6_CORE_0.4_TEXT,top_5,5,COALINDIA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,1,MAXHEALTH
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,2,CIPLA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,3,BRITANNIA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,4,BEL
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,5,COALINDIA
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,6,TATAPOWER
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,7,HINDZINC
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,8,PERSISTENT
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,9,TATACOMM
+2023,component,blend_0.6_CORE_0.4_TEXT,top_10,10,LTM
+2023,item,S1_charts_only,top_3,1,ABB
+2023,item,S1_charts_only,top_3,2,LTM
+2023,item,S1_charts_only,top_3,3,ADANIGREEN
+2023,item,S1_charts_only,top_5,1,ABB
+2023,item,S1_charts_only,top_5,2,LTM
+2023,item,S1_charts_only,top_5,3,ADANIGREEN
+2023,item,S1_charts_only,top_5,4,MAXHEALTH
+2023,item,S1_charts_only,top_5,5,COALINDIA
+2023,item,S1_charts_only,top_10,1,ABB
+2023,item,S1_charts_only,top_10,2,LTM
+2023,item,S1_charts_only,top_10,3,ADANIGREEN
+2023,item,S1_charts_only,top_10,4,MAXHEALTH
+2023,item,S1_charts_only,top_10,5,COALINDIA
+2023,item,S1_charts_only,top_10,6,DMART
+2023,item,S1_charts_only,top_10,7,PERSISTENT
+2023,item,S1_charts_only,top_10,8,HAL
+2023,item,S1_charts_only,top_10,9,BRITANNIA
+2023,item,S1_charts_only,top_10,10,VBL
+2023,item,S1_full (29 items),top_3,1,ABB
+2023,item,S1_full (29 items),top_3,2,M&M
+2023,item,S1_full (29 items),top_3,3,SIEMENS
+2023,item,S1_full (29 items),top_5,1,ABB
+2023,item,S1_full (29 items),top_5,2,M&M
+2023,item,S1_full (29 items),top_5,3,SIEMENS
+2023,item,S1_full (29 items),top_5,4,DIVISLAB
+2023,item,S1_full (29 items),top_5,5,TCS
+2023,item,S1_full (29 items),top_10,1,ABB
+2023,item,S1_full (29 items),top_10,2,M&M
+2023,item,S1_full (29 items),top_10,3,SIEMENS
+2023,item,S1_full (29 items),top_10,4,DIVISLAB
+2023,item,S1_full (29 items),top_10,5,TCS
+2023,item,S1_full (29 items),top_10,6,LTM
+2023,item,S1_full (29 items),top_10,7,NESTLEIND
+2023,item,S1_full (29 items),top_10,8,PERSISTENT
+2023,item,S1_full (29 items),top_10,9,HINDZINC
+2023,item,S1_full (29 items),top_10,10,HAL
+2023,item,S1_numbers_only,top_3,1,ABB
+2023,item,S1_numbers_only,top_3,2,M&M
+2023,item,S1_numbers_only,top_3,3,SIEMENS
+2023,item,S1_numbers_only,top_5,1,ABB
+2023,item,S1_numbers_only,top_5,2,M&M
+2023,item,S1_numbers_only,top_5,3,SIEMENS
+2023,item,S1_numbers_only,top_5,4,DIVISLAB
+2023,item,S1_numbers_only,top_5,5,TCS
+2023,item,S1_numbers_only,top_10,1,ABB
+2023,item,S1_numbers_only,top_10,2,M&M
+2023,item,S1_numbers_only,top_10,3,SIEMENS
+2023,item,S1_numbers_only,top_10,4,DIVISLAB
+2023,item,S1_numbers_only,top_10,5,TCS
+2023,item,S1_numbers_only,top_10,6,LTM
+2023,item,S1_numbers_only,top_10,7,NESTLEIND
+2023,item,S1_numbers_only,top_10,8,PERSISTENT
+2023,item,S1_numbers_only,top_10,9,HINDZINC
+2023,item,S1_numbers_only,top_10,10,HAL
+2023,item,S1_questions_only,top_3,1,M&M
+2023,item,S1_questions_only,top_3,2,SIEMENS
+2023,item,S1_questions_only,top_3,3,ABB
+2023,item,S1_questions_only,top_5,1,M&M
+2023,item,S1_questions_only,top_5,2,SIEMENS
+2023,item,S1_questions_only,top_5,3,ABB
+2023,item,S1_questions_only,top_5,4,TCS
+2023,item,S1_questions_only,top_5,5,NESTLEIND
+2023,item,S1_questions_only,top_10,1,M&M
+2023,item,S1_questions_only,top_10,2,SIEMENS
+2023,item,S1_questions_only,top_10,3,ABB
+2023,item,S1_questions_only,top_10,4,TCS
+2023,item,S1_questions_only,top_10,5,NESTLEIND
+2023,item,S1_questions_only,top_10,6,DIVISLAB
+2023,item,S1_questions_only,top_10,7,HINDZINC
+2023,item,S1_questions_only,top_10,8,PERSISTENT
+2023,item,S1_questions_only,top_10,9,BHARTIARTL
+2023,item,S1_questions_only,top_10,10,HAL
+2023,item,S1_without_C1,top_3,1,ABB
+2023,item,S1_without_C1,top_3,2,M&M
+2023,item,S1_without_C1,top_3,3,SIEMENS
+2023,item,S1_without_C1,top_5,1,ABB
+2023,item,S1_without_C1,top_5,2,M&M
+2023,item,S1_without_C1,top_5,3,SIEMENS
+2023,item,S1_without_C1,top_5,4,TCS
+2023,item,S1_without_C1,top_5,5,DIVISLAB
+2023,item,S1_without_C1,top_10,1,ABB
+2023,item,S1_without_C1,top_10,2,M&M
+2023,item,S1_without_C1,top_10,3,SIEMENS
+2023,item,S1_without_C1,top_10,4,TCS
+2023,item,S1_without_C1,top_10,5,DIVISLAB
+2023,item,S1_without_C1,top_10,6,NESTLEIND
+2023,item,S1_without_C1,top_10,7,HINDZINC
+2023,item,S1_without_C1,top_10,8,LTM
+2023,item,S1_without_C1,top_10,9,PERSISTENT
+2023,item,S1_without_C1,top_10,10,HAL
+2023,item,S1_without_C2,top_3,1,ABB
+2023,item,S1_without_C2,top_3,2,M&M
+2023,item,S1_without_C2,top_3,3,SIEMENS
+2023,item,S1_without_C2,top_5,1,ABB
+2023,item,S1_without_C2,top_5,2,M&M
+2023,item,S1_without_C2,top_5,3,SIEMENS
+2023,item,S1_without_C2,top_5,4,DIVISLAB
+2023,item,S1_without_C2,top_5,5,TCS
+2023,item,S1_without_C2,top_10,1,ABB
+2023,item,S1_without_C2,top_10,2,M&M
+2023,item,S1_without_C2,top_10,3,SIEMENS
+2023,item,S1_without_C2,top_10,4,DIVISLAB
+2023,item,S1_without_C2,top_10,5,TCS
+2023,item,S1_without_C2,top_10,6,LTM
+2023,item,S1_without_C2,top_10,7,NESTLEIND
+2023,item,S1_without_C2,top_10,8,PERSISTENT
+2023,item,S1_without_C2,top_10,9,HINDZINC
+2023,item,S1_without_C2,top_10,10,DMART
+2023,item,S1_without_C3,top_3,1,ABB
+2023,item,S1_without_C3,top_3,2,M&M
+2023,item,S1_without_C3,top_3,3,SIEMENS
+2023,item,S1_without_C3,top_5,1,ABB
+2023,item,S1_without_C3,top_5,2,M&M
+2023,item,S1_without_C3,top_5,3,SIEMENS
+2023,item,S1_without_C3,top_5,4,TCS
+2023,item,S1_without_C3,top_5,5,DIVISLAB
+2023,item,S1_without_C3,top_10,1,ABB
+2023,item,S1_without_C3,top_10,2,M&M
+2023,item,S1_without_C3,top_10,3,SIEMENS
+2023,item,S1_without_C3,top_10,4,TCS
+2023,item,S1_without_C3,top_10,5,DIVISLAB
+2023,item,S1_without_C3,top_10,6,PERSISTENT
+2023,item,S1_without_C3,top_10,7,NESTLEIND
+2023,item,S1_without_C3,top_10,8,LTM
+2023,item,S1_without_C3,top_10,9,DMART
+2023,item,S1_without_C3,top_10,10,HINDZINC
+2023,item,S1_without_C4,top_3,1,M&M
+2023,item,S1_without_C4,top_3,2,SIEMENS
+2023,item,S1_without_C4,top_3,3,ABB
+2023,item,S1_without_C4,top_5,1,M&M
+2023,item,S1_without_C4,top_5,2,SIEMENS
+2023,item,S1_without_C4,top_5,3,ABB
+2023,item,S1_without_C4,top_5,4,DIVISLAB
+2023,item,S1_without_C4,top_5,5,TCS
+2023,item,S1_without_C4,top_10,1,M&M
+2023,item,S1_without_C4,top_10,2,SIEMENS
+2023,item,S1_without_C4,top_10,3,ABB
+2023,item,S1_without_C4,top_10,4,DIVISLAB
+2023,item,S1_without_C4,top_10,5,TCS
+2023,item,S1_without_C4,top_10,6,BHARTIARTL
+2023,item,S1_without_C4,top_10,7,NESTLEIND
+2023,item,S1_without_C4,top_10,8,LTM
+2023,item,S1_without_C4,top_10,9,PERSISTENT
+2023,item,S1_without_C4,top_10,10,HINDZINC
+2023,item,S1_without_C5,top_3,1,ABB
+2023,item,S1_without_C5,top_3,2,M&M
+2023,item,S1_without_C5,top_3,3,SIEMENS
+2023,item,S1_without_C5,top_5,1,ABB
+2023,item,S1_without_C5,top_5,2,M&M
+2023,item,S1_without_C5,top_5,3,SIEMENS
+2023,item,S1_without_C5,top_5,4,DIVISLAB
+2023,item,S1_without_C5,top_5,5,PERSISTENT
+2023,item,S1_without_C5,top_10,1,ABB
+2023,item,S1_without_C5,top_10,2,M&M
+2023,item,S1_without_C5,top_10,3,SIEMENS
+2023,item,S1_without_C5,top_10,4,DIVISLAB
+2023,item,S1_without_C5,top_10,5,PERSISTENT
+2023,item,S1_without_C5,top_10,6,TCS
+2023,item,S1_without_C5,top_10,7,LTM
+2023,item,S1_without_C5,top_10,8,NESTLEIND
+2023,item,S1_without_C5,top_10,9,HINDZINC
+2023,item,S1_without_C5,top_10,10,HAL
+2023,item,S1_without_C6,top_3,1,ABB
+2023,item,S1_without_C6,top_3,2,M&M
+2023,item,S1_without_C6,top_3,3,SIEMENS
+2023,item,S1_without_C6,top_5,1,ABB
+2023,item,S1_without_C6,top_5,2,M&M
+2023,item,S1_without_C6,top_5,3,SIEMENS
+2023,item,S1_without_C6,top_5,4,TCS
+2023,item,S1_without_C6,top_5,5,DIVISLAB
+2023,item,S1_without_C6,top_10,1,ABB
+2023,item,S1_without_C6,top_10,2,M&M
+2023,item,S1_without_C6,top_10,3,SIEMENS
+2023,item,S1_without_C6,top_10,4,TCS
+2023,item,S1_without_C6,top_10,5,DIVISLAB
+2023,item,S1_without_C6,top_10,6,NESTLEIND
+2023,item,S1_without_C6,top_10,7,HINDZINC
+2023,item,S1_without_C6,top_10,8,LTM
+2023,item,S1_without_C6,top_10,9,PERSISTENT
+2023,item,S1_without_C6,top_10,10,HAL
+2023,item,S1_without_Q01,top_3,1,ABB
+2023,item,S1_without_Q01,top_3,2,M&M
+2023,item,S1_without_Q01,top_3,3,SIEMENS
+2023,item,S1_without_Q01,top_5,1,ABB
+2023,item,S1_without_Q01,top_5,2,M&M
+2023,item,S1_without_Q01,top_5,3,SIEMENS
+2023,item,S1_without_Q01,top_5,4,DIVISLAB
+2023,item,S1_without_Q01,top_5,5,TCS
+2023,item,S1_without_Q01,top_10,1,ABB
+2023,item,S1_without_Q01,top_10,2,M&M
+2023,item,S1_without_Q01,top_10,3,SIEMENS
+2023,item,S1_without_Q01,top_10,4,DIVISLAB
+2023,item,S1_without_Q01,top_10,5,TCS
+2023,item,S1_without_Q01,top_10,6,NESTLEIND
+2023,item,S1_without_Q01,top_10,7,HINDZINC
+2023,item,S1_without_Q01,top_10,8,LTM
+2023,item,S1_without_Q01,top_10,9,COALINDIA
+2023,item,S1_without_Q01,top_10,10,HAL
+2023,item,S1_without_Q02,top_3,1,ABB
+2023,item,S1_without_Q02,top_3,2,M&M
+2023,item,S1_without_Q02,top_3,3,SIEMENS
+2023,item,S1_without_Q02,top_5,1,ABB
+2023,item,S1_without_Q02,top_5,2,M&M
+2023,item,S1_without_Q02,top_5,3,SIEMENS
+2023,item,S1_without_Q02,top_5,4,TCS
+2023,item,S1_without_Q02,top_5,5,LTM
+2023,item,S1_without_Q02,top_10,1,ABB
+2023,item,S1_without_Q02,top_10,2,M&M
+2023,item,S1_without_Q02,top_10,3,SIEMENS
+2023,item,S1_without_Q02,top_10,4,TCS
+2023,item,S1_without_Q02,top_10,5,LTM
+2023,item,S1_without_Q02,top_10,6,DIVISLAB
+2023,item,S1_without_Q02,top_10,7,NESTLEIND
+2023,item,S1_without_Q02,top_10,8,HINDZINC
+2023,item,S1_without_Q02,top_10,9,PERSISTENT
+2023,item,S1_without_Q02,top_10,10,COALINDIA
+2023,item,S1_without_Q03,top_3,1,ABB
+2023,item,S1_without_Q03,top_3,2,M&M
+2023,item,S1_without_Q03,top_3,3,SIEMENS
+2023,item,S1_without_Q03,top_5,1,ABB
+2023,item,S1_without_Q03,top_5,2,M&M
+2023,item,S1_without_Q03,top_5,3,SIEMENS
+2023,item,S1_without_Q03,top_5,4,DIVISLAB
+2023,item,S1_without_Q03,top_5,5,TCS
+2023,item,S1_without_Q03,top_10,1,ABB
+2023,item,S1_without_Q03,top_10,2,M&M
+2023,item,S1_without_Q03,top_10,3,SIEMENS
+2023,item,S1_without_Q03,top_10,4,DIVISLAB
+2023,item,S1_without_Q03,top_10,5,TCS
+2023,item,S1_without_Q03,top_10,6,LTM
+2023,item,S1_without_Q03,top_10,7,PERSISTENT
+2023,item,S1_without_Q03,top_10,8,HINDZINC
+2023,item,S1_without_Q03,top_10,9,NESTLEIND
+2023,item,S1_without_Q03,top_10,10,COALINDIA
+2023,item,S1_without_Q04,top_3,1,ABB
+2023,item,S1_without_Q04,top_3,2,M&M
+2023,item,S1_without_Q04,top_3,3,SIEMENS
+2023,item,S1_without_Q04,top_5,1,ABB
+2023,item,S1_without_Q04,top_5,2,M&M
+2023,item,S1_without_Q04,top_5,3,SIEMENS
+2023,item,S1_without_Q04,top_5,4,DIVISLAB
+2023,item,S1_without_Q04,top_5,5,TCS
+2023,item,S1_without_Q04,top_10,1,ABB
+2023,item,S1_without_Q04,top_10,2,M&M
+2023,item,S1_without_Q04,top_10,3,SIEMENS
+2023,item,S1_without_Q04,top_10,4,DIVISLAB
+2023,item,S1_without_Q04,top_10,5,TCS
+2023,item,S1_without_Q04,top_10,6,NESTLEIND
+2023,item,S1_without_Q04,top_10,7,LTM
+2023,item,S1_without_Q04,top_10,8,DMART
+2023,item,S1_without_Q04,top_10,9,HINDZINC
+2023,item,S1_without_Q04,top_10,10,HAL
+2023,item,S1_without_Q05,top_3,1,ABB
+2023,item,S1_without_Q05,top_3,2,M&M
+2023,item,S1_without_Q05,top_3,3,SIEMENS
+2023,item,S1_without_Q05,top_5,1,ABB
+2023,item,S1_without_Q05,top_5,2,M&M
+2023,item,S1_without_Q05,top_5,3,SIEMENS
+2023,item,S1_without_Q05,top_5,4,DIVISLAB
+2023,item,S1_without_Q05,top_5,5,TCS
+2023,item,S1_without_Q05,top_10,1,ABB
+2023,item,S1_without_Q05,top_10,2,M&M
+2023,item,S1_without_Q05,top_10,3,SIEMENS
+2023,item,S1_without_Q05,top_10,4,DIVISLAB
+2023,item,S1_without_Q05,top_10,5,TCS
+2023,item,S1_without_Q05,top_10,6,LTM
+2023,item,S1_without_Q05,top_10,7,PERSISTENT
+2023,item,S1_without_Q05,top_10,8,NESTLEIND
+2023,item,S1_without_Q05,top_10,9,HINDZINC
+2023,item,S1_without_Q05,top_10,10,DMART
+2023,item,S1_without_Q06,top_3,1,ABB
+2023,item,S1_without_Q06,top_3,2,M&M
+2023,item,S1_without_Q06,top_3,3,SIEMENS
+2023,item,S1_without_Q06,top_5,1,ABB
+2023,item,S1_without_Q06,top_5,2,M&M
+2023,item,S1_without_Q06,top_5,3,SIEMENS
+2023,item,S1_without_Q06,top_5,4,DIVISLAB
+2023,item,S1_without_Q06,top_5,5,ADANIGREEN
+2023,item,S1_without_Q06,top_10,1,ABB
+2023,item,S1_without_Q06,top_10,2,M&M
+2023,item,S1_without_Q06,top_10,3,SIEMENS
+2023,item,S1_without_Q06,top_10,4,DIVISLAB
+2023,item,S1_without_Q06,top_10,5,ADANIGREEN
+2023,item,S1_without_Q06,top_10,6,TCS
+2023,item,S1_without_Q06,top_10,7,LTM
+2023,item,S1_without_Q06,top_10,8,NESTLEIND
+2023,item,S1_without_Q06,top_10,9,PERSISTENT
+2023,item,S1_without_Q06,top_10,10,HINDZINC
+2023,item,S1_without_Q07,top_3,1,ABB
+2023,item,S1_without_Q07,top_3,2,M&M
+2023,item,S1_without_Q07,top_3,3,SIEMENS
+2023,item,S1_without_Q07,top_5,1,ABB
+2023,item,S1_without_Q07,top_5,2,M&M
+2023,item,S1_without_Q07,top_5,3,SIEMENS
+2023,item,S1_without_Q07,top_5,4,DIVISLAB
+2023,item,S1_without_Q07,top_5,5,TCS
+2023,item,S1_without_Q07,top_10,1,ABB
+2023,item,S1_without_Q07,top_10,2,M&M
+2023,item,S1_without_Q07,top_10,3,SIEMENS
+2023,item,S1_without_Q07,top_10,4,DIVISLAB
+2023,item,S1_without_Q07,top_10,5,TCS
+2023,item,S1_without_Q07,top_10,6,LTM
+2023,item,S1_without_Q07,top_10,7,HINDZINC
+2023,item,S1_without_Q07,top_10,8,NESTLEIND
+2023,item,S1_without_Q07,top_10,9,PERSISTENT
+2023,item,S1_without_Q07,top_10,10,HAL
+2023,item,S1_without_Q08,top_3,1,ABB
+2023,item,S1_without_Q08,top_3,2,M&M
+2023,item,S1_without_Q08,top_3,3,SIEMENS
+2023,item,S1_without_Q08,top_5,1,ABB
+2023,item,S1_without_Q08,top_5,2,M&M
+2023,item,S1_without_Q08,top_5,3,SIEMENS
+2023,item,S1_without_Q08,top_5,4,TCS
+2023,item,S1_without_Q08,top_5,5,PERSISTENT
+2023,item,S1_without_Q08,top_10,1,ABB
+2023,item,S1_without_Q08,top_10,2,M&M
+2023,item,S1_without_Q08,top_10,3,SIEMENS
+2023,item,S1_without_Q08,top_10,4,TCS
+2023,item,S1_without_Q08,top_10,5,PERSISTENT
+2023,item,S1_without_Q08,top_10,6,DIVISLAB
+2023,item,S1_without_Q08,top_10,7,NESTLEIND
+2023,item,S1_without_Q08,top_10,8,LTM
+2023,item,S1_without_Q08,top_10,9,HINDZINC
+2023,item,S1_without_Q08,top_10,10,DMART
+2023,item,S1_without_Q09,top_3,1,ABB
+2023,item,S1_without_Q09,top_3,2,M&M
+2023,item,S1_without_Q09,top_3,3,SIEMENS
+2023,item,S1_without_Q09,top_5,1,ABB
+2023,item,S1_without_Q09,top_5,2,M&M
+2023,item,S1_without_Q09,top_5,3,SIEMENS
+2023,item,S1_without_Q09,top_5,4,DIVISLAB
+2023,item,S1_without_Q09,top_5,5,PERSISTENT
+2023,item,S1_without_Q09,top_10,1,ABB
+2023,item,S1_without_Q09,top_10,2,M&M
+2023,item,S1_without_Q09,top_10,3,SIEMENS
+2023,item,S1_without_Q09,top_10,4,DIVISLAB
+2023,item,S1_without_Q09,top_10,5,PERSISTENT
+2023,item,S1_without_Q09,top_10,6,TCS
+2023,item,S1_without_Q09,top_10,7,NESTLEIND
+2023,item,S1_without_Q09,top_10,8,LTM
+2023,item,S1_without_Q09,top_10,9,DMART
+2023,item,S1_without_Q09,top_10,10,HINDZINC
+2023,item,S1_without_Q10,top_3,1,M&M
+2023,item,S1_without_Q10,top_3,2,ABB
+2023,item,S1_without_Q10,top_3,3,SIEMENS
+2023,item,S1_without_Q10,top_5,1,M&M
+2023,item,S1_without_Q10,top_5,2,ABB
+2023,item,S1_without_Q10,top_5,3,SIEMENS
+2023,item,S1_without_Q10,top_5,4,DIVISLAB
+2023,item,S1_without_Q10,top_5,5,TCS
+2023,item,S1_without_Q10,top_10,1,M&M
+2023,item,S1_without_Q10,top_10,2,ABB
+2023,item,S1_without_Q10,top_10,3,SIEMENS
+2023,item,S1_without_Q10,top_10,4,DIVISLAB
+2023,item,S1_without_Q10,top_10,5,TCS
+2023,item,S1_without_Q10,top_10,6,LTM
+2023,item,S1_without_Q10,top_10,7,NESTLEIND
+2023,item,S1_without_Q10,top_10,8,HINDZINC
+2023,item,S1_without_Q10,top_10,9,PERSISTENT
+2023,item,S1_without_Q10,top_10,10,BHARTIARTL
+2023,item,S1_without_Q11,top_3,1,ABB
+2023,item,S1_without_Q11,top_3,2,M&M
+2023,item,S1_without_Q11,top_3,3,SIEMENS
+2023,item,S1_without_Q11,top_5,1,ABB
+2023,item,S1_without_Q11,top_5,2,M&M
+2023,item,S1_without_Q11,top_5,3,SIEMENS
+2023,item,S1_without_Q11,top_5,4,DIVISLAB
+2023,item,S1_without_Q11,top_5,5,LTM
+2023,item,S1_without_Q11,top_10,1,ABB
+2023,item,S1_without_Q11,top_10,2,M&M
+2023,item,S1_without_Q11,top_10,3,SIEMENS
+2023,item,S1_without_Q11,top_10,4,DIVISLAB
+2023,item,S1_without_Q11,top_10,5,LTM
+2023,item,S1_without_Q11,top_10,6,TCS
+2023,item,S1_without_Q11,top_10,7,PERSISTENT
+2023,item,S1_without_Q11,top_10,8,NESTLEIND
+2023,item,S1_without_Q11,top_10,9,HINDZINC
+2023,item,S1_without_Q11,top_10,10,BHARTIARTL
+2023,item,S1_without_Q12,top_3,1,ABB
+2023,item,S1_without_Q12,top_3,2,M&M
+2023,item,S1_without_Q12,top_3,3,SIEMENS
+2023,item,S1_without_Q12,top_5,1,ABB
+2023,item,S1_without_Q12,top_5,2,M&M
+2023,item,S1_without_Q12,top_5,3,SIEMENS
+2023,item,S1_without_Q12,top_5,4,DIVISLAB
+2023,item,S1_without_Q12,top_5,5,TCS
+2023,item,S1_without_Q12,top_10,1,ABB
+2023,item,S1_without_Q12,top_10,2,M&M
+2023,item,S1_without_Q12,top_10,3,SIEMENS
+2023,item,S1_without_Q12,top_10,4,DIVISLAB
+2023,item,S1_without_Q12,top_10,5,TCS
+2023,item,S1_without_Q12,top_10,6,NESTLEIND
+2023,item,S1_without_Q12,top_10,7,HINDZINC
+2023,item,S1_without_Q12,top_10,8,BHARTIARTL
+2023,item,S1_without_Q12,top_10,9,LTM
+2023,item,S1_without_Q12,top_10,10,PERSISTENT
+2023,item,S1_without_Q13,top_3,1,ABB
+2023,item,S1_without_Q13,top_3,2,M&M
+2023,item,S1_without_Q13,top_3,3,SIEMENS
+2023,item,S1_without_Q13,top_5,1,ABB
+2023,item,S1_without_Q13,top_5,2,M&M
+2023,item,S1_without_Q13,top_5,3,SIEMENS
+2023,item,S1_without_Q13,top_5,4,TCS
+2023,item,S1_without_Q13,top_5,5,DIVISLAB
+2023,item,S1_without_Q13,top_10,1,ABB
+2023,item,S1_without_Q13,top_10,2,M&M
+2023,item,S1_without_Q13,top_10,3,SIEMENS
+2023,item,S1_without_Q13,top_10,4,TCS
+2023,item,S1_without_Q13,top_10,5,DIVISLAB
+2023,item,S1_without_Q13,top_10,6,LTM
+2023,item,S1_without_Q13,top_10,7,PERSISTENT
+2023,item,S1_without_Q13,top_10,8,HAL
+2023,item,S1_without_Q13,top_10,9,NESTLEIND
+2023,item,S1_without_Q13,top_10,10,HINDZINC
+2023,item,S1_without_Q14,top_3,1,ABB
+2023,item,S1_without_Q14,top_3,2,M&M
+2023,item,S1_without_Q14,top_3,3,SIEMENS
+2023,item,S1_without_Q14,top_5,1,ABB
+2023,item,S1_without_Q14,top_5,2,M&M
+2023,item,S1_without_Q14,top_5,3,SIEMENS
+2023,item,S1_without_Q14,top_5,4,DIVISLAB
+2023,item,S1_without_Q14,top_5,5,TCS
+2023,item,S1_without_Q14,top_10,1,ABB
+2023,item,S1_without_Q14,top_10,2,M&M
+2023,item,S1_without_Q14,top_10,3,SIEMENS
+2023,item,S1_without_Q14,top_10,4,DIVISLAB
+2023,item,S1_without_Q14,top_10,5,TCS
+2023,item,S1_without_Q14,top_10,6,LTM
+2023,item,S1_without_Q14,top_10,7,NESTLEIND
+2023,item,S1_without_Q14,top_10,8,HAL
+2023,item,S1_without_Q14,top_10,9,PERSISTENT
+2023,item,S1_without_Q14,top_10,10,HINDZINC
+2023,item,S1_without_Q19,top_3,1,ABB
+2023,item,S1_without_Q19,top_3,2,M&M
+2023,item,S1_without_Q19,top_3,3,SIEMENS
+2023,item,S1_without_Q19,top_5,1,ABB
+2023,item,S1_without_Q19,top_5,2,M&M
+2023,item,S1_without_Q19,top_5,3,SIEMENS
+2023,item,S1_without_Q19,top_5,4,DIVISLAB
+2023,item,S1_without_Q19,top_5,5,TCS
+2023,item,S1_without_Q19,top_10,1,ABB
+2023,item,S1_without_Q19,top_10,2,M&M
+2023,item,S1_without_Q19,top_10,3,SIEMENS
+2023,item,S1_without_Q19,top_10,4,DIVISLAB
+2023,item,S1_without_Q19,top_10,5,TCS
+2023,item,S1_without_Q19,top_10,6,BHARTIARTL
+2023,item,S1_without_Q19,top_10,7,PERSISTENT
+2023,item,S1_without_Q19,top_10,8,LTM
+2023,item,S1_without_Q19,top_10,9,NESTLEIND
+2023,item,S1_without_Q19,top_10,10,HINDZINC
+2023,item,S1_without_Q20,top_3,1,ABB
+2023,item,S1_without_Q20,top_3,2,M&M
+2023,item,S1_without_Q20,top_3,3,SIEMENS
+2023,item,S1_without_Q20,top_5,1,ABB
+2023,item,S1_without_Q20,top_5,2,M&M
+2023,item,S1_without_Q20,top_5,3,SIEMENS
+2023,item,S1_without_Q20,top_5,4,DIVISLAB
+2023,item,S1_without_Q20,top_5,5,TCS
+2023,item,S1_without_Q20,top_10,1,ABB
+2023,item,S1_without_Q20,top_10,2,M&M
+2023,item,S1_without_Q20,top_10,3,SIEMENS
+2023,item,S1_without_Q20,top_10,4,DIVISLAB
+2023,item,S1_without_Q20,top_10,5,TCS
+2023,item,S1_without_Q20,top_10,6,LTM
+2023,item,S1_without_Q20,top_10,7,PERSISTENT
+2023,item,S1_without_Q20,top_10,8,HINDZINC
+2023,item,S1_without_Q20,top_10,9,HAL
+2023,item,S1_without_Q20,top_10,10,NESTLEIND
+2023,item,S1_without_Q21,top_3,1,ABB
+2023,item,S1_without_Q21,top_3,2,M&M
+2023,item,S1_without_Q21,top_3,3,SIEMENS
+2023,item,S1_without_Q21,top_5,1,ABB
+2023,item,S1_without_Q21,top_5,2,M&M
+2023,item,S1_without_Q21,top_5,3,SIEMENS
+2023,item,S1_without_Q21,top_5,4,DIVISLAB
+2023,item,S1_without_Q21,top_5,5,LTM
+2023,item,S1_without_Q21,top_10,1,ABB
+2023,item,S1_without_Q21,top_10,2,M&M
+2023,item,S1_without_Q21,top_10,3,SIEMENS
+2023,item,S1_without_Q21,top_10,4,DIVISLAB
+2023,item,S1_without_Q21,top_10,5,LTM
+2023,item,S1_without_Q21,top_10,6,TCS
+2023,item,S1_without_Q21,top_10,7,NESTLEIND
+2023,item,S1_without_Q21,top_10,8,HINDZINC
+2023,item,S1_without_Q21,top_10,9,PERSISTENT
+2023,item,S1_without_Q21,top_10,10,DMART
+2023,item,S1_without_Q22,top_3,1,SIEMENS
+2023,item,S1_without_Q22,top_3,2,ABB
+2023,item,S1_without_Q22,top_3,3,PERSISTENT
+2023,item,S1_without_Q22,top_5,1,SIEMENS
+2023,item,S1_without_Q22,top_5,2,ABB
+2023,item,S1_without_Q22,top_5,3,PERSISTENT
+2023,item,S1_without_Q22,top_5,4,LTM
+2023,item,S1_without_Q22,top_5,5,ADANIGREEN
+2023,item,S1_without_Q22,top_10,1,SIEMENS
+2023,item,S1_without_Q22,top_10,2,ABB
+2023,item,S1_without_Q22,top_10,3,PERSISTENT
+2023,item,S1_without_Q22,top_10,4,LTM
+2023,item,S1_without_Q22,top_10,5,ADANIGREEN
+2023,item,S1_without_Q22,top_10,6,TCS
+2023,item,S1_without_Q22,top_10,7,DIVISLAB
+2023,item,S1_without_Q22,top_10,8,HINDZINC
+2023,item,S1_without_Q22,top_10,9,NESTLEIND
+2023,item,S1_without_Q22,top_10,10,HAL
+2025,component,CORE_only (N_cov + FS),top_3,1,SUNPHARMA
+2025,component,CORE_only (N_cov + FS),top_3,2,CIPLA
+2025,component,CORE_only (N_cov + FS),top_3,3,LTM
+2025,component,CORE_only (N_cov + FS),top_5,1,SUNPHARMA
+2025,component,CORE_only (N_cov + FS),top_5,2,CIPLA
+2025,component,CORE_only (N_cov + FS),top_5,3,LTM
+2025,component,CORE_only (N_cov + FS),top_5,4,TORNTPHARM
+2025,component,CORE_only (N_cov + FS),top_5,5,INDUSTOWER
+2025,component,CORE_only (N_cov + FS),top_10,1,SUNPHARMA
+2025,component,CORE_only (N_cov + FS),top_10,2,CIPLA
+2025,component,CORE_only (N_cov + FS),top_10,3,LTM
+2025,component,CORE_only (N_cov + FS),top_10,4,TORNTPHARM
+2025,component,CORE_only (N_cov + FS),top_10,5,INDUSTOWER
+2025,component,CORE_only (N_cov + FS),top_10,6,HYUNDAI
+2025,component,CORE_only (N_cov + FS),top_10,7,BEL
+2025,component,CORE_only (N_cov + FS),top_10,8,PERSISTENT
+2025,component,CORE_only (N_cov + FS),top_10,9,HAL
+2025,component,CORE_only (N_cov + FS),top_10,10,VBL
+2025,component,FINAL_0.5_0.5 (main),top_3,1,BRITANNIA
+2025,component,FINAL_0.5_0.5 (main),top_3,2,HINDZINC
+2025,component,FINAL_0.5_0.5 (main),top_3,3,CIPLA
+2025,component,FINAL_0.5_0.5 (main),top_5,1,BRITANNIA
+2025,component,FINAL_0.5_0.5 (main),top_5,2,HINDZINC
+2025,component,FINAL_0.5_0.5 (main),top_5,3,CIPLA
+2025,component,FINAL_0.5_0.5 (main),top_5,4,ABB
+2025,component,FINAL_0.5_0.5 (main),top_5,5,TORNTPHARM
+2025,component,FINAL_0.5_0.5 (main),top_10,1,BRITANNIA
+2025,component,FINAL_0.5_0.5 (main),top_10,2,HINDZINC
+2025,component,FINAL_0.5_0.5 (main),top_10,3,CIPLA
+2025,component,FINAL_0.5_0.5 (main),top_10,4,ABB
+2025,component,FINAL_0.5_0.5 (main),top_10,5,TORNTPHARM
+2025,component,FINAL_0.5_0.5 (main),top_10,6,WIPRO
+2025,component,FINAL_0.5_0.5 (main),top_10,7,MARUTI
+2025,component,FINAL_0.5_0.5 (main),top_10,8,PERSISTENT
+2025,component,FINAL_0.5_0.5 (main),top_10,9,BHARTIHEXA
+2025,component,FINAL_0.5_0.5 (main),top_10,10,NAUKRI
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,1,BHARTIHEXA
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,2,HINDZINC
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_3,3,ABB
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,1,BHARTIHEXA
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,2,HINDZINC
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,3,ABB
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,4,ITC
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_5,5,MARUTI
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,1,BHARTIHEXA
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,2,HINDZINC
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,3,ABB
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,4,ITC
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,5,MARUTI
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,6,WIPRO
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,7,TORNTPHARM
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,8,PERSISTENT
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,9,CIPLA
+2025,component,"FINAL_without_FS (N_cov, QL, RT)",top_10,10,INDHOTEL
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,1,CIPLA
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,2,TORNTPHARM
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_3,3,WIPRO
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,1,CIPLA
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,2,TORNTPHARM
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,3,WIPRO
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,4,HINDZINC
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_5,5,PERSISTENT
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,1,CIPLA
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,2,TORNTPHARM
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,3,WIPRO
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,4,HINDZINC
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,5,PERSISTENT
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,6,BHARTIHEXA
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,7,BRITANNIA
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,8,MARUTI
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,9,LTM
+2025,component,"FINAL_without_RAG (N_cov, FS, RT)",top_10,10,SUNPHARMA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,1,ABB
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,2,CIPLA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_3,3,SUNPHARMA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,1,ABB
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,2,CIPLA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,3,SUNPHARMA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,4,INDUSTOWER
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_5,5,LTM
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,1,ABB
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,2,CIPLA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,3,SUNPHARMA
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,4,INDUSTOWER
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,5,LTM
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,6,BEL
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,7,VBL
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,8,PERSISTENT
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,9,TORNTPHARM
+2025,component,"FINAL_without_tone (N_cov, FS, QL)",top_10,10,HAL
+2025,component,FS_only,top_3,1,CIPLA
+2025,component,FS_only,top_3,2,LTM
+2025,component,FS_only,top_3,3,SUNPHARMA
+2025,component,FS_only,top_5,1,CIPLA
+2025,component,FS_only,top_5,2,LTM
+2025,component,FS_only,top_5,3,SUNPHARMA
+2025,component,FS_only,top_5,4,BRITANNIA
+2025,component,FS_only,top_5,5,PERSISTENT
+2025,component,FS_only,top_10,1,CIPLA
+2025,component,FS_only,top_10,2,LTM
+2025,component,FS_only,top_10,3,SUNPHARMA
+2025,component,FS_only,top_10,4,BRITANNIA
+2025,component,FS_only,top_10,5,PERSISTENT
+2025,component,FS_only,top_10,6,TORNTPHARM
+2025,component,FS_only,top_10,7,HYUNDAI
+2025,component,FS_only,top_10,8,INDUSTOWER
+2025,component,FS_only,top_10,9,WIPRO
+2025,component,FS_only,top_10,10,BEL
+2025,component,N_cov_only,top_3,1,HAL
+2025,component,N_cov_only,top_3,2,INDUSTOWER
+2025,component,N_cov_only,top_3,3,VBL
+2025,component,N_cov_only,top_5,1,HAL
+2025,component,N_cov_only,top_5,2,INDUSTOWER
+2025,component,N_cov_only,top_5,3,VBL
+2025,component,N_cov_only,top_5,4,BEL
+2025,component,N_cov_only,top_5,5,BHARTIHEXA
+2025,component,N_cov_only,top_10,1,HAL
+2025,component,N_cov_only,top_10,2,INDUSTOWER
+2025,component,N_cov_only,top_10,3,VBL
+2025,component,N_cov_only,top_10,4,BEL
+2025,component,N_cov_only,top_10,5,BHARTIHEXA
+2025,component,N_cov_only,top_10,6,SUNPHARMA
+2025,component,N_cov_only,top_10,7,HYUNDAI
+2025,component,N_cov_only,top_10,8,HINDZINC
+2025,component,N_cov_only,top_10,9,TORNTPHARM
+2025,component,N_cov_only,top_10,10,NESTLEIND
+2025,component,QL_only (RAG answers),top_3,1,INDUSTOWER
+2025,component,QL_only (RAG answers),top_3,2,VEDL
+2025,component,QL_only (RAG answers),top_3,3,ABB
+2025,component,QL_only (RAG answers),top_5,1,INDUSTOWER
+2025,component,QL_only (RAG answers),top_5,2,VEDL
+2025,component,QL_only (RAG answers),top_5,3,ABB
+2025,component,QL_only (RAG answers),top_5,4,VBL
+2025,component,QL_only (RAG answers),top_5,5,TRENT
+2025,component,QL_only (RAG answers),top_10,1,INDUSTOWER
+2025,component,QL_only (RAG answers),top_10,2,VEDL
+2025,component,QL_only (RAG answers),top_10,3,ABB
+2025,component,QL_only (RAG answers),top_10,4,VBL
+2025,component,QL_only (RAG answers),top_10,5,TRENT
+2025,component,QL_only (RAG answers),top_10,6,TCS
+2025,component,QL_only (RAG answers),top_10,7,WIPRO
+2025,component,QL_only (RAG answers),top_10,8,CIPLA
+2025,component,QL_only (RAG answers),top_10,9,INDHOTEL
+2025,component,QL_only (RAG answers),top_10,10,PERSISTENT
+2025,component,RT_only (report tone),top_3,1,BHARTIHEXA
+2025,component,RT_only (report tone),top_3,2,BRITANNIA
+2025,component,RT_only (report tone),top_3,3,WIPRO
+2025,component,RT_only (report tone),top_5,1,BHARTIHEXA
+2025,component,RT_only (report tone),top_5,2,BRITANNIA
+2025,component,RT_only (report tone),top_5,3,WIPRO
+2025,component,RT_only (report tone),top_5,4,MARUTI
+2025,component,RT_only (report tone),top_5,5,ITC
+2025,component,RT_only (report tone),top_10,1,BHARTIHEXA
+2025,component,RT_only (report tone),top_10,2,BRITANNIA
+2025,component,RT_only (report tone),top_10,3,WIPRO
+2025,component,RT_only (report tone),top_10,4,MARUTI
+2025,component,RT_only (report tone),top_10,5,ITC
+2025,component,RT_only (report tone),top_10,6,BAJAJ_AUTO
+2025,component,RT_only (report tone),top_10,7,HINDZINC
+2025,component,RT_only (report tone),top_10,8,TORNTPHARM
+2025,component,RT_only (report tone),top_10,9,BPCL
+2025,component,RT_only (report tone),top_10,10,INDHOTEL
+2025,component,TEXT_only (QL + RT),top_3,1,BRITANNIA
+2025,component,TEXT_only (QL + RT),top_3,2,MARUTI
+2025,component,TEXT_only (QL + RT),top_3,3,ITC
+2025,component,TEXT_only (QL + RT),top_5,1,BRITANNIA
+2025,component,TEXT_only (QL + RT),top_5,2,MARUTI
+2025,component,TEXT_only (QL + RT),top_5,3,ITC
+2025,component,TEXT_only (QL + RT),top_5,4,BAJAJ_AUTO
+2025,component,TEXT_only (QL + RT),top_5,5,HINDZINC
+2025,component,TEXT_only (QL + RT),top_10,1,BRITANNIA
+2025,component,TEXT_only (QL + RT),top_10,2,MARUTI
+2025,component,TEXT_only (QL + RT),top_10,3,ITC
+2025,component,TEXT_only (QL + RT),top_10,4,BAJAJ_AUTO
+2025,component,TEXT_only (QL + RT),top_10,5,HINDZINC
+2025,component,TEXT_only (QL + RT),top_10,6,BHARTIHEXA
+2025,component,TEXT_only (QL + RT),top_10,7,WIPRO
+2025,component,TEXT_only (QL + RT),top_10,8,NAUKRI
+2025,component,TEXT_only (QL + RT),top_10,9,POWERGRID
+2025,component,TEXT_only (QL + RT),top_10,10,INDHOTEL
+2025,component,blend_0.4_CORE_0.6_TEXT,top_3,1,BRITANNIA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_3,2,HINDZINC
+2025,component,blend_0.4_CORE_0.6_TEXT,top_3,3,MARUTI
+2025,component,blend_0.4_CORE_0.6_TEXT,top_5,1,BRITANNIA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_5,2,HINDZINC
+2025,component,blend_0.4_CORE_0.6_TEXT,top_5,3,MARUTI
+2025,component,blend_0.4_CORE_0.6_TEXT,top_5,4,CIPLA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_5,5,WIPRO
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,1,BRITANNIA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,2,HINDZINC
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,3,MARUTI
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,4,CIPLA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,5,WIPRO
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,6,BHARTIHEXA
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,7,ABB
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,8,ITC
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,9,TORNTPHARM
+2025,component,blend_0.4_CORE_0.6_TEXT,top_10,10,NAUKRI
+2025,component,blend_0.6_CORE_0.4_TEXT,top_3,1,CIPLA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_3,2,HINDZINC
+2025,component,blend_0.6_CORE_0.4_TEXT,top_3,3,BRITANNIA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_5,1,CIPLA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_5,2,HINDZINC
+2025,component,blend_0.6_CORE_0.4_TEXT,top_5,3,BRITANNIA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_5,4,ABB
+2025,component,blend_0.6_CORE_0.4_TEXT,top_5,5,TORNTPHARM
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,1,CIPLA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,2,HINDZINC
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,3,BRITANNIA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,4,ABB
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,5,TORNTPHARM
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,6,PERSISTENT
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,7,WIPRO
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,8,SUNPHARMA
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,9,NAUKRI
+2025,component,blend_0.6_CORE_0.4_TEXT,top_10,10,BHARTIHEXA
+2025,item,S1_charts_only,top_3,1,INDHOTEL
+2025,item,S1_charts_only,top_3,2,NAUKRI
+2025,item,S1_charts_only,top_3,3,DMART
+2025,item,S1_charts_only,top_5,1,INDHOTEL
+2025,item,S1_charts_only,top_5,2,NAUKRI
+2025,item,S1_charts_only,top_5,3,DMART
+2025,item,S1_charts_only,top_5,4,ADANIGREEN
+2025,item,S1_charts_only,top_5,5,BHARTIHEXA
+2025,item,S1_charts_only,top_10,1,INDHOTEL
+2025,item,S1_charts_only,top_10,2,NAUKRI
+2025,item,S1_charts_only,top_10,3,DMART
+2025,item,S1_charts_only,top_10,4,ADANIGREEN
+2025,item,S1_charts_only,top_10,5,BHARTIHEXA
+2025,item,S1_charts_only,top_10,6,INDUSTOWER
+2025,item,S1_charts_only,top_10,7,ADANIPOWER
+2025,item,S1_charts_only,top_10,8,HAL
+2025,item,S1_charts_only,top_10,9,ETERNAL
+2025,item,S1_charts_only,top_10,10,MAZDOCK
+2025,item,S1_full (29 items),top_3,1,SIEMENS
+2025,item,S1_full (29 items),top_3,2,BHARTIHEXA
+2025,item,S1_full (29 items),top_3,3,ADANIPOWER
+2025,item,S1_full (29 items),top_5,1,SIEMENS
+2025,item,S1_full (29 items),top_5,2,BHARTIHEXA
+2025,item,S1_full (29 items),top_5,3,ADANIPOWER
+2025,item,S1_full (29 items),top_5,4,SUNPHARMA
+2025,item,S1_full (29 items),top_5,5,M&M
+2025,item,S1_full (29 items),top_10,1,SIEMENS
+2025,item,S1_full (29 items),top_10,2,BHARTIHEXA
+2025,item,S1_full (29 items),top_10,3,ADANIPOWER
+2025,item,S1_full (29 items),top_10,4,SUNPHARMA
+2025,item,S1_full (29 items),top_10,5,M&M
+2025,item,S1_full (29 items),top_10,6,DIVISLAB
+2025,item,S1_full (29 items),top_10,7,HAL
+2025,item,S1_full (29 items),top_10,8,TCS
+2025,item,S1_full (29 items),top_10,9,MAZDOCK
+2025,item,S1_full (29 items),top_10,10,INDHOTEL
+2025,item,S1_numbers_only,top_3,1,SIEMENS
+2025,item,S1_numbers_only,top_3,2,BHARTIHEXA
+2025,item,S1_numbers_only,top_3,3,ADANIPOWER
+2025,item,S1_numbers_only,top_5,1,SIEMENS
+2025,item,S1_numbers_only,top_5,2,BHARTIHEXA
+2025,item,S1_numbers_only,top_5,3,ADANIPOWER
+2025,item,S1_numbers_only,top_5,4,SUNPHARMA
+2025,item,S1_numbers_only,top_5,5,M&M
+2025,item,S1_numbers_only,top_10,1,SIEMENS
+2025,item,S1_numbers_only,top_10,2,BHARTIHEXA
+2025,item,S1_numbers_only,top_10,3,ADANIPOWER
+2025,item,S1_numbers_only,top_10,4,SUNPHARMA
+2025,item,S1_numbers_only,top_10,5,M&M
+2025,item,S1_numbers_only,top_10,6,DIVISLAB
+2025,item,S1_numbers_only,top_10,7,HAL
+2025,item,S1_numbers_only,top_10,8,TCS
+2025,item,S1_numbers_only,top_10,9,MAZDOCK
+2025,item,S1_numbers_only,top_10,10,INDHOTEL
+2025,item,S1_questions_only,top_3,1,SIEMENS
+2025,item,S1_questions_only,top_3,2,BHARTIHEXA
+2025,item,S1_questions_only,top_3,3,SUNPHARMA
+2025,item,S1_questions_only,top_5,1,SIEMENS
+2025,item,S1_questions_only,top_5,2,BHARTIHEXA
+2025,item,S1_questions_only,top_5,3,SUNPHARMA
+2025,item,S1_questions_only,top_5,4,ADANIPOWER
+2025,item,S1_questions_only,top_5,5,M&M
+2025,item,S1_questions_only,top_10,1,SIEMENS
+2025,item,S1_questions_only,top_10,2,BHARTIHEXA
+2025,item,S1_questions_only,top_10,3,SUNPHARMA
+2025,item,S1_questions_only,top_10,4,ADANIPOWER
+2025,item,S1_questions_only,top_10,5,M&M
+2025,item,S1_questions_only,top_10,6,DIVISLAB
+2025,item,S1_questions_only,top_10,7,TCS
+2025,item,S1_questions_only,top_10,8,HAL
+2025,item,S1_questions_only,top_10,9,HYUNDAI
+2025,item,S1_questions_only,top_10,10,TRENT
+2025,item,S1_without_C1,top_3,1,SIEMENS
+2025,item,S1_without_C1,top_3,2,BHARTIHEXA
+2025,item,S1_without_C1,top_3,3,SUNPHARMA
+2025,item,S1_without_C1,top_5,1,SIEMENS
+2025,item,S1_without_C1,top_5,2,BHARTIHEXA
+2025,item,S1_without_C1,top_5,3,SUNPHARMA
+2025,item,S1_without_C1,top_5,4,TCS
+2025,item,S1_without_C1,top_5,5,ADANIPOWER
+2025,item,S1_without_C1,top_10,1,SIEMENS
+2025,item,S1_without_C1,top_10,2,BHARTIHEXA
+2025,item,S1_without_C1,top_10,3,SUNPHARMA
+2025,item,S1_without_C1,top_10,4,TCS
+2025,item,S1_without_C1,top_10,5,ADANIPOWER
+2025,item,S1_without_C1,top_10,6,HAL
+2025,item,S1_without_C1,top_10,7,M&M
+2025,item,S1_without_C1,top_10,8,DIVISLAB
+2025,item,S1_without_C1,top_10,9,TRENT
+2025,item,S1_without_C1,top_10,10,HYUNDAI
+2025,item,S1_without_C2,top_3,1,SIEMENS
+2025,item,S1_without_C2,top_3,2,BHARTIHEXA
+2025,item,S1_without_C2,top_3,3,MAZDOCK
+2025,item,S1_without_C2,top_5,1,SIEMENS
+2025,item,S1_without_C2,top_5,2,BHARTIHEXA
+2025,item,S1_without_C2,top_5,3,MAZDOCK
+2025,item,S1_without_C2,top_5,4,SUNPHARMA
+2025,item,S1_without_C2,top_5,5,M&M
+2025,item,S1_without_C2,top_10,1,SIEMENS
+2025,item,S1_without_C2,top_10,2,BHARTIHEXA
+2025,item,S1_without_C2,top_10,3,MAZDOCK
+2025,item,S1_without_C2,top_10,4,SUNPHARMA
+2025,item,S1_without_C2,top_10,5,M&M
+2025,item,S1_without_C2,top_10,6,DIVISLAB
+2025,item,S1_without_C2,top_10,7,ADANIPOWER
+2025,item,S1_without_C2,top_10,8,HAL
+2025,item,S1_without_C2,top_10,9,TCS
+2025,item,S1_without_C2,top_10,10,MARUTI
+2025,item,S1_without_C3,top_3,1,SIEMENS
+2025,item,S1_without_C3,top_3,2,BHARTIHEXA
+2025,item,S1_without_C3,top_3,3,ADANIPOWER
+2025,item,S1_without_C3,top_5,1,SIEMENS
+2025,item,S1_without_C3,top_5,2,BHARTIHEXA
+2025,item,S1_without_C3,top_5,3,ADANIPOWER
+2025,item,S1_without_C3,top_5,4,SUNPHARMA
+2025,item,S1_without_C3,top_5,5,M&M
+2025,item,S1_without_C3,top_10,1,SIEMENS
+2025,item,S1_without_C3,top_10,2,BHARTIHEXA
+2025,item,S1_without_C3,top_10,3,ADANIPOWER
+2025,item,S1_without_C3,top_10,4,SUNPHARMA
+2025,item,S1_without_C3,top_10,5,M&M
+2025,item,S1_without_C3,top_10,6,DIVISLAB
+2025,item,S1_without_C3,top_10,7,TCS
+2025,item,S1_without_C3,top_10,8,HAL
+2025,item,S1_without_C3,top_10,9,TRENT
+2025,item,S1_without_C3,top_10,10,MARUTI
+2025,item,S1_without_C4,top_3,1,SIEMENS
+2025,item,S1_without_C4,top_3,2,ADANIPOWER
+2025,item,S1_without_C4,top_3,3,BHARTIHEXA
+2025,item,S1_without_C4,top_5,1,SIEMENS
+2025,item,S1_without_C4,top_5,2,ADANIPOWER
+2025,item,S1_without_C4,top_5,3,BHARTIHEXA
+2025,item,S1_without_C4,top_5,4,SUNPHARMA
+2025,item,S1_without_C4,top_5,5,M&M
+2025,item,S1_without_C4,top_10,1,SIEMENS
+2025,item,S1_without_C4,top_10,2,ADANIPOWER
+2025,item,S1_without_C4,top_10,3,BHARTIHEXA
+2025,item,S1_without_C4,top_10,4,SUNPHARMA
+2025,item,S1_without_C4,top_10,5,M&M
+2025,item,S1_without_C4,top_10,6,DIVISLAB
+2025,item,S1_without_C4,top_10,7,HAL
+2025,item,S1_without_C4,top_10,8,INDHOTEL
+2025,item,S1_without_C4,top_10,9,TRENT
+2025,item,S1_without_C4,top_10,10,VBL
+2025,item,S1_without_C5,top_3,1,SIEMENS
+2025,item,S1_without_C5,top_3,2,BHARTIHEXA
+2025,item,S1_without_C5,top_3,3,SUNPHARMA
+2025,item,S1_without_C5,top_5,1,SIEMENS
+2025,item,S1_without_C5,top_5,2,BHARTIHEXA
+2025,item,S1_without_C5,top_5,3,SUNPHARMA
+2025,item,S1_without_C5,top_5,4,ADANIPOWER
+2025,item,S1_without_C5,top_5,5,HAL
+2025,item,S1_without_C5,top_10,1,SIEMENS
+2025,item,S1_without_C5,top_10,2,BHARTIHEXA
+2025,item,S1_without_C5,top_10,3,SUNPHARMA
+2025,item,S1_without_C5,top_10,4,ADANIPOWER
+2025,item,S1_without_C5,top_10,5,HAL
+2025,item,S1_without_C5,top_10,6,M&M
+2025,item,S1_without_C5,top_10,7,DIVISLAB
+2025,item,S1_without_C5,top_10,8,MAZDOCK
+2025,item,S1_without_C5,top_10,9,TCS
+2025,item,S1_without_C5,top_10,10,INDHOTEL
+2025,item,S1_without_C6,top_3,1,SIEMENS
+2025,item,S1_without_C6,top_3,2,BHARTIHEXA
+2025,item,S1_without_C6,top_3,3,SUNPHARMA
+2025,item,S1_without_C6,top_5,1,SIEMENS
+2025,item,S1_without_C6,top_5,2,BHARTIHEXA
+2025,item,S1_without_C6,top_5,3,SUNPHARMA
+2025,item,S1_without_C6,top_5,4,ADANIPOWER
+2025,item,S1_without_C6,top_5,5,M&M
+2025,item,S1_without_C6,top_10,1,SIEMENS
+2025,item,S1_without_C6,top_10,2,BHARTIHEXA
+2025,item,S1_without_C6,top_10,3,SUNPHARMA
+2025,item,S1_without_C6,top_10,4,ADANIPOWER
+2025,item,S1_without_C6,top_10,5,M&M
+2025,item,S1_without_C6,top_10,6,DIVISLAB
+2025,item,S1_without_C6,top_10,7,HAL
+2025,item,S1_without_C6,top_10,8,TCS
+2025,item,S1_without_C6,top_10,9,MAZDOCK
+2025,item,S1_without_C6,top_10,10,HYUNDAI
+2025,item,S1_without_Q01,top_3,1,SIEMENS
+2025,item,S1_without_Q01,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q01,top_3,3,ADANIPOWER
+2025,item,S1_without_Q01,top_5,1,SIEMENS
+2025,item,S1_without_Q01,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q01,top_5,3,ADANIPOWER
+2025,item,S1_without_Q01,top_5,4,SUNPHARMA
+2025,item,S1_without_Q01,top_5,5,HAL
+2025,item,S1_without_Q01,top_10,1,SIEMENS
+2025,item,S1_without_Q01,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q01,top_10,3,ADANIPOWER
+2025,item,S1_without_Q01,top_10,4,SUNPHARMA
+2025,item,S1_without_Q01,top_10,5,HAL
+2025,item,S1_without_Q01,top_10,6,M&M
+2025,item,S1_without_Q01,top_10,7,DIVISLAB
+2025,item,S1_without_Q01,top_10,8,TCS
+2025,item,S1_without_Q01,top_10,9,MAZDOCK
+2025,item,S1_without_Q01,top_10,10,INDHOTEL
+2025,item,S1_without_Q02,top_3,1,SIEMENS
+2025,item,S1_without_Q02,top_3,2,TCS
+2025,item,S1_without_Q02,top_3,3,BHARTIHEXA
+2025,item,S1_without_Q02,top_5,1,SIEMENS
+2025,item,S1_without_Q02,top_5,2,TCS
+2025,item,S1_without_Q02,top_5,3,BHARTIHEXA
+2025,item,S1_without_Q02,top_5,4,M&M
+2025,item,S1_without_Q02,top_5,5,DIVISLAB
+2025,item,S1_without_Q02,top_10,1,SIEMENS
+2025,item,S1_without_Q02,top_10,2,TCS
+2025,item,S1_without_Q02,top_10,3,BHARTIHEXA
+2025,item,S1_without_Q02,top_10,4,M&M
+2025,item,S1_without_Q02,top_10,5,DIVISLAB
+2025,item,S1_without_Q02,top_10,6,SUNPHARMA
+2025,item,S1_without_Q02,top_10,7,ADANIPOWER
+2025,item,S1_without_Q02,top_10,8,HAL
+2025,item,S1_without_Q02,top_10,9,MAZDOCK
+2025,item,S1_without_Q02,top_10,10,INDHOTEL
+2025,item,S1_without_Q03,top_3,1,SIEMENS
+2025,item,S1_without_Q03,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q03,top_3,3,ADANIPOWER
+2025,item,S1_without_Q03,top_5,1,SIEMENS
+2025,item,S1_without_Q03,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q03,top_5,3,ADANIPOWER
+2025,item,S1_without_Q03,top_5,4,INDHOTEL
+2025,item,S1_without_Q03,top_5,5,M&M
+2025,item,S1_without_Q03,top_10,1,SIEMENS
+2025,item,S1_without_Q03,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q03,top_10,3,ADANIPOWER
+2025,item,S1_without_Q03,top_10,4,INDHOTEL
+2025,item,S1_without_Q03,top_10,5,M&M
+2025,item,S1_without_Q03,top_10,6,DIVISLAB
+2025,item,S1_without_Q03,top_10,7,SUNPHARMA
+2025,item,S1_without_Q03,top_10,8,HAL
+2025,item,S1_without_Q03,top_10,9,MAZDOCK
+2025,item,S1_without_Q03,top_10,10,TRENT
+2025,item,S1_without_Q04,top_3,1,SIEMENS
+2025,item,S1_without_Q04,top_3,2,ADANIPOWER
+2025,item,S1_without_Q04,top_3,3,BHARTIHEXA
+2025,item,S1_without_Q04,top_5,1,SIEMENS
+2025,item,S1_without_Q04,top_5,2,ADANIPOWER
+2025,item,S1_without_Q04,top_5,3,BHARTIHEXA
+2025,item,S1_without_Q04,top_5,4,HAL
+2025,item,S1_without_Q04,top_5,5,SUNPHARMA
+2025,item,S1_without_Q04,top_10,1,SIEMENS
+2025,item,S1_without_Q04,top_10,2,ADANIPOWER
+2025,item,S1_without_Q04,top_10,3,BHARTIHEXA
+2025,item,S1_without_Q04,top_10,4,HAL
+2025,item,S1_without_Q04,top_10,5,SUNPHARMA
+2025,item,S1_without_Q04,top_10,6,DIVISLAB
+2025,item,S1_without_Q04,top_10,7,M&M
+2025,item,S1_without_Q04,top_10,8,INDHOTEL
+2025,item,S1_without_Q04,top_10,9,DMART
+2025,item,S1_without_Q04,top_10,10,TCS
+2025,item,S1_without_Q05,top_3,1,SIEMENS
+2025,item,S1_without_Q05,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q05,top_3,3,TCS
+2025,item,S1_without_Q05,top_5,1,SIEMENS
+2025,item,S1_without_Q05,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q05,top_5,3,TCS
+2025,item,S1_without_Q05,top_5,4,M&M
+2025,item,S1_without_Q05,top_5,5,SUNPHARMA
+2025,item,S1_without_Q05,top_10,1,SIEMENS
+2025,item,S1_without_Q05,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q05,top_10,3,TCS
+2025,item,S1_without_Q05,top_10,4,M&M
+2025,item,S1_without_Q05,top_10,5,SUNPHARMA
+2025,item,S1_without_Q05,top_10,6,DIVISLAB
+2025,item,S1_without_Q05,top_10,7,ADANIPOWER
+2025,item,S1_without_Q05,top_10,8,MARUTI
+2025,item,S1_without_Q05,top_10,9,HAL
+2025,item,S1_without_Q05,top_10,10,MAZDOCK
+2025,item,S1_without_Q06,top_3,1,SIEMENS
+2025,item,S1_without_Q06,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q06,top_3,3,ADANIGREEN
+2025,item,S1_without_Q06,top_5,1,SIEMENS
+2025,item,S1_without_Q06,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q06,top_5,3,ADANIGREEN
+2025,item,S1_without_Q06,top_5,4,SUNPHARMA
+2025,item,S1_without_Q06,top_5,5,MAZDOCK
+2025,item,S1_without_Q06,top_10,1,SIEMENS
+2025,item,S1_without_Q06,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q06,top_10,3,ADANIGREEN
+2025,item,S1_without_Q06,top_10,4,SUNPHARMA
+2025,item,S1_without_Q06,top_10,5,MAZDOCK
+2025,item,S1_without_Q06,top_10,6,ADANIPOWER
+2025,item,S1_without_Q06,top_10,7,HAL
+2025,item,S1_without_Q06,top_10,8,M&M
+2025,item,S1_without_Q06,top_10,9,DIVISLAB
+2025,item,S1_without_Q06,top_10,10,INDHOTEL
+2025,item,S1_without_Q07,top_3,1,SIEMENS
+2025,item,S1_without_Q07,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q07,top_3,3,SUNPHARMA
+2025,item,S1_without_Q07,top_5,1,SIEMENS
+2025,item,S1_without_Q07,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q07,top_5,3,SUNPHARMA
+2025,item,S1_without_Q07,top_5,4,ADANIPOWER
+2025,item,S1_without_Q07,top_5,5,M&M
+2025,item,S1_without_Q07,top_10,1,SIEMENS
+2025,item,S1_without_Q07,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q07,top_10,3,SUNPHARMA
+2025,item,S1_without_Q07,top_10,4,ADANIPOWER
+2025,item,S1_without_Q07,top_10,5,M&M
+2025,item,S1_without_Q07,top_10,6,HAL
+2025,item,S1_without_Q07,top_10,7,DIVISLAB
+2025,item,S1_without_Q07,top_10,8,TCS
+2025,item,S1_without_Q07,top_10,9,INDHOTEL
+2025,item,S1_without_Q07,top_10,10,MAZDOCK
+2025,item,S1_without_Q08,top_3,1,SIEMENS
+2025,item,S1_without_Q08,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q08,top_3,3,ADANIPOWER
+2025,item,S1_without_Q08,top_5,1,SIEMENS
+2025,item,S1_without_Q08,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q08,top_5,3,ADANIPOWER
+2025,item,S1_without_Q08,top_5,4,SUNPHARMA
+2025,item,S1_without_Q08,top_5,5,M&M
+2025,item,S1_without_Q08,top_10,1,SIEMENS
+2025,item,S1_without_Q08,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q08,top_10,3,ADANIPOWER
+2025,item,S1_without_Q08,top_10,4,SUNPHARMA
+2025,item,S1_without_Q08,top_10,5,M&M
+2025,item,S1_without_Q08,top_10,6,DIVISLAB
+2025,item,S1_without_Q08,top_10,7,HAL
+2025,item,S1_without_Q08,top_10,8,INDHOTEL
+2025,item,S1_without_Q08,top_10,9,TCS
+2025,item,S1_without_Q08,top_10,10,MAZDOCK
+2025,item,S1_without_Q09,top_3,1,SIEMENS
+2025,item,S1_without_Q09,top_3,2,ADANIPOWER
+2025,item,S1_without_Q09,top_3,3,BHARTIHEXA
+2025,item,S1_without_Q09,top_5,1,SIEMENS
+2025,item,S1_without_Q09,top_5,2,ADANIPOWER
+2025,item,S1_without_Q09,top_5,3,BHARTIHEXA
+2025,item,S1_without_Q09,top_5,4,SUNPHARMA
+2025,item,S1_without_Q09,top_5,5,M&M
+2025,item,S1_without_Q09,top_10,1,SIEMENS
+2025,item,S1_without_Q09,top_10,2,ADANIPOWER
+2025,item,S1_without_Q09,top_10,3,BHARTIHEXA
+2025,item,S1_without_Q09,top_10,4,SUNPHARMA
+2025,item,S1_without_Q09,top_10,5,M&M
+2025,item,S1_without_Q09,top_10,6,DIVISLAB
+2025,item,S1_without_Q09,top_10,7,TCS
+2025,item,S1_without_Q09,top_10,8,TRENT
+2025,item,S1_without_Q09,top_10,9,HAL
+2025,item,S1_without_Q09,top_10,10,MAZDOCK
+2025,item,S1_without_Q10,top_3,1,ADANIPOWER
+2025,item,S1_without_Q10,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q10,top_3,3,SUNPHARMA
+2025,item,S1_without_Q10,top_5,1,ADANIPOWER
+2025,item,S1_without_Q10,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q10,top_5,3,SUNPHARMA
+2025,item,S1_without_Q10,top_5,4,M&M
+2025,item,S1_without_Q10,top_5,5,SIEMENS
+2025,item,S1_without_Q10,top_10,1,ADANIPOWER
+2025,item,S1_without_Q10,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q10,top_10,3,SUNPHARMA
+2025,item,S1_without_Q10,top_10,4,M&M
+2025,item,S1_without_Q10,top_10,5,SIEMENS
+2025,item,S1_without_Q10,top_10,6,DIVISLAB
+2025,item,S1_without_Q10,top_10,7,HAL
+2025,item,S1_without_Q10,top_10,8,TRENT
+2025,item,S1_without_Q10,top_10,9,INDHOTEL
+2025,item,S1_without_Q10,top_10,10,VBL
+2025,item,S1_without_Q11,top_3,1,SIEMENS
+2025,item,S1_without_Q11,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q11,top_3,3,ADANIPOWER
+2025,item,S1_without_Q11,top_5,1,SIEMENS
+2025,item,S1_without_Q11,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q11,top_5,3,ADANIPOWER
+2025,item,S1_without_Q11,top_5,4,SUNPHARMA
+2025,item,S1_without_Q11,top_5,5,M&M
+2025,item,S1_without_Q11,top_10,1,SIEMENS
+2025,item,S1_without_Q11,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q11,top_10,3,ADANIPOWER
+2025,item,S1_without_Q11,top_10,4,SUNPHARMA
+2025,item,S1_without_Q11,top_10,5,M&M
+2025,item,S1_without_Q11,top_10,6,DIVISLAB
+2025,item,S1_without_Q11,top_10,7,TCS
+2025,item,S1_without_Q11,top_10,8,HAL
+2025,item,S1_without_Q11,top_10,9,MAZDOCK
+2025,item,S1_without_Q11,top_10,10,INDHOTEL
+2025,item,S1_without_Q12,top_3,1,SIEMENS
+2025,item,S1_without_Q12,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q12,top_3,3,ADANIPOWER
+2025,item,S1_without_Q12,top_5,1,SIEMENS
+2025,item,S1_without_Q12,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q12,top_5,3,ADANIPOWER
+2025,item,S1_without_Q12,top_5,4,M&M
+2025,item,S1_without_Q12,top_5,5,DIVISLAB
+2025,item,S1_without_Q12,top_10,1,SIEMENS
+2025,item,S1_without_Q12,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q12,top_10,3,ADANIPOWER
+2025,item,S1_without_Q12,top_10,4,M&M
+2025,item,S1_without_Q12,top_10,5,DIVISLAB
+2025,item,S1_without_Q12,top_10,6,SUNPHARMA
+2025,item,S1_without_Q12,top_10,7,HAL
+2025,item,S1_without_Q12,top_10,8,TCS
+2025,item,S1_without_Q12,top_10,9,MARUTI
+2025,item,S1_without_Q12,top_10,10,INDHOTEL
+2025,item,S1_without_Q13,top_3,1,SIEMENS
+2025,item,S1_without_Q13,top_3,2,SUNPHARMA
+2025,item,S1_without_Q13,top_3,3,BHARTIHEXA
+2025,item,S1_without_Q13,top_5,1,SIEMENS
+2025,item,S1_without_Q13,top_5,2,SUNPHARMA
+2025,item,S1_without_Q13,top_5,3,BHARTIHEXA
+2025,item,S1_without_Q13,top_5,4,ADANIPOWER
+2025,item,S1_without_Q13,top_5,5,HAL
+2025,item,S1_without_Q13,top_10,1,SIEMENS
+2025,item,S1_without_Q13,top_10,2,SUNPHARMA
+2025,item,S1_without_Q13,top_10,3,BHARTIHEXA
+2025,item,S1_without_Q13,top_10,4,ADANIPOWER
+2025,item,S1_without_Q13,top_10,5,HAL
+2025,item,S1_without_Q13,top_10,6,M&M
+2025,item,S1_without_Q13,top_10,7,DIVISLAB
+2025,item,S1_without_Q13,top_10,8,TCS
+2025,item,S1_without_Q13,top_10,9,MAZDOCK
+2025,item,S1_without_Q13,top_10,10,INDHOTEL
+2025,item,S1_without_Q14,top_3,1,SIEMENS
+2025,item,S1_without_Q14,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q14,top_3,3,ADANIPOWER
+2025,item,S1_without_Q14,top_5,1,SIEMENS
+2025,item,S1_without_Q14,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q14,top_5,3,ADANIPOWER
+2025,item,S1_without_Q14,top_5,4,M&M
+2025,item,S1_without_Q14,top_5,5,DIVISLAB
+2025,item,S1_without_Q14,top_10,1,SIEMENS
+2025,item,S1_without_Q14,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q14,top_10,3,ADANIPOWER
+2025,item,S1_without_Q14,top_10,4,M&M
+2025,item,S1_without_Q14,top_10,5,DIVISLAB
+2025,item,S1_without_Q14,top_10,6,SUNPHARMA
+2025,item,S1_without_Q14,top_10,7,HAL
+2025,item,S1_without_Q14,top_10,8,TCS
+2025,item,S1_without_Q14,top_10,9,MAZDOCK
+2025,item,S1_without_Q14,top_10,10,TRENT
+2025,item,S1_without_Q19,top_3,1,SIEMENS
+2025,item,S1_without_Q19,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q19,top_3,3,ADANIPOWER
+2025,item,S1_without_Q19,top_5,1,SIEMENS
+2025,item,S1_without_Q19,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q19,top_5,3,ADANIPOWER
+2025,item,S1_without_Q19,top_5,4,M&M
+2025,item,S1_without_Q19,top_5,5,DIVISLAB
+2025,item,S1_without_Q19,top_10,1,SIEMENS
+2025,item,S1_without_Q19,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q19,top_10,3,ADANIPOWER
+2025,item,S1_without_Q19,top_10,4,M&M
+2025,item,S1_without_Q19,top_10,5,DIVISLAB
+2025,item,S1_without_Q19,top_10,6,SUNPHARMA
+2025,item,S1_without_Q19,top_10,7,HAL
+2025,item,S1_without_Q19,top_10,8,TCS
+2025,item,S1_without_Q19,top_10,9,INDUSTOWER
+2025,item,S1_without_Q19,top_10,10,MAZDOCK
+2025,item,S1_without_Q20,top_3,1,SIEMENS
+2025,item,S1_without_Q20,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q20,top_3,3,ADANIPOWER
+2025,item,S1_without_Q20,top_5,1,SIEMENS
+2025,item,S1_without_Q20,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q20,top_5,3,ADANIPOWER
+2025,item,S1_without_Q20,top_5,4,SUNPHARMA
+2025,item,S1_without_Q20,top_5,5,M&M
+2025,item,S1_without_Q20,top_10,1,SIEMENS
+2025,item,S1_without_Q20,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q20,top_10,3,ADANIPOWER
+2025,item,S1_without_Q20,top_10,4,SUNPHARMA
+2025,item,S1_without_Q20,top_10,5,M&M
+2025,item,S1_without_Q20,top_10,6,DIVISLAB
+2025,item,S1_without_Q20,top_10,7,HAL
+2025,item,S1_without_Q20,top_10,8,TCS
+2025,item,S1_without_Q20,top_10,9,MAZDOCK
+2025,item,S1_without_Q20,top_10,10,INDHOTEL
+2025,item,S1_without_Q21,top_3,1,SIEMENS
+2025,item,S1_without_Q21,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q21,top_3,3,ADANIPOWER
+2025,item,S1_without_Q21,top_5,1,SIEMENS
+2025,item,S1_without_Q21,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q21,top_5,3,ADANIPOWER
+2025,item,S1_without_Q21,top_5,4,SUNPHARMA
+2025,item,S1_without_Q21,top_5,5,M&M
+2025,item,S1_without_Q21,top_10,1,SIEMENS
+2025,item,S1_without_Q21,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q21,top_10,3,ADANIPOWER
+2025,item,S1_without_Q21,top_10,4,SUNPHARMA
+2025,item,S1_without_Q21,top_10,5,M&M
+2025,item,S1_without_Q21,top_10,6,DIVISLAB
+2025,item,S1_without_Q21,top_10,7,HAL
+2025,item,S1_without_Q21,top_10,8,MAZDOCK
+2025,item,S1_without_Q21,top_10,9,TCS
+2025,item,S1_without_Q21,top_10,10,INDHOTEL
+2025,item,S1_without_Q22,top_3,1,SIEMENS
+2025,item,S1_without_Q22,top_3,2,BHARTIHEXA
+2025,item,S1_without_Q22,top_3,3,ADANIPOWER
+2025,item,S1_without_Q22,top_5,1,SIEMENS
+2025,item,S1_without_Q22,top_5,2,BHARTIHEXA
+2025,item,S1_without_Q22,top_5,3,ADANIPOWER
+2025,item,S1_without_Q22,top_5,4,ADANIGREEN
+2025,item,S1_without_Q22,top_5,5,SUNPHARMA
+2025,item,S1_without_Q22,top_10,1,SIEMENS
+2025,item,S1_without_Q22,top_10,2,BHARTIHEXA
+2025,item,S1_without_Q22,top_10,3,ADANIPOWER
+2025,item,S1_without_Q22,top_10,4,ADANIGREEN
+2025,item,S1_without_Q22,top_10,5,SUNPHARMA
+2025,item,S1_without_Q22,top_10,6,MAZDOCK
+2025,item,S1_without_Q22,top_10,7,DIVISLAB
+2025,item,S1_without_Q22,top_10,8,HAL
+2025,item,S1_without_Q22,top_10,9,TCS
+2025,item,S1_without_Q22,top_10,10,TRENT

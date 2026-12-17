@@ -1,0 +1,8 @@
+reports/fy_reports/*.pdf
+*.pdf
+*.zip
+.env
+*.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

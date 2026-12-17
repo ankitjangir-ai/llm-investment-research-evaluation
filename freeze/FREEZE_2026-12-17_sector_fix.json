@@ -1,0 +1,181 @@
+{
+ "frozen_at": "2026-12-17 17:08:13.789121",
+ "stage_a_files": {
+  "method_scores.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_BCD_Results/_stageA_unzipped/run_18/part5_scoring/method_scores.csv",
+   "sha256": "c3aec9801af59ecb441a24eb0e6be41a62bb41e29f4a7d52a429f8e044616e47"
+  },
+  "ablation_scores.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_BCD_Results/_stageA_unzipped/run_18/part5_scoring/ablation_scores.csv",
+   "sha256": "c81331152d1e05b65e48744ef12ec508e0fb2746e63059faa977d25bc7204d72"
+  },
+  "final_selections.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_BCD_Results/_stageA_unzipped/run_18/part5_scoring/final_selections.csv",
+   "sha256": "80f03b66277259f733370c7f9f808c975deee0fe58dbcac1a022b6b4a13cda4f"
+  }
+ },
+ "cohorts": [
+  2023,
+  2025
+ ],
+ "stage_c_cohorts": [
+  2023,
+  2025
+ ],
+ "k_main": 5,
+ "k_sens": [
+  3,
+  10
+ ],
+ "shortlist_n": 5,
+ "final_n": 3,
+ "gemini_model": "gemini-3.1-flash-lite",
+ "gemini_cutoff": "2025-01",
+ "gemini_temperature": 0,
+ "min_sources": 3,
+ "contaminated": {
+  "2023": true,
+  "2025": false
+ },
+ "prompt_and_questions_sha256": "5177ca149f50af89693fc70eff3110ddad06f60391917818dd862004b4dd4c0f",
+ "retrieval_version": "v2: relevance filter (company or sector must be named), up to 5 search wordings",
+ "note": "Stage D returns of the PILOT were seen on 2026-12-14 before this Stage C rerun. Stage C retrieval was changed afterwards because of source quality (wrong-company sources, empty results), not because of returns. Stage A scores were not changed.",
+ "tavily_topic": "news",
+ "windows_days": {
+  "sector": 365,
+  "company": 30
+ },
+ "benchmarks": {
+  "Nifty 50": "^NSEI",
+  "Nifty 500": "^CRSLDX"
+ },
+ "horizons": {
+  "2023": [
+   3
+  ],
+  "2025": [
+   1
+  ]
+ },
+ "seed": 42,
+ "shortlist": {
+  "2023": [
+   "MAXHEALTH",
+   "CIPLA",
+   "BRITANNIA",
+   "BEL",
+   "TATAPOWER"
+  ],
+  "2025": [
+   "BRITANNIA",
+   "HINDZINC",
+   "CIPLA",
+   "ABB",
+   "TORNTPHARM"
+  ]
+ },
+ "live_top": {
+  "2023": [
+   "CIPLA",
+   "MAXHEALTH",
+   "BRITANNIA"
+  ],
+  "2025": [
+   "ABB",
+   "BRITANNIA",
+   "CIPLA"
+  ]
+ },
+ "files": {
+  "stageB/B_summary.csv": "e2c0f6fe588f8e0a7f772318217950ffdffe83f1a7a83188b95189c1f3f6cf5c",
+  "stageB/B_variant_scores.csv": "a3f4010ec27ba0f7ae26fd8d9ef629f1ff3e63fe49715cfbfc77d14b6aaf91f4",
+  "stageB/B_variant_topk.csv": "5702c725d06303f0ab9ba76f16e00b7df4e8716366e16c1b9a5e82b3da3fb99e",
+  "stageC/C_live_items.csv": "298a9247df7b305f8b7db6ae2b742cafaa26bbaa6e30ecdb47474fd9d69d8f95",
+  "stageC/C_portfolios.csv": "a754dafdaeafa493f03cef18602b8007d20c82bf94626fe5fe16d5f155deb6b2",
+  "stageC/C_ranking.csv": "297e2a8c5bbc9d89706c7bb65ec70219f9bf1f4139d02217bc323d9efa899e2a",
+  "stageC/raw/2023_BEL_L4.json": "b13bdc53f9a2deb9557d190f32e7e0cc23609394a0d7ca3e8e5c318fb44ea987",
+  "stageC/raw/2023_BEL_L5.json": "0b60cc9ba9fd440e320ff0c730033bd458eacd098c0ef4c67c674585766428a3",
+  "stageC/raw/2023_BEL_L6.json": "4db3d0c563e858d5b7a2ec78b03c91aa85beda908530cabec63f759f86a02bae",
+  "stageC/raw/2023_BRITANNIA_L4.json": "757dc44632a914348820b5272d2191e6dd122fec003110afb36e7ac996f49adf",
+  "stageC/raw/2023_BRITANNIA_L5.json": "ef40de2eb274a44a4ea0a9b8a574cf08a39d63cb9c01b466aeef689387247d18",
+  "stageC/raw/2023_BRITANNIA_L6.json": "1e3c2c5309ba7961f4396234086137dc1a9a2b052a8c723d0cd50d9b13e0786d",
+  "stageC/raw/2023_CAPITALGOODS_L1.json": "e35bd34613c93b3c2a9797514b270e5569db9b443874e73edab42ffd9fcda0e6",
+  "stageC/raw/2023_CAPITALGOODS_L2.json": "fb360ee987bdf3260f63f522b87815734d5b4a1508c6c2f9daa729c7b96fae1f",
+  "stageC/raw/2023_CAPITALGOODS_L3.json": "fe49d0c84b5b81f1ab43de769d3ae9ebad6f4e03b521e80332ed1ad900506b8e",
+  "stageC/raw/2023_CIPLA_L4.json": "f8c97c9352285dd9de6d905b0131289fbe2099e9a5449120687c689aae0af319",
+  "stageC/raw/2023_CIPLA_L5.json": "5ff1bd94b6e431f766f8d5974ba6525796b7383ee88df54dbbf9574759d652f7",
+  "stageC/raw/2023_CIPLA_L6.json": "8eda5e0030f76f812672c9fb72c8fc0d2bdf70d64319b41b6be7c09ed94c9cd7",
+  "stageC/raw/2023_FMCG_L1.json": "df50e8280aceb00fe4ec2b7f4816e3144a6ad7196b272c0c96a4e5325231e66c",
+  "stageC/raw/2023_FMCG_L2.json": "3075e68ffce9ec977b2efcb83d64248ca391a4a001f671b1e799c198de67b19e",
+  "stageC/raw/2023_FMCG_L3.json": "de4b3d4f019320b7e86438ee2b18be03dca036c36d9ca0a4b62e8c02f35e216f",
+  "stageC/raw/2023_HEALTHCARE_L1.json": "44b1451affb1dd72c6f8103d332c9c89cb9ec88fb540af5768a16efd34e98860",
+  "stageC/raw/2023_HEALTHCARE_L2.json": "2b8269e39fc0673d42fa03049150c2f2481c700c7a1de87b890d891a3cf1c004",
+  "stageC/raw/2023_HEALTHCARE_L3.json": "82b8ddb8fd77fd4339ba016c99e677a5f42d691a424573513ddb9ee1543b1a89",
+  "stageC/raw/2023_MAXHEALTH_L4.json": "476395304df5dac9604dec5b9d4edce94b940645d6fd0686f0cc127db1254649",
+  "stageC/raw/2023_MAXHEALTH_L5.json": "e39424a403c63cb086f0233718d23d0b705a78c04c0637ed854aca3c3b95f27f",
+  "stageC/raw/2023_MAXHEALTH_L6.json": "47e1dfee78ef109911032c39f2cd5c7fd245e8351068622a89b0b5deb711c7f8",
+  "stageC/raw/2023_POWER_L1.json": "259e72bcee538171ff14337a0670bbf0b7638f0d492f8ba2ff335fc57f39a6f7",
+  "stageC/raw/2023_POWER_L2.json": "e988b5f1df24c8f77147fde595130f9d067fd2f9eecd50c26fb83c543759c2bd",
+  "stageC/raw/2023_POWER_L3.json": "1a4f1443947b89aedf2e9990dad8778ae3d568ff0c1af56ba579e7aac56ceeca",
+  "stageC/raw/2023_TATAPOWER_L4.json": "9ff88efa86314b01ce0bf96e96fb32a3304b5aad53b8f38bbea8d54134b1031d",
+  "stageC/raw/2023_TATAPOWER_L5.json": "fe0a20ffe14c61a9cc8e3df7d3f6050fba0d22c9e1c37839e59a08a22ba29992",
+  "stageC/raw/2023_TATAPOWER_L6.json": "57ebd5c19e7e5a936937adc38d34c7599f8797fa529cc63dbe46a75434d95925",
+  "stageC/raw/2025_ABB_L4.json": "c9b1fbffca832962246b2399b8781fb9a6ef0312cfb7b17f0ca80974edf234de",
+  "stageC/raw/2025_ABB_L5.json": "765caa729814beb224bef2df0405ef61382c5d06f4250e703909903f13bbd151",
+  "stageC/raw/2025_ABB_L6.json": "21fbcea1898fb48e0943bc9f86ab47f8b2f1bf9c7009cdc9302230c44b3d5aca",
+  "stageC/raw/2025_BRITANNIA_L4.json": "c2f82f2996e9fe04a60861fe4b23edb017429fcd779fb3f70edfbe4ea7fb3d84",
+  "stageC/raw/2025_BRITANNIA_L5.json": "133c21e31d5cc9b5115a8b3d61899de6d505527a75c240c97b18f298f1444e62",
+  "stageC/raw/2025_BRITANNIA_L6.json": "a0844fbe66da47957d0892b0ee449a7a84da9c342b74522942e1e8d78d806825",
+  "stageC/raw/2025_CAPITALGOODS_L1.json": "04510cd4c20e699605b9211e83e19cb7cb578730384f46321dcf7e10c334261b",
+  "stageC/raw/2025_CAPITALGOODS_L2.json": "baa3f97f7333ec73efa7561a32ca1885a5c807426719aa3610e7cc36d59d68c3",
+  "stageC/raw/2025_CAPITALGOODS_L3.json": "75009ee693cd15b9a3c5cd2e20c3ce454375ac3f3682192239c80086c4a8b90b",
+  "stageC/raw/2025_CIPLA_L4.json": "484da5e2afec3a015beadbc47a8e245935d2637eecfc7e1bb59cba649576cc80",
+  "stageC/raw/2025_CIPLA_L5.json": "0639566b89393e5e785f7eb6c99b638afbd758ca784e9b311d46fbfe2b387c2d",
+  "stageC/raw/2025_CIPLA_L6.json": "ecb58ffe5e786f0bcc98051969831f5fc9846170bb522d62485f8060a240b0c6",
+  "stageC/raw/2025_FMCG_L1.json": "133552eb7008ce9df325d668280075727dfe73e819f5699b7a40801bd75e9526",
+  "stageC/raw/2025_FMCG_L2.json": "64dcc877ee012e5c96783d927e9a0666b84e7bb1a3794883b1095894e4ab5858",
+  "stageC/raw/2025_FMCG_L3.json": "7080a43f5e24694f7cb188c72f4e99836e11b24de1c8a042369bf979642d93d1",
+  "stageC/raw/2025_HEALTHCARE_L1.json": "1d3cd2b492e88edb5f29e2067bf4c8d4888f2496faddb60704bd54cb2f2b5130",
+  "stageC/raw/2025_HEALTHCARE_L2.json": "967004f152968e3573e69d6220416d53bbf878a32b295e3118ab023dd8962121",
+  "stageC/raw/2025_HEALTHCARE_L3.json": "01630e52e3bb07c31d61a73a55fc434d8017eef22dccdf750e007f052fc726c5",
+  "stageC/raw/2025_HINDZINC_L4.json": "9179c436324d231d27c55b9f1f59cb2ae5d0fb33261716f71d93ca50bb5c68d9",
+  "stageC/raw/2025_HINDZINC_L5.json": "57c11834c7245c0857f54564d823b53f06661c273d462dbea0ab92c00b1b5099",
+  "stageC/raw/2025_HINDZINC_L6.json": "b44240e4690ae7197319d805dc0d5f7ce6750bba79d769c6202bc6fdddd09f35",
+  "stageC/raw/2025_METALSMINING_L1.json": "6ee2f6dd9a19cb077946b7e738c546df355f5a19dc66578b5651c17dceb99aae",
+  "stageC/raw/2025_METALSMINING_L2.json": "b0b4c06b41613d4d5959840d5d685d2358d465d24ffa7c7f431df96f659848c4",
+  "stageC/raw/2025_METALSMINING_L3.json": "01839aedaf0befb1665786c2e0887d7c043bc33cef60ca829088144eeaeb193d",
+  "stageC/raw/2025_TORNTPHARM_L4.json": "866db7b3c47d2a1e2828c5ca1621734b1a413f6c6204d1c892a5a7c21ed91047",
+  "stageC/raw/2025_TORNTPHARM_L5.json": "f6ea90df89d6f5f8885be5ea16c2f86986c8c55dbc6e9da57fe3a56629acd619",
+  "stageC/raw/2025_TORNTPHARM_L6.json": "cd1950cf3fdd463f3ad31401844f6a42abc59fa030fae6c1f0cd9f649b791921",
+  "stageC/raw_old/2023_BEL_L4.json": "b13bdc53f9a2deb9557d190f32e7e0cc23609394a0d7ca3e8e5c318fb44ea987",
+  "stageC/raw_old/2023_BEL_L6.json": "4db3d0c563e858d5b7a2ec78b03c91aa85beda908530cabec63f759f86a02bae",
+  "stageC/raw_old/2023_BRITANNIA_L6.json": "1e3c2c5309ba7961f4396234086137dc1a9a2b052a8c723d0cd50d9b13e0786d",
+  "stageC/raw_old/2025_ABB_L4.json": "b51b476c160200cca980e930633cf48c79c52dab2e19bf8be0890f9064bf7835",
+  "stageC/raw_old/2025_ABB_L5.json": "fc48e376356de2397c8f06586b672ce168842c159057c670887f467e0d036ed3",
+  "stageC/raw_old/2025_ABB_L6.json": "cd5eca178f8f70c1cc7c1cb91d23abad25e7f84eed0acafe594e33485c818fc3",
+  "stageC/raw_old/2025_BRITANNIA_L4.json": "3af5bd6662515935ff2fdc09077337594b62e7e86f32f63d1ce2ae7a5179a355",
+  "stageC/raw_old/2025_BRITANNIA_L5.json": "6e1ab6a855dbca011951862fadf55d175704c682c8000db45324dba79ad04bdf",
+  "stageC/raw_old/2025_BRITANNIA_L6.json": "a9c4cdc75f0715ae7b452e74efea0a933734dff70b3eb0c68af8b2c0ecbe0e18",
+  "stageC/raw_old/2025_CAPITALGOODS_L1.json": "0029a434d081553c00ba6a0ea802c644f77a7f001399ccbed6b818cd9abe7e2b",
+  "stageC/raw_old/2025_CAPITALGOODS_L2.json": "965376af7b1254d28d6e5b60a6b273c41591cb93bd9b505e84f80017a8119e9f",
+  "stageC/raw_old/2025_CAPITALGOODS_L3.json": "e794a407972f366ff592ebf9a3546843d68710fe78981688f2795a168c178a58",
+  "stageC/raw_old/2025_CIPLA_L4.json": "60a126aa89bb8add3279cc2098e67c0b824c8e89456b9ea7c81b0712adda072c",
+  "stageC/raw_old/2025_CIPLA_L5.json": "9599015655c5cab6a0263f048009cdbdcda971e062d9e7250d7f63808910c557",
+  "stageC/raw_old/2025_CIPLA_L6.json": "9654b2122061e54186c2b1ae5371b52ff826f4ddb8fdd5a223232f2a33476e9b",
+  "stageC/raw_old/2025_FMCG_L1.json": "f1b7fcb3daf0308096982160e47035755d7713a9d98eaef209fb74880756e2eb",
+  "stageC/raw_old/2025_FMCG_L2.json": "90da2fd5b619ae13c999de587a74c91e0b5d211cd91a38454c9bf911a4c44a95",
+  "stageC/raw_old/2025_FMCG_L3.json": "04baa9d1a0c92eec76b2739473b5efcc5f92b3522bd784cccad25e3f2ba7adbc",
+  "stageC/raw_old/2025_HEALTHCARE_L1.json": "a0adc7bea928ce3d226bf3bb2d17a7114e88d67cdeb8aad28aa2c9d5bb82cebf",
+  "stageC/raw_old/2025_HEALTHCARE_L2.json": "a9ffc846bc74d3d23e80e638985f43dea8438f13855b33bc59e4b51f021896db",
+  "stageC/raw_old/2025_HEALTHCARE_L3.json": "82e668c4ee82045f2c6ad10cb33f176a6796c3bb493f76e29c7ad2470aa8e78e",
+  "stageC/raw_old/2025_HINDZINC_L4.json": "4eab3ada88ce2334abe14bae5d2ab17aa7fc8b83996bb391b9a84cb3a9d47f99",
+  "stageC/raw_old/2025_HINDZINC_L5.json": "77d57a71df77579a424f8159e33449701ba96a24e5f1163a4631d67413599675",
+  "stageC/raw_old/2025_HINDZINC_L6.json": "00a1c1496d29485fd38e17416e500d1c71385a03f132e33d3a71a392a14228df",
+  "stageC/raw_old/2025_METALSMINING_L1.json": "146f7b6f40c436434297e2e2d38300cf6329d596d7a36df062b1a76ce3a0285f",
+  "stageC/raw_old/2025_METALSMINING_L2.json": "a0289b926422ecfe1f018d8c849285abcaa8fe810de7a8ab8c1ff5aabca6aecf",
+  "stageC/raw_old/2025_METALSMINING_L3.json": "975767c854ecb8bd8312d63466bd3a15bfd7031c02d4223ab64e0c9ec69b0fd8",
+  "stageC/raw_old/2025_TORNTPHARM_L4.json": "fb3758dab33933f585613247036581277169db589144488aefee220d31389d0f",
+  "stageC/raw_old/2025_TORNTPHARM_L5.json": "e25d4adbce25b9223a6b4aca3c42e60fe63a3700384c20c15d5ba0e323cd513d",
+  "stageC/raw_old/2025_TORNTPHARM_L6.json": "eb0ced07aeddd015974b3dc1c540edb9713b153943b6a07ac2cf8a1772c5498f"
+ }
+}

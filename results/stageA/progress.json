@@ -1,0 +1,33 @@
+{
+ "updated": "2026-12-17 16:51:32.308048",
+ "run": "run_18",
+ "run_mode": "continue",
+ "summary": [
+  {
+   "cohort": 2025,
+   "companies": 50,
+   "extraction_finished": true,
+   "companies_extracted": 50,
+   "rag_complete": 50
+  },
+  {
+   "cohort": 2023,
+   "companies": 48,
+   "extraction_finished": true,
+   "companies_extracted": 48,
+   "rag_complete": 48
+  }
+ ],
+ "detail": {
+  "2025": {
+   "extraction_marker": true,
+   "not_extracted": [],
+   "rag_not_complete": []
+  },
+  "2023": {
+   "extraction_marker": true,
+   "not_extracted": [],
+   "rag_not_complete": []
+  }
+ }
+}

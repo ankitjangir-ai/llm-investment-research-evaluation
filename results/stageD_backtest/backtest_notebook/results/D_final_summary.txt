@@ -1,0 +1,174 @@
+HOW TO READ: each figure is how many times better than the index (1.0x = level, below 1.0x = worse). It is the portfolio return divided by the index return;
+when the index return is under 5% (or negative) it is the ending value of Rs 100 compared with the index's (marked *).
+
+===== COHORT 2025, 1 YEAR (return at the end) | Nifty 50 -9.7% | Nifty 500 -4.7% =====
+                        portfolio return x Nifty 50 x Nifty 500
+                            Top 5 +11.6%     1.24x*      1.17x*
+                            Top 3  -3.8%     1.07x*      1.01x*
+                           Top 10  -1.8%     1.09x*      1.03x*
+      Best company of each sector  -7.2%     1.03x*      0.97x*
+      Equal-weight, all companies  -3.0%     1.07x*      1.02x*
+        Lowest 5 by Stage A score +10.8%     1.23x*      1.16x*
+        Lowest 3 by Stage A score  -3.2%     1.07x*      1.02x*
+Random 5 stocks (average of 5000)  -3.1%     1.07x*      1.02x*
+  top 5 beats 93% of random 5-stock portfolios (p = 0.07); 60% of its companies beat Nifty 500 and 60% beat Nifty 50
+
+===== COHORT 2025, 1-YEAR PEAK (highest point in the year) | Nifty 50 +6.0% | Nifty 500 +5.1% =====
+                        portfolio return x Nifty 50 x Nifty 500
+                            Top 5 +32.0%       5.3x        6.3x
+                            Top 3 +21.6%       3.6x        4.2x
+                           Top 10 +23.4%       3.9x        4.6x
+      Best company of each sector +20.4%       3.4x        4.0x
+      Equal-weight, all companies +24.0%       4.0x        4.7x
+        Lowest 5 by Stage A score +34.3%       5.7x        6.7x
+        Lowest 3 by Stage A score +19.8%       3.3x        3.9x
+Random 5 stocks (average of 5000) +24.1%       4.0x        4.7x
+  top 5 beats 82% of random 5-stock portfolios (p = 0.18); 80% of its companies beat Nifty 500 and 80% beat Nifty 50
+
+===== COHORT 2023, 3 YEARS (return at the end) | Nifty 50 +14.8% | Nifty 500 +26.7% =====
+                        portfolio return x Nifty 50 x Nifty 500
+                            Top 5 +60.8%       4.1x        2.3x
+                            Top 3 +29.1%       2.0x        1.1x
+                           Top 10 +66.0%       4.5x        2.5x
+      Best company of each sector +68.5%       4.6x        2.6x
+      Equal-weight, all companies +55.5%       3.7x        2.1x
+        Lowest 5 by Stage A score +73.7%       5.0x        2.8x
+        Lowest 3 by Stage A score +88.1%       5.9x        3.3x
+Random 5 stocks (average of 5000) +54.8%       3.7x        2.1x
+  top 5 beats 61% of random 5-stock portfolios (p = 0.39); 60% of its companies beat Nifty 500 and 80% beat Nifty 50
+
+===== COHORT 2023, 3-YEAR PEAK (highest point in the 3 years) | Nifty 50 +34.8% | Nifty 500 +42.0% =====
+                        portfolio  return x Nifty 50 x Nifty 500
+                            Top 5 +107.5%       3.1x        2.6x
+                            Top 3  +69.6%       2.0x        1.7x
+                           Top 10 +108.3%       3.1x        2.6x
+      Best company of each sector +136.1%       3.9x        3.2x
+      Equal-weight, all companies +115.3%       3.3x        2.7x
+        Lowest 5 by Stage A score +121.1%       3.5x        2.9x
+        Lowest 3 by Stage A score +127.9%       3.7x        3.0x
+Random 5 stocks (average of 5000) +114.9%       3.3x        2.7x
+  top 5 beats 43% of random 5-stock portfolios (p = 0.57); 100% of its companies beat Nifty 500 and 100% beat Nifty 50
+
+
+===== QUINTILES: the companies split into five equal groups by Stage A score (return at the end; indexes for comparison) =====
+         window Q1_best_fifth     Q2     Q3     Q4 Q5_lowest_fifth Nifty 50 Nifty 500
+cohort 2025, 1y         -1.8% -13.3%  -5.4%  -5.9%          +11.1%    -9.7%     -4.7%
+cohort 2023, 3y        +66.0% +11.0% +66.3% +81.8%          +55.1%   +14.8%    +26.7%
+  A useful score would show the best fifth clearly above the lowest fifth, with the middle groups in between.
+
+===== TOP K FOR K = 1 TO 10 (return at the end) =====
+         window   top1   top2   top3   top4   top5   top6   top7   top8   top9  top10
+cohort 2025, 1y -18.6%  -0.6%  -3.8%  +5.8% +11.6%  +4.5%  -0.2%  +1.0%  -0.9%  -1.8%
+cohort 2023, 3y +59.6% +38.3% +29.1% +67.3% +60.8% +63.7% +53.3% +59.4% +62.9% +66.0%
+
+===== RULES AND VARIANTS: the top 5 of each (times better than Nifty 50 / Nifty 500) =====
+Rules are one simple item or momentum; variants leave a part of the Stage A score out (QL = the RAG answers; N_cov = the report numbers; FS = the financial-statement items; RT = report tone).
+
+--- 2025, 1y, end ---
+              kind                               portfolio  companies    ret x_Nifty 50 x_Nifty 500
+              rule                 Rule: debt safety (Q10)          5 -15.4%     0.94x*      0.89x*
+              rule Rule: momentum (12 months before entry)          5 -16.1%     0.93x*      0.88x*
+              rule               Rule: profitability (Q05)          5  +6.5%     1.18x*      1.12x*
+              rule              Rule: revenue growth (Q01)          5  -4.6%     1.06x*      1.00x*
+variant: component                  CORE_only (N_cov + FS)          5  +5.2%     1.17x*      1.10x*
+variant: component        FINAL_without_FS (N_cov, QL, RT)          5  -5.1%     1.05x*      1.00x*
+variant: component       FINAL_without_RAG (N_cov, FS, RT)          5  +3.9%     1.15x*      1.09x*
+variant: component      FINAL_without_tone (N_cov, FS, QL)          5  +5.2%     1.17x*      1.10x*
+variant: component                                 FS_only          5  -5.8%     1.04x*      0.99x*
+variant: component                              N_cov_only          5  -3.5%     1.07x*      1.01x*
+variant: component                   QL_only (RAG answers)          5  -9.9%     1.00x*      0.95x*
+variant: component                   RT_only (report tone)          5 -25.6%     0.82x*      0.78x*
+variant: component                     TEXT_only (QL + RT)          5  -9.0%     1.01x*      0.95x*
+variant: component                 blend_0.4_CORE_0.6_TEXT          5 -14.2%     0.95x*      0.90x*
+variant: component                 blend_0.6_CORE_0.4_TEXT          5 +11.6%     1.24x*      1.17x*
+     variant: item                          S1_charts_only          5  -4.1%     1.06x*      1.01x*
+     variant: item                         S1_numbers_only          5  +5.9%     1.17x*      1.11x*
+     variant: item                       S1_questions_only          5  +5.9%     1.17x*      1.11x*
+
+--- 2025, 1y, peak ---
+              kind                               portfolio  companies    ret x_Nifty 50 x_Nifty 500
+              rule                 Rule: debt safety (Q10)          5  +5.8%       1.0x        1.1x
+              rule Rule: momentum (12 months before entry)          5  +9.7%       1.6x        1.9x
+              rule               Rule: profitability (Q05)          5 +28.1%       4.7x        5.5x
+              rule              Rule: revenue growth (Q01)          5 +19.0%       3.2x        3.7x
+variant: component                  CORE_only (N_cov + FS)          5 +27.9%       4.6x        5.5x
+variant: component        FINAL_without_FS (N_cov, QL, RT)          5 +25.9%       4.3x        5.1x
+variant: component       FINAL_without_RAG (N_cov, FS, RT)          5 +30.3%       5.0x        5.9x
+variant: component      FINAL_without_tone (N_cov, FS, QL)          5 +29.1%       4.8x        5.7x
+variant: component                                 FS_only          5 +19.0%       3.2x        3.7x
+variant: component                              N_cov_only          5 +19.4%       3.2x        3.8x
+variant: component                   QL_only (RAG answers)          5 +36.3%       6.0x        7.1x
+variant: component                   RT_only (report tone)          5  +8.9%       1.5x        1.7x
+variant: component                     TEXT_only (QL + RT)          5 +22.5%       3.7x        4.4x
+variant: component                 blend_0.4_CORE_0.6_TEXT          5 +17.2%       2.9x        3.4x
+variant: component                 blend_0.6_CORE_0.4_TEXT          5 +32.0%       5.3x        6.3x
+     variant: item                          S1_charts_only          5 +15.8%       2.6x        3.1x
+     variant: item                         S1_numbers_only          5 +28.8%       4.8x        5.6x
+     variant: item                       S1_questions_only          5 +28.8%       4.8x        5.6x
+
+--- 2023, 3y, end ---
+              kind                               portfolio  companies     ret x_Nifty 50 x_Nifty 500
+              rule                 Rule: debt safety (Q10)          5 +111.2%       7.5x        4.2x
+              rule Rule: momentum (12 months before entry)          5  +66.8%       4.5x        2.5x
+              rule               Rule: profitability (Q05)          5 +101.0%       6.8x        3.8x
+              rule              Rule: revenue growth (Q01)          5  +66.2%       4.5x        2.5x
+variant: component                  CORE_only (N_cov + FS)          5   +4.8%       0.3x        0.2x
+variant: component        FINAL_without_FS (N_cov, QL, RT)          5  +61.3%       4.1x        2.3x
+variant: component       FINAL_without_RAG (N_cov, FS, RT)          5  +74.2%       5.0x        2.8x
+variant: component      FINAL_without_tone (N_cov, FS, QL)          5   +4.8%       0.3x        0.2x
+variant: component                                 FS_only          5   +4.8%       0.3x        0.2x
+variant: component                              N_cov_only          5  +41.7%       2.8x        1.6x
+variant: component                   QL_only (RAG answers)          5  +75.7%       5.1x        2.8x
+variant: component                   RT_only (report tone)          5  +54.5%       3.7x        2.0x
+variant: component                     TEXT_only (QL + RT)          5  +40.5%       2.7x        1.5x
+variant: component                 blend_0.4_CORE_0.6_TEXT          5  +60.8%       4.1x        2.3x
+variant: component                 blend_0.6_CORE_0.4_TEXT          5  +69.4%       4.7x        2.6x
+     variant: item                          S1_charts_only          5  +44.4%       3.0x        1.7x
+     variant: item                         S1_numbers_only          5  +73.0%       4.9x        2.7x
+     variant: item                       S1_questions_only          5  +46.8%       3.2x        1.8x
+
+--- 2023, 3y, peak ---
+              kind                               portfolio  companies     ret x_Nifty 50 x_Nifty 500
+              rule                 Rule: debt safety (Q10)          5 +158.7%       4.6x        3.8x
+              rule Rule: momentum (12 months before entry)          5 +133.8%       3.8x        3.2x
+              rule               Rule: profitability (Q05)          5 +155.5%       4.5x        3.7x
+              rule              Rule: revenue growth (Q01)          5 +112.2%       3.2x        2.7x
+variant: component                  CORE_only (N_cov + FS)          5  +54.3%       1.6x        1.3x
+variant: component        FINAL_without_FS (N_cov, QL, RT)          5 +109.2%       3.1x        2.6x
+variant: component       FINAL_without_RAG (N_cov, FS, RT)          5 +122.8%       3.5x        2.9x
+variant: component      FINAL_without_tone (N_cov, FS, QL)          5  +54.3%       1.6x        1.3x
+variant: component                                 FS_only          5  +54.3%       1.6x        1.3x
+variant: component                              N_cov_only          5  +81.5%       2.3x        1.9x
+variant: component                   QL_only (RAG answers)          5 +159.0%       4.6x        3.8x
+variant: component                   RT_only (report tone)          5 +145.2%       4.2x        3.5x
+variant: component                     TEXT_only (QL + RT)          5  +84.3%       2.4x        2.0x
+variant: component                 blend_0.4_CORE_0.6_TEXT          5 +107.5%       3.1x        2.6x
+variant: component                 blend_0.6_CORE_0.4_TEXT          5 +110.3%       3.2x        2.6x
+     variant: item                          S1_charts_only          5  +96.8%       2.8x        2.3x
+     variant: item                         S1_numbers_only          5 +118.3%       3.4x        2.8x
+     variant: item                       S1_questions_only          5  +94.4%       2.7x        2.2x
+
+===== DROP ANY ONE OF THE 29 ITEMS: the range of the top-5 return =====
+        window main_top5 lowest  median highest  variants share_beating_Nifty500
+ 2025, 1y, end    +11.6%  -5.2%   +5.9%  +16.2%        24                    92%
+2025, 1y, peak    +32.0% +16.5%  +28.8%  +38.0%        24                   100%
+ 2023, 3y, end    +60.8% +38.6%  +73.0%  +98.2%        24                   100%
+2023, 3y, peak   +107.5% +92.1% +118.3% +138.7%        24                   100%
+
+===== DOES THE STAGE A SCORE RANK ALL COMPANIES BY LATER RETURN? (Spearman, 95% bootstrap interval; an interval that includes 0 is not evidence) =====
+ cohort  horizon_y measure  n  spearman  ci_lo  ci_hi  best_fifth_ret_pct  lowest_fifth_ret_pct
+   2023          3     end 48    -0.161 -0.439  0.128              65.952                53.751
+   2023          3    peak 48    -0.233 -0.489  0.048             108.305               127.572
+   2025          1     end 50    -0.172 -0.464  0.132              -1.792                11.135
+   2025          1    peak 50    -0.192 -0.459  0.107              23.385                38.694
+
+NOTES
+- Returns are equal-weight averages of company returns. Costs, taxes and whole-share rounding are ignored.
+- Company prices are dividend- and split-adjusted; the two indexes are price-return indexes (they exclude dividends), so they understate the index by roughly 1 to 1.5% a year.
+- Peak = highest adjusted close inside the window versus the entry close; the portfolio value is the average of the companies' peaks (not simultaneous). A ceiling, not a return.
+- Times better = portfolio return divided by index return (index return of at least 5%); otherwise ending value of Rs 100 versus the index's (marked *).
+- Random 5 = the average of 5000 random same-size portfolios drawn from all scored companies; p = share of them with a return at least as high as the top 5.
+- Rules and the momentum rule were fixed before the run and all of them are shown. Momentum uses only prices before the entry date.
+- The 50 companies were chosen with hindsight (they are large, surviving companies), so beating the index is partly an effect of the universe; compare with the equal-weight row.
+- Two cohorts and overlapping windows are not independent tests. Do not read any result as a significance claim when its interval includes zero.
+- Event companies (demerger or price-adjustment: HINDUNILVR, ITC, RELIANCE, SIEMENS, TMPV, VEDL) need a manual price check; the *_ex_event_companies rows in D_portfolio_returns.csv leave them out.

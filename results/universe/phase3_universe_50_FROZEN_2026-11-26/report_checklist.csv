@@ -1,0 +1,251 @@
+tier,layer,priority,sector,company,symbol,fy_slot,save_as,report_period_end,fy_end_month,status
+1,1,1,Automobile and Auto Components,Maruti Suzuki India  Ltd.,MARUTI,2025,MARUTI_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Automobile and Auto Components,Mahindra & Mahindra Ltd.,M_M,2025,M_M_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Capital Goods,Bharat Electronics Ltd.,BEL,2025,BEL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Capital Goods,Hindustan Aeronautics Limited,HAL,2025,HAL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Consumer Services,Avenue Supermarts Limited,DMART,2025,DMART_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Consumer Services,Eternal Limited,ETERNAL,2025,ETERNAL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Fast Moving Consumer Goods,ITC Ltd,ITC,2025,ITC_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Fast Moving Consumer Goods,Varun Beverages Limited,VBL,2025,VBL_2025.pdf,2024-12-31,12,NOT CHECKED
+1,1,1,Healthcare,Divi's Laboratories Ltd.,DIVISLAB,2025,DIVISLAB_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Healthcare,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,2025,SUNPHARMA_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Information Technology,Tata Consultancy Services Ltd.,TCS,2025,TCS_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Information Technology,Wipro  Ltd.,WIPRO,2025,WIPRO_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Metals & Mining,Adani Enterprises Ltd.,ADANIENT,2025,ADANIENT_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Metals & Mining,JSW Steel Limited,JSWSTEEL,2025,JSWSTEEL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Oil Gas & Consumable Fuels,Oil And Natural Gas Corporation Ltd,ONGC,2025,ONGC_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Oil Gas & Consumable Fuels,Reliance Industries Ltd,RELIANCE,2025,RELIANCE_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Power,NTPC Limited,NTPC,2025,NTPC_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Power,POWER GRID CORPORATION OF INDIA LIMITED,POWERGRID,2025,POWERGRID_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Telecommunication,Bharti Airtel  Ltd.,BHARTIARTL,2025,BHARTIARTL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,1,Telecommunication,INDUS TOWERS LIMITED,INDUSTOWER,2025,INDUSTOWER_2025.pdf,2025-03-31,3,NOT CHECKED
+1,1,2,Automobile and Auto Components,Maruti Suzuki India  Ltd.,MARUTI,2024,MARUTI_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Automobile and Auto Components,Mahindra & Mahindra Ltd.,M_M,2024,M_M_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Capital Goods,Bharat Electronics Ltd.,BEL,2024,BEL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Capital Goods,Hindustan Aeronautics Limited,HAL,2024,HAL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Consumer Services,Avenue Supermarts Limited,DMART,2024,DMART_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Consumer Services,Eternal Limited,ETERNAL,2024,ETERNAL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Fast Moving Consumer Goods,ITC Ltd,ITC,2024,ITC_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Fast Moving Consumer Goods,Varun Beverages Limited,VBL,2024,VBL_2024.pdf,2023-12-31,12,NOT CHECKED
+1,1,2,Healthcare,Divi's Laboratories Ltd.,DIVISLAB,2024,DIVISLAB_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Healthcare,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,2024,SUNPHARMA_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Information Technology,Tata Consultancy Services Ltd.,TCS,2024,TCS_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Information Technology,Wipro  Ltd.,WIPRO,2024,WIPRO_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Metals & Mining,Adani Enterprises Ltd.,ADANIENT,2024,ADANIENT_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Metals & Mining,JSW Steel Limited,JSWSTEEL,2024,JSWSTEEL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Oil Gas & Consumable Fuels,Oil And Natural Gas Corporation Ltd,ONGC,2024,ONGC_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Oil Gas & Consumable Fuels,Reliance Industries Ltd,RELIANCE,2024,RELIANCE_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Power,NTPC Limited,NTPC,2024,NTPC_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Power,POWER GRID CORPORATION OF INDIA LIMITED,POWERGRID,2024,POWERGRID_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Telecommunication,Bharti Airtel  Ltd.,BHARTIARTL,2024,BHARTIARTL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,2,Telecommunication,INDUS TOWERS LIMITED,INDUSTOWER,2024,INDUSTOWER_2024.pdf,2024-03-31,3,NOT CHECKED
+1,1,3,Automobile and Auto Components,Maruti Suzuki India  Ltd.,MARUTI,2023,MARUTI_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Automobile and Auto Components,Mahindra & Mahindra Ltd.,M_M,2023,M_M_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Capital Goods,Bharat Electronics Ltd.,BEL,2023,BEL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Capital Goods,Hindustan Aeronautics Limited,HAL,2023,HAL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Consumer Services,Avenue Supermarts Limited,DMART,2023,DMART_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Consumer Services,Eternal Limited,ETERNAL,2023,ETERNAL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Fast Moving Consumer Goods,ITC Ltd,ITC,2023,ITC_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Fast Moving Consumer Goods,Varun Beverages Limited,VBL,2023,VBL_2023.pdf,2022-12-31,12,NOT CHECKED
+1,1,3,Healthcare,Divi's Laboratories Ltd.,DIVISLAB,2023,DIVISLAB_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Healthcare,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,2023,SUNPHARMA_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Information Technology,Tata Consultancy Services Ltd.,TCS,2023,TCS_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Information Technology,Wipro  Ltd.,WIPRO,2023,WIPRO_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Metals & Mining,Adani Enterprises Ltd.,ADANIENT,2023,ADANIENT_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Metals & Mining,JSW Steel Limited,JSWSTEEL,2023,JSWSTEEL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Oil Gas & Consumable Fuels,Oil And Natural Gas Corporation Ltd,ONGC,2023,ONGC_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Oil Gas & Consumable Fuels,Reliance Industries Ltd,RELIANCE,2023,RELIANCE_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Power,NTPC Limited,NTPC,2023,NTPC_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Power,POWER GRID CORPORATION OF INDIA LIMITED,POWERGRID,2023,POWERGRID_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Telecommunication,Bharti Airtel  Ltd.,BHARTIARTL,2023,BHARTIARTL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,1,3,Telecommunication,INDUS TOWERS LIMITED,INDUSTOWER,2023,INDUSTOWER_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,1,Automobile and Auto Components,Bajaj Auto Limited,BAJAJ_AUTO,2025,BAJAJ_AUTO_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Capital Goods,ABB India Limited,ABB,2025,ABB_2025.pdf,2024-12-31,12,NOT CHECKED
+1,2,1,Consumer Services,Trent Ltd [Lakme Ltd],TRENT,2025,TRENT_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Fast Moving Consumer Goods,Britannia Industries Ltd.,BRITANNIA,2025,BRITANNIA_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Healthcare,Cipla Ltd.,CIPLA,2025,CIPLA_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Information Technology,Tech Mahindra Limited,TECHM,2025,TECHM_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Metals & Mining,Hindustan Zinc Ltd.,HINDZINC,2025,HINDZINC_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Oil Gas & Consumable Fuels,Coal India Limited,COALINDIA,2025,COALINDIA_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Power,Adani Power Limited,ADANIPOWER,2025,ADANIPOWER_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,1,Telecommunication,VODAFONE IDEA LIMITED,IDEA,2025,IDEA_2025.pdf,2025-03-31,3,NOT CHECKED
+1,2,2,Automobile and Auto Components,Bajaj Auto Limited,BAJAJ_AUTO,2024,BAJAJ_AUTO_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Capital Goods,ABB India Limited,ABB,2024,ABB_2024.pdf,2023-12-31,12,NOT CHECKED
+1,2,2,Consumer Services,Trent Ltd [Lakme Ltd],TRENT,2024,TRENT_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Fast Moving Consumer Goods,Britannia Industries Ltd.,BRITANNIA,2024,BRITANNIA_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Healthcare,Cipla Ltd.,CIPLA,2024,CIPLA_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Information Technology,Tech Mahindra Limited,TECHM,2024,TECHM_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Metals & Mining,Hindustan Zinc Ltd.,HINDZINC,2024,HINDZINC_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Oil Gas & Consumable Fuels,Coal India Limited,COALINDIA,2024,COALINDIA_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Power,Adani Power Limited,ADANIPOWER,2024,ADANIPOWER_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,2,Telecommunication,VODAFONE IDEA LIMITED,IDEA,2024,IDEA_2024.pdf,2024-03-31,3,NOT CHECKED
+1,2,3,Automobile and Auto Components,Bajaj Auto Limited,BAJAJ_AUTO,2023,BAJAJ_AUTO_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Capital Goods,ABB India Limited,ABB,2023,ABB_2023.pdf,2022-12-31,12,NOT CHECKED
+1,2,3,Consumer Services,Trent Ltd [Lakme Ltd],TRENT,2023,TRENT_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Fast Moving Consumer Goods,Britannia Industries Ltd.,BRITANNIA,2023,BRITANNIA_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Healthcare,Cipla Ltd.,CIPLA,2023,CIPLA_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Information Technology,Tech Mahindra Limited,TECHM,2023,TECHM_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Metals & Mining,Hindustan Zinc Ltd.,HINDZINC,2023,HINDZINC_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Oil Gas & Consumable Fuels,Coal India Limited,COALINDIA,2023,COALINDIA_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Power,Adani Power Limited,ADANIPOWER,2023,ADANIPOWER_2023.pdf,2023-03-31,3,NOT CHECKED
+1,2,3,Telecommunication,VODAFONE IDEA LIMITED,IDEA,2023,IDEA_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,1,Automobile and Auto Components,Eicher Motors Ltd.,EICHERMOT,2025,EICHERMOT_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Capital Goods,Mazagon Dock Shipbuilders Limited,MAZDOCK,2025,MAZDOCK_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Consumer Services,Indian Hotels Co. Ltd,INDHOTEL,2025,INDHOTEL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Fast Moving Consumer Goods,Godrej Consumer Products Ltd.,GODREJCP,2025,GODREJCP_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Healthcare,Torrent Pharmaceuticals Ltd.,TORNTPHARM,2025,TORNTPHARM_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Information Technology,LTIMindtree Limited,LTM,2025,LTM_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Metals & Mining,TATA STEEL LIMITED,TATASTEEL,2025,TATASTEEL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Oil Gas & Consumable Fuels,Indian Oil Corporation Ltd.,IOC,2025,IOC_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Power,Adani Green Energy Limited,ADANIGREEN,2025,ADANIGREEN_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,1,Telecommunication,Tata Communications Limited,TATACOMM,2025,TATACOMM_2025.pdf,2025-03-31,3,NOT CHECKED
+1,3,2,Automobile and Auto Components,Eicher Motors Ltd.,EICHERMOT,2024,EICHERMOT_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Capital Goods,Mazagon Dock Shipbuilders Limited,MAZDOCK,2024,MAZDOCK_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Consumer Services,Indian Hotels Co. Ltd,INDHOTEL,2024,INDHOTEL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Fast Moving Consumer Goods,Godrej Consumer Products Ltd.,GODREJCP,2024,GODREJCP_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Healthcare,Torrent Pharmaceuticals Ltd.,TORNTPHARM,2024,TORNTPHARM_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Information Technology,LTIMindtree Limited,LTM,2024,LTM_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Metals & Mining,TATA STEEL LIMITED,TATASTEEL,2024,TATASTEEL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Oil Gas & Consumable Fuels,Indian Oil Corporation Ltd.,IOC,2024,IOC_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Power,Adani Green Energy Limited,ADANIGREEN,2024,ADANIGREEN_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,2,Telecommunication,Tata Communications Limited,TATACOMM,2024,TATACOMM_2024.pdf,2024-03-31,3,NOT CHECKED
+1,3,3,Automobile and Auto Components,Eicher Motors Ltd.,EICHERMOT,2023,EICHERMOT_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Capital Goods,Mazagon Dock Shipbuilders Limited,MAZDOCK,2023,MAZDOCK_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Consumer Services,Indian Hotels Co. Ltd,INDHOTEL,2023,INDHOTEL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Fast Moving Consumer Goods,Godrej Consumer Products Ltd.,GODREJCP,2023,GODREJCP_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Healthcare,Torrent Pharmaceuticals Ltd.,TORNTPHARM,2023,TORNTPHARM_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Information Technology,LTIMindtree Limited,LTM,2023,LTM_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Metals & Mining,TATA STEEL LIMITED,TATASTEEL,2023,TATASTEEL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Oil Gas & Consumable Fuels,Indian Oil Corporation Ltd.,IOC,2023,IOC_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Power,Adani Green Energy Limited,ADANIGREEN,2023,ADANIGREEN_2023.pdf,2023-03-31,3,NOT CHECKED
+1,3,3,Telecommunication,Tata Communications Limited,TATACOMM,2023,TATACOMM_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,1,Automobile and Auto Components,TVS Motor Company Ltd.,TVSMOTOR,2025,TVSMOTOR_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Capital Goods,CG Power and Industrial Solutions Limited,CGPOWER,2025,CGPOWER_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Consumer Services,Info Edge(India) Ltd.,NAUKRI,2025,NAUKRI_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Fast Moving Consumer Goods,United Spirits Limited,UNITDSPR,2025,UNITDSPR_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Healthcare,Max Healthcare Institute Limited,MAXHEALTH,2025,MAXHEALTH_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Information Technology,Persistent Systems Limited,PERSISTENT,2025,PERSISTENT_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Metals & Mining,Hindalco Industries Ltd.,HINDALCO,2025,HINDALCO_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Oil Gas & Consumable Fuels,Bharat Petroleum Corpn. Ltd.,BPCL,2025,BPCL_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Power,Tata Power Co. Ltd,TATAPOWER,2025,TATAPOWER_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,1,Telecommunication,ITI Limited (Indian Teleph.Ind.Ltd),ITI,2025,ITI_2025.pdf,2025-03-31,3,NOT CHECKED
+1,4,2,Automobile and Auto Components,TVS Motor Company Ltd.,TVSMOTOR,2024,TVSMOTOR_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Capital Goods,CG Power and Industrial Solutions Limited,CGPOWER,2024,CGPOWER_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Consumer Services,Info Edge(India) Ltd.,NAUKRI,2024,NAUKRI_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Fast Moving Consumer Goods,United Spirits Limited,UNITDSPR,2024,UNITDSPR_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Healthcare,Max Healthcare Institute Limited,MAXHEALTH,2024,MAXHEALTH_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Information Technology,Persistent Systems Limited,PERSISTENT,2024,PERSISTENT_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Metals & Mining,Hindalco Industries Ltd.,HINDALCO,2024,HINDALCO_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Oil Gas & Consumable Fuels,Bharat Petroleum Corpn. Ltd.,BPCL,2024,BPCL_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Power,Tata Power Co. Ltd,TATAPOWER,2024,TATAPOWER_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,2,Telecommunication,ITI Limited (Indian Teleph.Ind.Ltd),ITI,2024,ITI_2024.pdf,2024-03-31,3,NOT CHECKED
+1,4,3,Automobile and Auto Components,TVS Motor Company Ltd.,TVSMOTOR,2023,TVSMOTOR_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Capital Goods,CG Power and Industrial Solutions Limited,CGPOWER,2023,CGPOWER_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Consumer Services,Info Edge(India) Ltd.,NAUKRI,2023,NAUKRI_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Fast Moving Consumer Goods,United Spirits Limited,UNITDSPR,2023,UNITDSPR_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Healthcare,Max Healthcare Institute Limited,MAXHEALTH,2023,MAXHEALTH_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Information Technology,Persistent Systems Limited,PERSISTENT,2023,PERSISTENT_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Metals & Mining,Hindalco Industries Ltd.,HINDALCO,2023,HINDALCO_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Oil Gas & Consumable Fuels,Bharat Petroleum Corpn. Ltd.,BPCL,2023,BPCL_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Power,Tata Power Co. Ltd,TATAPOWER,2023,TATAPOWER_2023.pdf,2023-03-31,3,NOT CHECKED
+1,4,3,Telecommunication,ITI Limited (Indian Teleph.Ind.Ltd),ITI,2023,ITI_2023.pdf,2023-03-31,3,NOT CHECKED
+2,1,4,Automobile and Auto Components,Maruti Suzuki India  Ltd.,MARUTI,2022,MARUTI_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Automobile and Auto Components,Mahindra & Mahindra Ltd.,M_M,2022,M_M_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Capital Goods,Bharat Electronics Ltd.,BEL,2022,BEL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Capital Goods,Hindustan Aeronautics Limited,HAL,2022,HAL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Consumer Services,Avenue Supermarts Limited,DMART,2022,DMART_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Consumer Services,Eternal Limited,ETERNAL,2022,ETERNAL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Fast Moving Consumer Goods,ITC Ltd,ITC,2022,ITC_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Fast Moving Consumer Goods,Varun Beverages Limited,VBL,2022,VBL_2022.pdf,2021-12-31,12,NOT CHECKED
+2,1,4,Healthcare,Divi's Laboratories Ltd.,DIVISLAB,2022,DIVISLAB_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Healthcare,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,2022,SUNPHARMA_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Information Technology,Tata Consultancy Services Ltd.,TCS,2022,TCS_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Information Technology,Wipro  Ltd.,WIPRO,2022,WIPRO_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Metals & Mining,Adani Enterprises Ltd.,ADANIENT,2022,ADANIENT_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Metals & Mining,JSW Steel Limited,JSWSTEEL,2022,JSWSTEEL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Oil Gas & Consumable Fuels,Oil And Natural Gas Corporation Ltd,ONGC,2022,ONGC_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Oil Gas & Consumable Fuels,Reliance Industries Ltd,RELIANCE,2022,RELIANCE_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Power,NTPC Limited,NTPC,2022,NTPC_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Power,POWER GRID CORPORATION OF INDIA LIMITED,POWERGRID,2022,POWERGRID_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Telecommunication,Bharti Airtel  Ltd.,BHARTIARTL,2022,BHARTIARTL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,4,Telecommunication,INDUS TOWERS LIMITED,INDUSTOWER,2022,INDUSTOWER_2022.pdf,2022-03-31,3,NOT CHECKED
+2,1,5,Automobile and Auto Components,Maruti Suzuki India  Ltd.,MARUTI,2021,MARUTI_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Automobile and Auto Components,Mahindra & Mahindra Ltd.,M_M,2021,M_M_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Capital Goods,Bharat Electronics Ltd.,BEL,2021,BEL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Capital Goods,Hindustan Aeronautics Limited,HAL,2021,HAL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Consumer Services,Avenue Supermarts Limited,DMART,2021,DMART_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Consumer Services,Eternal Limited,ETERNAL,2021,ETERNAL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Fast Moving Consumer Goods,ITC Ltd,ITC,2021,ITC_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Fast Moving Consumer Goods,Varun Beverages Limited,VBL,2021,VBL_2021.pdf,2020-12-31,12,NOT CHECKED
+2,1,5,Healthcare,Divi's Laboratories Ltd.,DIVISLAB,2021,DIVISLAB_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Healthcare,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,2021,SUNPHARMA_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Information Technology,Tata Consultancy Services Ltd.,TCS,2021,TCS_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Information Technology,Wipro  Ltd.,WIPRO,2021,WIPRO_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Metals & Mining,Adani Enterprises Ltd.,ADANIENT,2021,ADANIENT_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Metals & Mining,JSW Steel Limited,JSWSTEEL,2021,JSWSTEEL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Oil Gas & Consumable Fuels,Oil And Natural Gas Corporation Ltd,ONGC,2021,ONGC_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Oil Gas & Consumable Fuels,Reliance Industries Ltd,RELIANCE,2021,RELIANCE_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Power,NTPC Limited,NTPC,2021,NTPC_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Power,POWER GRID CORPORATION OF INDIA LIMITED,POWERGRID,2021,POWERGRID_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Telecommunication,Bharti Airtel  Ltd.,BHARTIARTL,2021,BHARTIARTL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,1,5,Telecommunication,INDUS TOWERS LIMITED,INDUSTOWER,2021,INDUSTOWER_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,4,Automobile and Auto Components,Bajaj Auto Limited,BAJAJ_AUTO,2022,BAJAJ_AUTO_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Capital Goods,ABB India Limited,ABB,2022,ABB_2022.pdf,2021-12-31,12,NOT CHECKED
+2,2,4,Consumer Services,Trent Ltd [Lakme Ltd],TRENT,2022,TRENT_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Fast Moving Consumer Goods,Britannia Industries Ltd.,BRITANNIA,2022,BRITANNIA_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Healthcare,Cipla Ltd.,CIPLA,2022,CIPLA_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Information Technology,Tech Mahindra Limited,TECHM,2022,TECHM_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Metals & Mining,Hindustan Zinc Ltd.,HINDZINC,2022,HINDZINC_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Oil Gas & Consumable Fuels,Coal India Limited,COALINDIA,2022,COALINDIA_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Power,Adani Power Limited,ADANIPOWER,2022,ADANIPOWER_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,4,Telecommunication,VODAFONE IDEA LIMITED,IDEA,2022,IDEA_2022.pdf,2022-03-31,3,NOT CHECKED
+2,2,5,Automobile and Auto Components,Bajaj Auto Limited,BAJAJ_AUTO,2021,BAJAJ_AUTO_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Capital Goods,ABB India Limited,ABB,2021,ABB_2021.pdf,2020-12-31,12,NOT CHECKED
+2,2,5,Consumer Services,Trent Ltd [Lakme Ltd],TRENT,2021,TRENT_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Fast Moving Consumer Goods,Britannia Industries Ltd.,BRITANNIA,2021,BRITANNIA_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Healthcare,Cipla Ltd.,CIPLA,2021,CIPLA_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Information Technology,Tech Mahindra Limited,TECHM,2021,TECHM_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Metals & Mining,Hindustan Zinc Ltd.,HINDZINC,2021,HINDZINC_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Oil Gas & Consumable Fuels,Coal India Limited,COALINDIA,2021,COALINDIA_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Power,Adani Power Limited,ADANIPOWER,2021,ADANIPOWER_2021.pdf,2021-03-31,3,NOT CHECKED
+2,2,5,Telecommunication,VODAFONE IDEA LIMITED,IDEA,2021,IDEA_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,4,Automobile and Auto Components,Eicher Motors Ltd.,EICHERMOT,2022,EICHERMOT_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Capital Goods,Mazagon Dock Shipbuilders Limited,MAZDOCK,2022,MAZDOCK_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Consumer Services,Indian Hotels Co. Ltd,INDHOTEL,2022,INDHOTEL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Fast Moving Consumer Goods,Godrej Consumer Products Ltd.,GODREJCP,2022,GODREJCP_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Healthcare,Torrent Pharmaceuticals Ltd.,TORNTPHARM,2022,TORNTPHARM_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Information Technology,LTIMindtree Limited,LTM,2022,LTM_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Metals & Mining,TATA STEEL LIMITED,TATASTEEL,2022,TATASTEEL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Oil Gas & Consumable Fuels,Indian Oil Corporation Ltd.,IOC,2022,IOC_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Power,Adani Green Energy Limited,ADANIGREEN,2022,ADANIGREEN_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,4,Telecommunication,Tata Communications Limited,TATACOMM,2022,TATACOMM_2022.pdf,2022-03-31,3,NOT CHECKED
+2,3,5,Automobile and Auto Components,Eicher Motors Ltd.,EICHERMOT,2021,EICHERMOT_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Capital Goods,Mazagon Dock Shipbuilders Limited,MAZDOCK,2021,MAZDOCK_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Consumer Services,Indian Hotels Co. Ltd,INDHOTEL,2021,INDHOTEL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Fast Moving Consumer Goods,Godrej Consumer Products Ltd.,GODREJCP,2021,GODREJCP_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Healthcare,Torrent Pharmaceuticals Ltd.,TORNTPHARM,2021,TORNTPHARM_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Information Technology,LTIMindtree Limited,LTM,2021,LTM_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Metals & Mining,TATA STEEL LIMITED,TATASTEEL,2021,TATASTEEL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Oil Gas & Consumable Fuels,Indian Oil Corporation Ltd.,IOC,2021,IOC_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Power,Adani Green Energy Limited,ADANIGREEN,2021,ADANIGREEN_2021.pdf,2021-03-31,3,NOT CHECKED
+2,3,5,Telecommunication,Tata Communications Limited,TATACOMM,2021,TATACOMM_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,4,Automobile and Auto Components,TVS Motor Company Ltd.,TVSMOTOR,2022,TVSMOTOR_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Capital Goods,CG Power and Industrial Solutions Limited,CGPOWER,2022,CGPOWER_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Consumer Services,Info Edge(India) Ltd.,NAUKRI,2022,NAUKRI_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Fast Moving Consumer Goods,United Spirits Limited,UNITDSPR,2022,UNITDSPR_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Healthcare,Max Healthcare Institute Limited,MAXHEALTH,2022,MAXHEALTH_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Information Technology,Persistent Systems Limited,PERSISTENT,2022,PERSISTENT_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Metals & Mining,Hindalco Industries Ltd.,HINDALCO,2022,HINDALCO_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Oil Gas & Consumable Fuels,Bharat Petroleum Corpn. Ltd.,BPCL,2022,BPCL_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Power,Tata Power Co. Ltd,TATAPOWER,2022,TATAPOWER_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,4,Telecommunication,ITI Limited (Indian Teleph.Ind.Ltd),ITI,2022,ITI_2022.pdf,2022-03-31,3,NOT CHECKED
+2,4,5,Automobile and Auto Components,TVS Motor Company Ltd.,TVSMOTOR,2021,TVSMOTOR_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Capital Goods,CG Power and Industrial Solutions Limited,CGPOWER,2021,CGPOWER_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Consumer Services,Info Edge(India) Ltd.,NAUKRI,2021,NAUKRI_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Fast Moving Consumer Goods,United Spirits Limited,UNITDSPR,2021,UNITDSPR_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Healthcare,Max Healthcare Institute Limited,MAXHEALTH,2021,MAXHEALTH_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Information Technology,Persistent Systems Limited,PERSISTENT,2021,PERSISTENT_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Metals & Mining,Hindalco Industries Ltd.,HINDALCO,2021,HINDALCO_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Oil Gas & Consumable Fuels,Bharat Petroleum Corpn. Ltd.,BPCL,2021,BPCL_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Power,Tata Power Co. Ltd,TATAPOWER,2021,TATAPOWER_2021.pdf,2021-03-31,3,NOT CHECKED
+2,4,5,Telecommunication,ITI Limited (Indian Teleph.Ind.Ltd),ITI,2021,ITI_2021.pdf,2021-03-31,3,NOT CHECKED

@@ -1,0 +1,20 @@
+industry,total_mcap_cr,n_companies,largest_company,share_of_eligible_cap_%,passes_min_companies
+Information Technology,3672002.8192740623,24,Tata Consultancy Services Ltd.,12.987801578715917,True
+Oil Gas & Consumable Fuels,3163798.0686835414,17,Reliance Industries Ltd,11.190291395067588,True
+Capital Goods,2668699.5963182505,66,Hindustan Aeronautics Limited,9.439137859113336,True
+Automobile and Auto Components,2623308.6284724833,39,Maruti Suzuki India  Ltd.,9.278590900719864,True
+Fast Moving Consumer Goods,2550719.9397883555,28,Hindustan Unilever Ltd.,9.02184613992063,True
+Healthcare,2334972.2849772763,42,Sun Pharmaceutical Industries Ltd.,8.258750938290707,True
+Power,1644191.5995909914,17,NTPC Limited,5.815473272730492,True
+Metals & Mining,1620260.9246302468,17,Adani Enterprises Ltd.,5.730830947184472,True
+Telecommunication,1412942.6878301324,11,Bharti Airtel  Ltd.,4.997550430874456,True
+Consumer Services,1343323.0454337075,19,Avenue Supermarts Limited,4.751307128260466,True
+Consumer Durables,1023993.524734593,15,Titan Company Limited,3.621844909087531,True
+Chemicals,943312.676893477,26,Pidilite Industries Ltd.,3.3364783408858907,True
+Construction Materials,892028.5405078995,10,UltraTech Cement Ltd,3.1550873615501605,True
+Services,774682.312960646,13,Adani Ports and Special Economic Zone Ltd,2.740036068181089,True
+Construction,741208.03304874,13,Larsen & Toubro Limited,2.621638200073738,True
+Realty,652589.604378786,11,DLF LIMITED,2.3081965649688687,True
+Textiles,125006.2520354285,5,Page Industries Ltd.,0.44214464896736305,True
+Media Entertainment & Publication,48801.42797379,4,SUN TV NETWORK LIMITED,0.17260968862951057,False
+Diversified,36862.978096334,1,Godrej Industries Ltd.,0.13038362677793025,False

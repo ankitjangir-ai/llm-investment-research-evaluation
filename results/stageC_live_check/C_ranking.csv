@@ -1,0 +1,11 @@
+cohort,symbol,sector,stageA_rank,stageA_score,live_score,n_live_items,n_company_items,flagged_low_evidence,combined_score,possibly_contaminated,gemini_model,live_rank,combined_rank,selected_live_top,selected_combined_top
+2023,CIPLA,Healthcare,2,0.700107971225717,0.75,3,2,False,0.704785348923306,True,gemini-3.1-flash-lite,1,2,True,True
+2023,MAXHEALTH,Healthcare,1,0.709849266950916,0.85,1,0,True,0.7145209580525521,True,gemini-3.1-flash-lite,2,1,True,True
+2023,BRITANNIA,FMCG,3,0.6985914452480757,0.6,2,0,True,0.692230706844974,True,gemini-3.1-flash-lite,3,3,True,True
+2023,BEL,Capital Goods,4,0.6674997419462785,0.625,2,0,True,0.6647578231110347,True,gemini-3.1-flash-lite,4,4,False,False
+2023,TATAPOWER,Power,5,0.6386038837608561,0.825,2,2,True,0.6506294396472525,True,gemini-3.1-flash-lite,5,5,False,False
+2025,ABB,Capital Goods,4,0.6703003398319668,0.75,4,3,False,0.6799609047008193,False,gemini-3.1-flash-lite,1,4,True,False
+2025,BRITANNIA,FMCG,1,0.7282809293638339,0.7375,4,3,False,0.729398392471248,False,gemini-3.1-flash-lite,2,1,True,True
+2025,CIPLA,Healthcare,3,0.6894554377754588,0.68,5,3,False,0.6880649322202442,False,gemini-3.1-flash-lite,3,3,True,True
+2025,HINDZINC,Metals & Mining,2,0.717392427395428,0.8,2,1,True,0.7227219482086262,False,gemini-3.1-flash-lite,4,2,False,True
+2025,TORNTPHARM,Healthcare,5,0.6577525468658711,0.55,3,1,True,0.6476507455971957,False,gemini-3.1-flash-lite,5,5,False,False

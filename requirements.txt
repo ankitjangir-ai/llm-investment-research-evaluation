@@ -1,0 +1,20 @@
+# Versions printed by the notebooks at run time on Google Colab (Python 3.13, Tesla T4, CUDA 13.0), December 2026.
+# Used by the Stage A notebook (GPU):
+torch==2.14.1
+transformers==5.27.1
+accelerate==1.16.0
+bitsandbytes==0.51.0
+sentence-transformers==5.7.0
+scikit-learn==1.6.1
+pymupdf==2.2
+pikepdf==10.18.4
+ipywidgets==7.7.1
+huggingface_hub==2.8.0
+# Used by all notebooks:
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+matplotlib==3.10.0
+python-dateutil==2.9.0.post0
+requests==2.34.2
+yfinance==0.2.66

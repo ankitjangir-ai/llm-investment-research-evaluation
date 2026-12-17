@@ -1,0 +1,1433 @@
+{
+  "notebook": "LLMFA_STAGE_A_FULL_RUN.ipynb",
+  "recorded_at_IST": "2026-12-17 21:00:56",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "models": {
+    "llama": {
+      "name": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+      "hf_commit": "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+    },
+    "qual_embed_model": {
+      "name": "sentence-transformers/all-mpnet-base-v2",
+      "hf_commit": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "finbert_name": {
+      "name": "ProsusAI/finbert",
+      "hf_commit": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031"
+    },
+    "tavily": "web API, no version number"
+  },
+  "packages_for_requirements": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.27.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.51.0",
+    "sentence-transformers": "5.7.0",
+    "scikit-learn": "1.6.1",
+    "PyMuPDF": "2.2",
+    "yfinance": "0.2.66",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "python-dateutil": "2.9.0.post0",
+    "requests": "2.34.2",
+    "pikepdf": "10.18.4",
+    "ipywidgets": "7.7.1",
+    "huggingface_hub": "2.8.0"
+  },
+  "packages_imported_in_this_notebook": {
+    "anyio": "4.16.0",
+    "anywidget": "0.9.21",
+    "backcall": "0.2.0",
+    "Bottleneck": "1.4.2",
+    "brotli": "1.2.1",
+    "certifi": "2026.11.20",
+    "cloudpickle": "3.1.3",
+    "cuda-bindings": "13.0.3",
+    "cuda-core": "0.7.0",
+    "cuda-pathfinder": "1.9.1",
+    "cycler": "0.12.1",
+    "dataproc-spark-connect": "1.1.0",
+    "debugpy": "1.8.15",
+    "decorator": "4.4.2",
+    "dill": "0.4.1",
+    "entrypoints": "0.4.2",
+    "filelock": "4.3.2",
+    "google-adk": "2.15.1",
+    "google-api-core": "2.45.0",
+    "google-auth": "2.63.1",
+    "google-cloud-bigquery": "3.47.0",
+    "google-cloud-bigquery-connection": "1.23.0",
+    "google-cloud-bigquery-storage": "2.43.0",
+    "google-cloud-core": "2.8.0",
+    "google-cloud-dataproc": "5.32.0",
+    "google-cloud-datastore": "2.27.1",
+    "google-cloud-firestore": "2.34.1",
+    "google-cloud-functions": "1.25.0",
+    "google-cloud-language": "2.22.0",
+    "google-cloud-monitoring": "2.32.0",
+    "google-cloud-resource-manager": "1.19.0",
+    "google-cloud-spanner": "3.72.1",
+    "google-cloud-storage": "3.17.2",
+    "google-cloud-storage-control": "1.17.0",
+    "google-cloud-translate": "3.28.0",
+    "google-colab": "1.0.0",
+    "google-genai": "2.34.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.76.0",
+    "grpc-google-iam-v1": "0.14.6",
+    "h11": "0.16.0",
+    "h2": "4.4.1",
+    "hpack": "4.2.0",
+    "httpcore2": "2.17.0",
+    "httplib2": "0.32.1",
+    "httpx2": "2.17.0",
+    "huggingface_hub": "2.8.0",
+    "hyperframe": "6.1.0",
+    "idna": "3.20",
+    "ipykernel": "6.17.1",
+    "ipython": "7.34.0",
+    "ipython-genutils": "0.2.0",
+    "ipywidgets": "7.7.1",
+    "jupyter_client": "7.4.9",
+    "jupyter_core": "5.9.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.0",
+    "matplotlib-inline": "0.2.2",
+    "numexpr": "2.14.2",
+    "numpy": "2.4.6",
+    "nvidia-ml-py": "13.615.71",
+    "opt_einsum": "3.4.0",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pexpect": "4.9.0",
+    "pickleshare": "0.7.5",
+    "pillow": "13.0.0",
+    "platformdirs": "4.14.9",
+    "prompt_toolkit": "3.0.53",
+    "protobuf": "6.33.6",
+    "psutil": "5.9.5",
+    "psygnal": "0.17.0",
+    "ptyprocess": "0.7.0",
+    "pyarrow": "23.0.1",
+    "pydot": "4.0.1",
+    "Pygments": "2.21.0",
+    "pymupdf": "2.2",
+    "pyparsing": "3.3.3",
+    "PySocks": "1.7.1",
+    "python-dateutil": "2.9.0.post0",
+    "pytz": "2025.2",
+    "PyYAML": "6.0.4",
+    "pyzmq": "27.0.2",
+    "rapids-dask-dependency": "26.6.0",
+    "setuptools": "84.2.1",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "torch": "2.14.1+cu130",
+    "tornado": "6.6.1",
+    "tqdm": "4.67.3",
+    "traitlets": "5.7.1",
+    "truststore": "0.10.5",
+    "typing_extensions": "4.16.0",
+    "wcwidth": "0.9.5",
+    "zstandard": "0.25.0"
+  },
+  "settings": {
+    "NOTEBOOK_NAME": "CHANGE_ME.ipynb",
+    "IN_COLAB": true,
+    "BASE_DIR": "/content/drive/MyDrive/LLMFA/Phase_3_Final",
+    "RESULTS_FOLDER_NAME": "sequential_run",
+    "WORK_DIR": "/content/drive/MyDrive/LLMFA/sequential_run",
+    "FY_DIR_NAME": "fy_reports",
+    "INPUT_DIR_NAME": "inputs",
+    "QC_DIR_NAME": "questions_and_chart_details",
+    "V4_DIR_NAME": "v4_outputs",
+    "RESULTS_DIR_NAME": "results/stage1",
+    "CACHE_DIR_NAME": "_cache_stage1",
+    "RUNS_DIR_NAME": "runs",
+    "RUN_FOLDER_PREFIX": "run_",
+    "QUESTIONS_FILE": "22_questions_LLM.json",
+    "CHARTS_FILE": "Graph_Charts_details.json",
+    "API_QUESTIONS_FILE": "LLM_api_calling_questions.json",
+    "MANIFEST_FILE": "report_manifest.csv",
+    "V4_COHORT_DIR_PREFIX": "cohort_",
+    "V4_FACTS_FILE": "facts_long.csv",
+    "V4_ANSWERS_FILE": "answers_llm.json",
+    "FY_DIR": "/content/drive/MyDrive/LLMFA/Phase_3_Final/fy_reports",
+    "INPUT_DIR": "/content/drive/MyDrive/LLMFA/Phase_3_Final/inputs",
+    "QC_DIR": "/content/drive/MyDrive/LLMFA/Phase_3_Final/questions_and_chart_details",
+    "V4_OUT_DIR": "/content/drive/MyDrive/LLMFA/sequential_run/v4_outputs",
+    "OUT_DIR": "/content/drive/MyDrive/LLMFA/sequential_run/results/stage1",
+    "CACHE_DIR": "/content/drive/MyDrive/LLMFA/sequential_run/_cache_stage1",
+    "RUNS_DIR": "/content/drive/MyDrive/LLMFA/sequential_run/runs",
+    "QC_SEARCH_DIRS": [
+      "/content/drive/MyDrive/LLMFA/Phase_3_Final/questions_and_chart_details",
+      "/content/drive/MyDrive/LLMFA/Phase_3_Final"
+    ],
+    "MANIFEST_PATH": "/content/drive/MyDrive/LLMFA/Phase_3_Final/inputs/report_manifest.csv",
+    "LLMFA": "/content/drive/MyDrive/LLMFA",
+    "ROOT": "/content/drive/MyDrive/LLMFA/sequential_run",
+    "TOTAL": {
+      "2025": 1100,
+      "2023": 1056
+    },
+    "PART_NAMES": {
+      "1": "part1_setup",
+      "2": "part2_engine",
+      "3": "part3_extraction",
+      "4": "part4_tone",
+      "5": "part5_scoring"
+    },
+    "PART_TITLES": {
+      "1": "setup and inputs",
+      "2": "v4 engine and Llama",
+      "3": "extraction run",
+      "4": "extracted values, tone, scoring functions",
+      "5": "scoring and top-K"
+    },
+    "V4_COHORT_ROOT": "/content/drive/MyDrive/LLMFA/sequential_run/results/stage1/v4_cohorts",
+    "RUN_ID": "run_17",
+    "RUN_DIR": "/content/drive/MyDrive/LLMFA/sequential_run/runs/run_17",
+    "RUN_STARTED": "2026-12-17 14:57:06.347225",
+    "COMPANIES": [],
+    "DEFAULT_SECTOR": "Unknown",
+    "SECTOR_MAP": {
+      "TCS": "IT",
+      "WIPRO": "IT",
+      "TECHM": "IT",
+      "LTM": "IT",
+      "PERSISTENT": "IT",
+      "RELIANCE": "Oil & Gas",
+      "ONGC": "Oil & Gas",
+      "COALINDIA": "Oil & Gas",
+      "IOC": "Oil & Gas",
+      "BPCL": "Oil & Gas",
+      "HAL": "Capital Goods",
+      "BEL": "Capital Goods",
+      "APOLLO_MICROSYSTEMS": "Capital Goods",
+      "DATA_PATTERNS": "Capital Goods",
+      "ABB": "Capital Goods",
+      "SIEMENS": "Capital Goods",
+      "MAZDOCK": "Capital Goods",
+      "MARUTI": "Autos",
+      "M&M": "Autos",
+      "TMPV": "Autos",
+      "BAJAJ-AUTO": "Autos",
+      "HYUNDAI": "Autos",
+      "HINDUNILVR": "FMCG",
+      "ITC": "FMCG",
+      "NESTLEIND": "FMCG",
+      "VBL": "FMCG",
+      "BRITANNIA": "FMCG",
+      "SUNPHARMA": "Healthcare",
+      "DIVISLAB": "Healthcare",
+      "CIPLA": "Healthcare",
+      "TORNTPHARM": "Healthcare",
+      "MAXHEALTH": "Healthcare",
+      "NTPC": "Power",
+      "POWERGRID": "Power",
+      "ADANIPOWER": "Power",
+      "ADANIGREEN": "Power",
+      "TATAPOWER": "Power",
+      "ADANIENT": "Metals & Mining",
+      "JSWSTEEL": "Metals & Mining",
+      "HINDZINC": "Metals & Mining",
+      "TATASTEEL": "Metals & Mining",
+      "VEDL": "Metals & Mining",
+      "BHARTIARTL": "Telecom",
+      "INDUSTOWER": "Telecom",
+      "BHARTIHEXA": "Telecom",
+      "IDEA": "Telecom",
+      "TATACOMM": "Telecom",
+      "DMART": "Consumer Services",
+      "ETERNAL": "Consumer Services",
+      "TRENT": "Consumer Services",
+      "INDHOTEL": "Consumer Services",
+      "NAUKRI": "Consumer Services"
+    },
+    "FINANCIAL_COMPANIES": [],
+    "FINANCIAL_EXTRA_MISSING": [
+      "C4",
+      "C5"
+    ],
+    "SECTOR_VARIANT_KEEP_NUMBER": [
+      "Q15"
+    ],
+    "YF_TICKER": {
+      "M&M": "M&M.NS",
+      "BAJAJ-AUTO": "BAJAJ-AUTO.NS",
+      "APOLLO_MICROSYSTEMS": "APOLLO.NS",
+      "DATA_PATTERNS": "DATAPATTNS.NS",
+      "BEL": "BEL.NS",
+      "HAL": "HAL.NS"
+    },
+    "LISTING_DATE": {
+      "HYUNDAI": "2024-10-22",
+      "BHARTIHEXA": "2024-04-12"
+    },
+    "YF_FALLBACK": {
+      "LTM": [
+        "LTIM.NS"
+      ],
+      "ETERNAL": [
+        "ZOMATO.NS"
+      ]
+    },
+    "RUN_MODE": "continue",
+    "ALLOW_RESTART": false,
+    "SEED": 42,
+    "FRESH_RUN": false,
+    "COHORT_YEARS": [
+      2025,
+      2023
+    ],
+    "ENTRY_MONTH": 10,
+    "ENTRY_DAY": 1,
+    "TOP_K": 5,
+    "TOP_K_SENSITIVITY": [
+      3
+    ],
+    "PUB_LAG_MONTHS": 4,
+    "WINDOW_YEARS": 5,
+    "MIN_ALL_N": 2,
+    "MIN_SECTOR_N": 3,
+    "CAPS": {
+      "cash_conv": 1.5,
+      "int_cover": 20.0,
+      "current": 2.0,
+      "quick": 1.0,
+      "cash": 0.5
+    },
+    "COST_OF_EQUITY": 0.12,
+    "STRESS_REV_FALL": 0.1,
+    "AVERAGE_BALANCE_FALLBACK": "closing",
+    "CHART6_DIRECTION": {
+      "revenue_from_operations": 1,
+      "ebit": 1,
+      "ebitda": 1,
+      "pat": 1,
+      "operating_cash_flow": 1,
+      "total_assets": 1,
+      "interest_bearing_debt": -1,
+      "shareholders_equity": 1
+    },
+    "CHART6_WINSOR": 1.0,
+    "CHART6_MIN_METRICS": 4,
+    "EXTRA_VARS": [
+      "other_income",
+      "exceptional_items",
+      "profit_before_tax",
+      "auditor_flag",
+      "top_segment_share"
+    ],
+    "IGNORED_VARS": [
+      "share_price",
+      "market_capitalisation",
+      "enterprise_value"
+    ],
+    "VAR_ALIASES": {
+      "revenue": "revenue_from_operations",
+      "cfo": "operating_cash_flow",
+      "total_equity": "shareholders_equity",
+      "total_debt": "interest_bearing_debt",
+      "cash": "cash_and_cash_equivalents",
+      "receivables": "trade_receivables",
+      "inventories": "inventory",
+      "cogs": "cost_of_goods_sold",
+      "d_and_a": "depreciation_and_amortisation",
+      "eps": "earnings_per_share",
+      "shares": "shares_outstanding",
+      "dps": "dividend_per_share",
+      "pbt": "profit_before_tax"
+    },
+    "SHARES_TO_CRORE_FACTOR": 1.0,
+    "YE_MONTH": {
+      "ABB": 12,
+      "VBL": 12,
+      "SIEMENS": 9,
+      "NESTLEIND": 12
+    },
+    "YE_OVERRIDES": "{('NESTLEIND', 2024): (2024, 3), ('NESTLEIND', 2025): (2025, 3)}",
+    "USE_PRICES": false,
+    "PRICE_BASIS": "split_adjusted",
+    "PRICE_HISTORY_YEARS": 9,
+    "PRICE_MAX_GAP_DAYS": 10,
+    "PRICE_SLEEP_SECONDS": 0.3,
+    "TONE_BACKEND": "none",
+    "FINBERT_NAME": "ProsusAI/finbert",
+    "FINBERT_REVISION": null,
+    "TONE_BATCH": 16,
+    "TONE_MIN_CHARS": 20,
+    "USE_SINGLE_RUN_FALLBACK": false,
+    "ALLOW_SINGLE_RUN_ANSWERS": false,
+    "TONE_EXCLUDE": [
+      "Q22"
+    ],
+    "NUMBER_EXCLUDE": [
+      "Q18"
+    ],
+    "NEED_2_YEARS": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q14",
+      "Q20",
+      "Q21"
+    ],
+    "NOT_COVERED": {
+      "Q04": [
+        [
+          "segment revenue and profit share",
+          "not read: needs a multi-segment table; most reports here are single-segment or exempt"
+        ]
+      ],
+      "Q06": [
+        [
+          "equity multiplier",
+          "DuPont split not scored; margin (Q5) and leverage (Q10) cover it"
+        ]
+      ],
+      "Q07": [
+        [
+          "fixed vs variable",
+          "direction unclear, not scored"
+        ],
+        [
+          "dol",
+          "direction unclear; used in Q19"
+        ]
+      ],
+      "Q09": [
+        [
+          "capex/depreciation",
+          "direction unclear, not scored"
+        ]
+      ],
+      "Q10": [
+        [
+          "short vs long-term",
+          "split not in the data contract"
+        ]
+      ],
+      "Q13": [
+        [
+          "dpo",
+          "payables not in the data contract"
+        ],
+        [
+          "cash conversion cycle",
+          "needs payables"
+        ]
+      ],
+      "Q14": [
+        [
+          "~15 core metrics",
+          "7 comparable core metrics are used; chart 6 covers the size of change"
+        ]
+      ],
+      "Q17": [
+        [
+          "historical cagr",
+          "context only, not scored"
+        ]
+      ],
+      "Q18": [
+        [
+          "historical cagr",
+          "tone only"
+        ],
+        [
+          "margin range",
+          "tone only"
+        ],
+        [
+          "capex intensity",
+          "tone only"
+        ]
+      ],
+      "Q19": [
+        [
+          "covenant headroom",
+          "not in the data contract"
+        ]
+      ],
+      "Q20": [
+        [
+          "cfi and cff",
+          "not in the data contract; incremental ROCE is scored instead"
+        ],
+        [
+          "payout ratio",
+          "not in the data contract"
+        ]
+      ],
+      "Q21": [
+        [
+          "payout ratio",
+          "direction unclear, not scored"
+        ]
+      ],
+      "Q22": [
+        [
+          "related-party",
+          "switched off in Q22_USE"
+        ]
+      ]
+    },
+    "TONE_MIN_SPREAD": null,
+    "QUAL_ON": true,
+    "QUAL_ITEMS": [
+      "revenue_2",
+      "revenue_3",
+      "profit_2",
+      "management_1",
+      "management_2",
+      "industry_1",
+      "industry_2",
+      "research",
+      "guidance",
+      "leadership",
+      "macro",
+      "customerbase",
+      "customeracquistion",
+      "esg",
+      "competition_1",
+      "competition_2",
+      "ip",
+      "supplychain",
+      "digitaltransformation",
+      "regulations",
+      "onlinepresence",
+      "legal"
+    ],
+    "QUAL_SOURCE": "own",
+    "QUAL_TOP_CHUNKS": 6,
+    "QUAL_CHUNK_CHARS": 1200,
+    "QUAL_CHUNK_OVERLAP": 150,
+    "QUAL_EMBED_BACKEND": "mpnet",
+    "QUAL_EMBED_MODEL": "sentence-transformers/all-mpnet-base-v2",
+    "QUAL_PROMPT_VERSION": "v6",
+    "HYB_W_NUMBERS": 0.5,
+    "METHOD_NAME": "FINAL_core_text",
+    "METHOD_MAIN": "FINAL_all",
+    "QUAL_SCORING": "expected",
+    "QUAL_MIN_EVIDENCE_P": 0.5,
+    "QL_MIN_SPREAD": 5,
+    "RESCUE_ON": true,
+    "RT_ON": true,
+    "RT_SEGMENT_CHARS": 6000,
+    "RT_MAX_SEGMENTS": 8,
+    "RT_MAX_PAGES": 40,
+    "FS_ON": true,
+    "FS_MIN_SIGNALS": 6,
+    "W_CORE": 0.5,
+    "QL_MIN_ANSWER_SHARE": 0.7,
+    "RT_STRICT": true,
+    "USE_DIRECTION_TABLE": true,
+    "DIRECTION_FILE": "Direction_Table.csv",
+    "DIRECTION_REQUIRED": true,
+    "SECTOR_GROUP": {
+      "Power": "B",
+      "Telecom": "B",
+      "Oil & Gas": "B",
+      "Metals & Mining": "B"
+    },
+    "BONUS_RESTATE": true,
+    "BONUS_TOL": 0.03,
+    "BONUS_LOG": [
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "WIPRO/facts_long.csv",
+        2024,
+        2025,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "WIPRO/facts_long.csv",
+        2024,
+        2025,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "WIPRO/facts_long.csv",
+        2024,
+        2025,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "WIPRO/facts_long.csv",
+        2024,
+        2025,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ],
+      [
+        "WIPRO/facts_long.csv",
+        2024,
+        2025,
+        2
+      ],
+      [
+        "BEL/facts_long.csv",
+        2022,
+        2023,
+        3
+      ],
+      [
+        "TCS/facts_long.csv",
+        2018,
+        2019,
+        2
+      ],
+      [
+        "TORNTPHARM/facts_long.csv",
+        2022,
+        2023,
+        2
+      ]
+    ],
+    "SCALE_GUARD": true,
+    "SCALE_REV_RATIO": 20,
+    "SCALE_PAT_RATIO": 50,
+    "DIAG": true,
+    "DIAG_MAX_REPORTS": 12,
+    "TONE_SKIP_NOT_AVAILABLE": true,
+    "Q22_ON": true,
+    "Q22_USE": {
+      "auditor": true,
+      "promoter": true,
+      "pledged": true,
+      "contingent": true,
+      "rpt": false,
+      "kmp": true
+    },
+    "Q04_ON": true,
+    "Q04_USE": {
+      "geography": true,
+      "customers": true
+    },
+    "RERUN_EXTRACTION": false,
+    "FORCE_LOAD_LLM": false,
+    "SHOW_V4_OUTPUT": "summary",
+    "USE_PRIOR_YEAR_COLUMN": true,
+    "V4_CONFIG_OVERRIDES": {
+      "LEGACY_CACHE_RUN": null
+    },
+    "COVERAGE_ADJUST": true,
+    "REQUIRE_KNOWN_SECTOR": false,
+    "VERSIONS": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.27.1",
+      "accelerate": "1.16.0",
+      "bitsandbytes": "0.51.0",
+      "sentence-transformers": "5.7.0",
+      "scikit-learn": "1.6.1",
+      "PyMuPDF": "2.2",
+      "yfinance": "0.2.66",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6"
+    },
+    "SYMBOLS": [
+      "ABB",
+      "ADANIENT",
+      "ADANIGREEN",
+      "ADANIPOWER",
+      "BAJAJ_AUTO",
+      "BEL",
+      "BHARTIARTL",
+      "BHARTIHEXA",
+      "BPCL",
+      "BRITANNIA",
+      "CIPLA",
+      "COALINDIA",
+      "DIVISLAB",
+      "DMART",
+      "ETERNAL",
+      "HAL",
+      "HINDUNILVR",
+      "HINDZINC",
+      "HYUNDAI",
+      "IDEA",
+      "INDHOTEL",
+      "INDUSTOWER",
+      "IOC",
+      "ITC",
+      "JSWSTEEL",
+      "LTM",
+      "M&M",
+      "MARUTI",
+      "MAXHEALTH",
+      "MAZDOCK",
+      "NAUKRI",
+      "NESTLEIND",
+      "NTPC",
+      "ONGC",
+      "PERSISTENT",
+      "POWERGRID",
+      "RELIANCE",
+      "SIEMENS",
+      "SUNPHARMA",
+      "TATACOMM",
+      "TATAPOWER",
+      "TATASTEEL",
+      "TCS",
+      "TECHM",
+      "TMPV",
+      "TORNTPHARM",
+      "TRENT",
+      "VBL",
+      "VEDL",
+      "WIPRO"
+    ],
+    "SECTOR_OF": {
+      "ABB": "Capital Goods",
+      "ADANIENT": "Metals & Mining",
+      "ADANIGREEN": "Power",
+      "ADANIPOWER": "Power",
+      "BAJAJ_AUTO": "Unknown",
+      "BEL": "Capital Goods",
+      "BHARTIARTL": "Telecom",
+      "BHARTIHEXA": "Telecom",
+      "BPCL": "Oil & Gas",
+      "BRITANNIA": "FMCG",
+      "CIPLA": "Healthcare",
+      "COALINDIA": "Oil & Gas",
+      "DIVISLAB": "Healthcare",
+      "DMART": "Consumer Services",
+      "ETERNAL": "Consumer Services",
+      "HAL": "Capital Goods",
+      "HINDUNILVR": "FMCG",
+      "HINDZINC": "Metals & Mining",
+      "HYUNDAI": "Autos",
+      "IDEA": "Telecom",
+      "INDHOTEL": "Consumer Services",
+      "INDUSTOWER": "Telecom",
+      "IOC": "Oil & Gas",
+      "ITC": "FMCG",
+      "JSWSTEEL": "Metals & Mining",
+      "LTM": "IT",
+      "M&M": "Autos",
+      "MARUTI": "Autos",
+      "MAXHEALTH": "Healthcare",
+      "MAZDOCK": "Capital Goods",
+      "NAUKRI": "Consumer Services",
+      "NESTLEIND": "FMCG",
+      "NTPC": "Power",
+      "ONGC": "Oil & Gas",
+      "PERSISTENT": "IT",
+      "POWERGRID": "Power",
+      "RELIANCE": "Oil & Gas",
+      "SIEMENS": "Capital Goods",
+      "SUNPHARMA": "Healthcare",
+      "TATACOMM": "Telecom",
+      "TATAPOWER": "Power",
+      "TATASTEEL": "Metals & Mining",
+      "TCS": "IT",
+      "TECHM": "IT",
+      "TMPV": "Autos",
+      "TORNTPHARM": "Healthcare",
+      "TRENT": "Consumer Services",
+      "VBL": "FMCG",
+      "VEDL": "Metals & Mining",
+      "WIPRO": "IT"
+    },
+    "FIN_SET": [],
+    "RUN_STATE_PATH": "/content/drive/MyDrive/LLMFA/sequential_run/run_state.json",
+    "FRESH_MARKER": "/content/drive/MyDrive/LLMFA/sequential_run/runs/run_17/fresh_start.json",
+    "QUESTIONS_PATH": "/content/drive/MyDrive/LLMFA/Phase_3_Final/22_questions_LLM.json",
+    "CHARTS_PATH": "/content/drive/MyDrive/LLMFA/Phase_3_Final/Graph_Charts_details.json",
+    "QC_HASHES": {
+      "22_questions_LLM.json": "3e36d030921bda541bb33463968867d75e6ae2fbb64c2ee01f50cc6b774db8cc",
+      "Graph_Charts_details.json": "6ff39fb699244cc88ec3c9a38961f3b3a3fa701d526e0e05a0272f7190a73aaf",
+      "Direction_Table.csv": "2cfee5f1b26ef24f59f17dd01991d87a87fca50c71d99271fe5a7bf1577775f7"
+    },
+    "ITEMS_Q": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22"
+    ],
+    "ITEMS_C": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "ITEMS": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "TONE_ITEMS": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21"
+    ],
+    "NUMBER_ITEMS": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22"
+    ],
+    "CORE_VARS": [
+      "revenue_from_operations",
+      "ebit",
+      "ebitda",
+      "pat",
+      "operating_cash_flow",
+      "capex",
+      "total_assets",
+      "shareholders_equity",
+      "interest_bearing_debt",
+      "cash_and_cash_equivalents",
+      "current_assets",
+      "current_liabilities",
+      "finance_costs",
+      "trade_receivables",
+      "inventory"
+    ],
+    "OPTIONAL_VARS": [
+      "cost_of_goods_sold",
+      "credit_sales",
+      "depreciation_and_amortisation",
+      "gross_profit",
+      "earnings_per_share",
+      "shares_outstanding",
+      "dividends_paid",
+      "dividend_per_share",
+      "share_buybacks",
+      "market_capitalisation",
+      "enterprise_value",
+      "share_price",
+      "company_guidance",
+      "segment_revenue",
+      "segment_profit",
+      "capital_employed",
+      "acquisition_spending",
+      "committed_capex"
+    ],
+    "VARS": [
+      "revenue_from_operations",
+      "ebit",
+      "ebitda",
+      "pat",
+      "operating_cash_flow",
+      "capex",
+      "total_assets",
+      "shareholders_equity",
+      "interest_bearing_debt",
+      "cash_and_cash_equivalents",
+      "current_assets",
+      "current_liabilities",
+      "finance_costs",
+      "trade_receivables",
+      "inventory",
+      "cost_of_goods_sold",
+      "credit_sales",
+      "depreciation_and_amortisation",
+      "gross_profit",
+      "earnings_per_share",
+      "shares_outstanding",
+      "dividends_paid",
+      "dividend_per_share",
+      "share_buybacks",
+      "company_guidance",
+      "segment_revenue",
+      "segment_profit",
+      "capital_employed",
+      "acquisition_spending",
+      "committed_capex",
+      "other_income",
+      "exceptional_items",
+      "profit_before_tax",
+      "auditor_flag",
+      "top_segment_share"
+    ],
+    "SV_DROP": [
+      "Q08",
+      "Q09",
+      "Q13"
+    ],
+    "SV_REPLACE": [
+      "Q05",
+      "Q07",
+      "Q10",
+      "Q11",
+      "Q12"
+    ],
+    "DIRECTION_PATH": "/content/drive/MyDrive/LLMFA/Phase_3_Final/Direction_Table.csv",
+    "CURRENT_ENTRY": null,
+    "V4_CELLS_DIR": "llmfa_v4_cells",
+    "V4_BASE_CELLS": [
+      4,
+      5,
+      26
+    ],
+    "V4_CELLS_A": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "V4_CELLS_B": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "V4_LIVE_CELLS": [
+      "11",
+      "26",
+      "28",
+      "53"
+    ],
+    "PIPELINE_TAG": "combined_v4_stage1_v1",
+    "VT_TO_S1": {
+      "revenue_from_operations": "revenue_from_operations",
+      "pat": "pat",
+      "operating_cash_flow": "operating_cash_flow",
+      "total_assets": "total_assets",
+      "total_equity": "shareholders_equity",
+      "cash_and_cash_equivalents": "cash_and_cash_equivalents",
+      "current_assets": "current_assets",
+      "current_liabilities": "current_liabilities",
+      "finance_costs": "finance_costs",
+      "trade_receivables": "trade_receivables",
+      "inventories": "inventory",
+      "depreciation_and_amortisation": "depreciation_and_amortisation",
+      "other_income": "other_income",
+      "exceptional_items": "exceptional_items",
+      "profit_before_tax": "profit_before_tax"
+    },
+    "VT_TO_S1_SPEND": {
+      "capex": "capex",
+      "dividends_paid": "dividends_paid",
+      "buybacks": "share_buybacks",
+      "acquisitions": "acquisition_spending"
+    },
+    "MET_TO_S1": {
+      "ebit": "ebit",
+      "ebitda": "ebitda",
+      "debt": "interest_bearing_debt",
+      "cogs_proxy": "cost_of_goods_sold",
+      "capital_employed": "capital_employed"
+    },
+    "PS_TO_S1": {
+      "eps_final": "earnings_per_share",
+      "shares_cr_adj": "shares_outstanding",
+      "dps_paid": "dividend_per_share"
+    },
+    "EXTRACTION_STATUS": [
+      {
+        "cohort": 2025,
+        "entry": "2025-10-01",
+        "reports": 392,
+        "companies": [
+          "ABB",
+          "ADANIENT",
+          "ADANIGREEN",
+          "ADANIPOWER",
+          "BAJAJ_AUTO",
+          "BEL",
+          "BHARTIARTL",
+          "BHARTIHEXA",
+          "BPCL",
+          "BRITANNIA",
+          "CIPLA",
+          "COALINDIA",
+          "DIVISLAB",
+          "DMART",
+          "ETERNAL",
+          "HAL",
+          "HINDUNILVR",
+          "HINDZINC",
+          "HYUNDAI",
+          "IDEA",
+          "INDHOTEL",
+          "INDUSTOWER",
+          "IOC",
+          "ITC",
+          "JSWSTEEL",
+          "LTM",
+          "M&M",
+          "MARUTI",
+          "MAXHEALTH",
+          "MAZDOCK",
+          "NAUKRI",
+          "NESTLEIND",
+          "NTPC",
+          "ONGC",
+          "PERSISTENT",
+          "POWERGRID",
+          "RELIANCE",
+          "SIEMENS",
+          "SUNPHARMA",
+          "TATACOMM",
+          "TATAPOWER",
+          "TATASTEEL",
+          "TCS",
+          "TECHM",
+          "TMPV",
+          "TORNTPHARM",
+          "TRENT",
+          "VBL",
+          "VEDL",
+          "WIPRO"
+        ],
+        "state": "REUSED",
+        "detail": "finished earlier with the same reports and settings (set RERUN_EXTRACTION = True to run again)"
+      },
+      {
+        "cohort": 2023,
+        "entry": "2023-10-01",
+        "reports": 283,
+        "companies": [
+          "ABB",
+          "ADANIENT",
+          "ADANIGREEN",
+          "ADANIPOWER",
+          "BAJAJ_AUTO",
+          "BEL",
+          "BHARTIARTL",
+          "BPCL",
+          "BRITANNIA",
+          "CIPLA",
+          "COALINDIA",
+          "DIVISLAB",
+          "DMART",
+          "ETERNAL",
+          "HAL",
+          "HINDUNILVR",
+          "HINDZINC",
+          "IDEA",
+          "INDHOTEL",
+          "INDUSTOWER",
+          "IOC",
+          "ITC",
+          "JSWSTEEL",
+          "LTM",
+          "M&M",
+          "MARUTI",
+          "MAXHEALTH",
+          "MAZDOCK",
+          "NAUKRI",
+          "NESTLEIND",
+          "NTPC",
+          "ONGC",
+          "PERSISTENT",
+          "POWERGRID",
+          "RELIANCE",
+          "SIEMENS",
+          "SUNPHARMA",
+          "TATACOMM",
+          "TATAPOWER",
+          "TATASTEEL",
+          "TCS",
+          "TECHM",
+          "TMPV",
+          "TORNTPHARM",
+          "TRENT",
+          "VBL",
+          "VEDL",
+          "WIPRO"
+        ],
+        "state": "REUSED",
+        "detail": "finished earlier with the same reports and settings (set RERUN_EXTRACTION = True to run again)"
+      }
+    ],
+    "UNKNOWN_VARS": [],
+    "FINBERT_RESOLVED": null,
+    "TORCH_VERSION": null,
+    "CHART_FUNCS": {
+      "revenue_growth_yoy": "<function <lambda> at 0x7c97d7b3e520>",
+      "ebit_growth_yoy": "<function <lambda> at 0x7c97d7b3f380>",
+      "ebitda_growth_yoy": "<function <lambda> at 0x7c97d7b3f560>",
+      "pat_growth_yoy": "<function <lambda> at 0x7c97d7b3cf40>",
+      "five_year_cagr": "<function <lambda> at 0x7c97d7b3d580>",
+      "operating_profit_margin": "<function <lambda> at 0x7c97d7b3de40>",
+      "ebitda_margin": "<function <lambda> at 0x7c97d7b3c040>",
+      "net_profit_margin": "<function <lambda> at 0x7c97d7b3c400>",
+      "roe": "<function <lambda> at 0x7c97d7b3d300>",
+      "roce": "<function <lambda> at 0x7c97d7b3e2a0>",
+      "free_cash_flow": "<function <lambda> at 0x7c97d7b3df80>",
+      "cash_conversion": "<function <lambda> at 0x7c97d7b3e020>",
+      "operating_cash_flow_to_revenue": "<function <lambda> at 0x7c97d7b3cd60>",
+      "debt_to_equity": "<function <lambda> at 0x7c97d7b3e160>",
+      "interest_coverage": "<function <lambda> at 0x7c97d7b3e340>",
+      "net_debt_to_ebitda": "<function <lambda> at 0x7c97d7b3d940>",
+      "current_ratio": "<function <lambda> at 0x7c97d7b3c680>",
+      "receivables_days": "<function <lambda> at 0x7c97d7b3c360>",
+      "inventory_days": "<function <lambda> at 0x7c97d7b3d4e0>"
+    },
+    "CHART_NOT_SCORED": {
+      "net_debt": "level in INR crore is not comparable across companies; net_debt_to_ebitda is scored",
+      "market_capitalisation": "input to the multiples, not scored",
+      "enterprise_value": "input to the multiples, not scored",
+      "absolute_change": "level in INR crore is not comparable across companies; the percentage change is scored"
+    },
+    "CHART_VIA_REQUIRED": {
+      "yoy_percentage_change": "scored through the chart's required_metrics (mean year-on-year change)"
+    },
+    "CHART_PEER_METRICS": {
+      "pe_ratio": "PE",
+      "price_to_book": "PB",
+      "ev_to_ebitda": "EVEBITDA"
+    },
+    "SKIPPED": [
+      [
+        2023,
+        "BHARTIHEXA",
+        "not listed on the entry date (late listing, left out of this cohort)"
+      ],
+      [
+        2023,
+        "HYUNDAI",
+        "not listed on the entry date (late listing, left out of this cohort)"
+      ]
+    ],
+    "L": 2023,
+    "ADDON_NAMES": [
+      "RT",
+      "FS"
+    ],
+    "ADDON_ITEM": {
+      "RT": "M4",
+      "FS": "M5"
+    },
+    "K": 5,
+    "RUN_TO_SEND": null,
+    "MAX_FILE_MB": 100,
+    "PARTS": [
+      "part1_setup",
+      "part2_engine",
+      "part3_extraction",
+      "part4_tone",
+      "part5_scoring"
+    ]
+  },
+  "result_file_sha256": {
+    "stage1/ablation_scores.csv": "c81331152d1e05b65e48744ef12ec508e0fb2746e63059faa977d25bc7204d72",
+    "stage1/ablation_summary.csv": "779d8a5ad999292958a00e46e7ddf047f58f6438bf0cdcf078ca80ca49f23435",
+    "stage1/ablation_topk.csv": "6642455596784ac2cb98d874adada7f41b6a4b57df7f6454299cbb677e3a1b9e",
+    "stage1/data_quality_flags.csv": "afee3dfe54245679f4765cb5edd8a8563b4a575618a93c7e85f727a2980ee170",
+    "stage1/direction_applied.csv": "3c446b1d9418dba978f6e3f84ffbf2476edb5a1f58cd3f00f05273c57e8cf7df",
+    "stage1/extraction_status.csv": "36fccfda4966db12cc5e317166dd766c6877e859597079b0705e017ee079836e",
+    "stage1/final_selections.csv": "9c27b96b781dc6fee5ebb32af14fa6f1408bfe9f1621ab546d006bdf5c9dcba1",
+    "stage1/fs_raw.csv": "b64e319411ac01f306b53ecd95773531fea65d42cafcb10baad1c7fea0561a66",
+    "stage1/hybrid_scores_all_cohorts.csv": "fbbc6fcc153d71135051e43c6a6e75f5895851a43978e95b958e1ab1da899006",
+    "stage1/hybrid_scores_cohort_2023.csv": "12a609640ab24499b73601dc78ffa31c70f8ffb0cdb02b30a707dece5f00699e",
+    "stage1/hybrid_scores_cohort_2025.csv": "b5807ff1514788a57931ee2865c806e3d3d78f1687b9c564d3791c39edba8bfa",
+    "stage1/hybrid_topk_all_cohorts.csv": "ae887e2c4adc139ccc266b57c1400a098382e244b9389d574487f2bc278f57c7",
+    "stage1/hybrid_topk_cohort_2023.csv": "cfcdc3297b4a18f362b3f091548cddcc1cedf2be482c36312abf8261ce3de3b3",
+    "stage1/hybrid_topk_cohort_2025.csv": "16a022eb5953161d046d6eeb78d4f9dabec4bb4bf62b26800212146127df7b60",
+    "stage1/method_scores.csv": "a829e0a03766c214473e4db2cf8c76b2cf0c0e5245d8619dd2a81f347f442728",
+    "stage1/method_topk.csv": "0fa8d63fafc6c588d21cdc2d252ae0124314301b2146074717e9545261656429",
+    "stage1/q22_evidence.csv": "0d2e5ddeaf3f5a1465b2420e2cfd42d616a6e2f453f517f5400e854666202559",
+    "stage1/q22_governance.csv": "f54ac7a45de0ccec837eac935461696d6439825ac783b737a23d3d8f8c7590d3",
+    "stage1/qual_answers.csv": "77cefe153a59643b548dda54d7a7fa4ed07a0033d9936c47e30e8114f3639afd",
+    "stage1/report_tone_raw.csv": "7e17516ba831f39665bffe694c6fa389747f9e294edf4b17141c24b5acb195d5",
+    "stage1/rescued_values.csv": "a85127f13b043a01813c62ccbe6295922343fd79889c6a53b250f781e27151de",
+    "stage1/run_config_stage1.json": "7e13798b5dba1b28714d1bf733faed3aa57ed8ac738440b271ccbc554b322402",
+    "stage1/stage1_inputs_log.csv": "f412eb0879fbcf670657bcac92829ab2b83cb54b9f3145bb62930ffc15e93540",
+    "stage1/stage1_item_parts_cohort_2023.csv": "e404e0a0e6a8d4f00a1256ddbc6cd871bacdd61c3c1fed9635a43de5ad336803",
+    "stage1/stage1_item_parts_cohort_2025.csv": "6f36703a1c6cec91a713c31a12cdffc5234a4519eb27412f9ff513ca5b898ac6",
+    "stage1/stage1_items_used.csv": "e3172df67cde42872642695dd4d5c52c8e66bf4badad81032f55562a20b3fcf3",
+    "stage1/stage1_metric_coverage.csv": "fa770861d089b7d511a74ecc23fcf83cfcf17c11a098dc95f6ef0a679b30663f",
+    "stage1/stage1_scores_all_cohorts.csv": "865f9efea2478a18bfadd2df963d34fd0a65fcfaf326f2c3d58c4893d75a2df0",
+    "stage1/stage1_scores_cohort_2023.csv": "b87e33497ce0c0501ec84622b57efd758801a2993a8dcf0b0195d08e01e3a256",
+    "stage1/stage1_scores_cohort_2025.csv": "3eea3eb4341e70dfa51fa3d8b62d82f271cdec244a6aea668c357ec758659fd0",
+    "stage1/stage1_skipped.csv": "f1f0d798aa3f9d826be05c4f79d36e3c45b12a9afc69a1b87cfc6e1b7541245b",
+    "stage1/stage1_submetrics_cohort_2023.csv": "d60a69860c67c685e8c99c21937084f8c6e4b1beae5c0c79111629e1036aa8b8",
+    "stage1/stage1_submetrics_cohort_2025.csv": "0de9ca45aec780e00d03b22076072ade7e5dfbf8c30db8b2428470286c6fc072",
+    "stage1/stage1_topk_all_cohorts.csv": "65d435fe56af68fe53b6954fe2f3d1a1c53080972c988c7ab1f423b16bb30539",
+    "stage1/stage1_topk_cohort_2023.csv": "9c89ea5973091adc7ae01b44318460756272fe36ca40673a224053e7c6022980",
+    "stage1/stage1_topk_cohort_2025.csv": "d7a51221e6815828dad7b20b8cf9fc22146615def658c11eb2c56fb0066b485b"
+  }
+}

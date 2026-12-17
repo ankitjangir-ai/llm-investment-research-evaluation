@@ -1,0 +1,118 @@
+item,kind,name_in_file,status,note
+Q01,question,revenue by year,scored,
+Q01,question,YoY growth,scored,
+Q01,question,revenue CAGR,scored,
+Q02,question,PAT CAGR,scored,
+Q02,question,EBITDA CAGR,scored,
+Q02,question,EPS CAGR,scored,
+Q02,question,revenue CAGR,scored,
+Q03,question,std dev / coefficient of variation of growth and margins,scored,
+Q03,question,count of loss or dip years,scored,
+Q04,question,segment revenue and profit share,not scored,not read: needs a multi-segment table; most reports here are single-segment or exempt
+Q04,question,export share,scored,
+Q04,question,top-customer share where disclosed,scored,
+Q05,question,operating margin,scored,
+Q05,question,EBITDA margin,scored,
+Q05,question,net margin by year,scored,
+Q06,question,PAT,scored,
+Q06,question,equity,scored,
+Q06,question,EBIT,scored,
+Q06,question,capital employed,scored,
+Q06,question,asset turnover,scored,
+Q06,question,equity multiplier (DuPont),not scored,DuPont split not scored; margin (Q5) and leverage (Q10) cover it
+Q07,question,other income share of PBT,scored,
+Q07,question,exceptional items,scored,
+Q07,question,fixed vs variable cost proxies,not scored,"direction unclear, not scored"
+Q07,question,DOL = %chg EBIT / %chg revenue,not scored,direction unclear; used in Q19
+Q08,question,CFO/PAT,scored,
+Q08,question,CFO/EBITDA,scored,
+Q08,question,accruals ratio,scored,
+Q08,question,receivables growth vs revenue growth,scored,
+Q09,question,FCF = CFO - capex,scored,
+Q09,question,FCF margin,scored,
+Q09,question,FCF/PAT,scored,
+Q09,question,capex/depreciation,not scored,"direction unclear, not scored"
+Q10,question,D/E,scored,
+Q10,question,net debt/EBITDA,scored,
+Q10,question,debt/total assets,scored,
+Q10,question,cash and equivalents,scored,
+Q10,question,short vs long-term borrowings,not scored,split not in the data contract
+Q11,question,EBIT/interest,scored,
+Q11,question,EBITDA/interest,scored,
+Q11,question,finance cost trend,scored,
+Q12,question,current ratio,scored,
+Q12,question,quick ratio,scored,
+Q12,question,cash ratio,scored,
+Q13,question,DSO,scored,
+Q13,question,DIO,scored,
+Q13,question,DPO,not scored,payables not in the data contract
+Q13,question,cash conversion cycle,not scored,needs payables
+Q13,question,NWC/revenue,scored,
+Q14,question,YoY delta table of ~15 core metrics ranked by magnitude,not scored,7 comparable core metrics are used; chart 6 covers the size of change
+Q15,question,price,scored,
+Q15,question,market cap,scored,
+Q15,question,EPS,scored,
+Q15,question,book value,scored,
+Q15,question,EV,scored,
+Q15,question,EBITDA,scored,
+Q16,question,5-year median multiples,scored,
+Q16,question,peer set multiples,scored,
+Q17,question,current price,scored,
+Q17,question,FCF,scored,
+Q17,question,cost of equity / WACC assumption,scored,
+Q17,question,implied growth (reverse DCF),scored,
+Q17,question,historical CAGR,not scored,"context only, not scored"
+Q18,question,historical CAGR,not scored,tone only
+Q18,question,margin range,not scored,tone only
+Q18,question,capex intensity,not scored,tone only
+Q19,question,DOL from Q7,scored,
+Q19,question,interest coverage stress,scored,
+Q19,question,covenant headroom,not scored,not in the data contract
+Q20,question,CFI and CFF breakdown,not scored,not in the data contract; incremental ROCE is scored instead
+Q20,question,payout ratio,not scored,not in the data contract
+Q21,question,EPS CAGR,scored,
+Q21,question,DPS,scored,
+Q21,question,payout ratio,not scored,"direction unclear, not scored"
+Q21,question,dividend consistency,scored,
+Q21,question,shares outstanding trend,scored,
+Q22,question,promoter holding trend,scored,
+Q22,question,pledged %,scored,
+Q22,question,related-party transactions % of revenue,not scored,switched off in Q22_USE
+Q22,question,auditor qualifications / emphasis of matter,scored,
+Q22,question,contingent liabilities vs net worth,scored,
+Q22,question,KMP remuneration vs profit,scored,
+C1,chart,revenue_growth_yoy,scored,
+C1,chart,ebit_growth_yoy,scored,
+C1,chart,ebitda_growth_yoy,scored,
+C1,chart,pat_growth_yoy,scored,
+C1,chart,five_year_cagr,scored,
+C2,chart,operating_profit_margin,scored,
+C2,chart,ebitda_margin,scored,
+C2,chart,net_profit_margin,scored,
+C2,chart,roe,scored,
+C2,chart,roce,scored,
+C3,chart,free_cash_flow,scored,
+C3,chart,cash_conversion,scored,
+C3,chart,operating_cash_flow_to_revenue,scored,
+C4,chart,net_debt,not scored,level in INR crore is not comparable across companies; net_debt_to_ebitda is scored
+C4,chart,debt_to_equity,scored,
+C4,chart,interest_coverage,scored,
+C4,chart,net_debt_to_ebitda,scored,
+C5,chart,current_ratio,scored,
+C5,chart,receivables_days,scored,
+C5,chart,inventory_days,scored,
+C6,chart,absolute_change,not scored,level in INR crore is not comparable across companies; the percentage change is scored
+C6,chart,yoy_percentage_change,scored,scored through the chart's required_metrics (mean year-on-year change)
+C6,chart,revenue_from_operations,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,ebit,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,ebitda,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,pat,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,operating_cash_flow,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,total_assets,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,interest_bearing_debt,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C6,chart,shareholders_equity,scored,"year-on-year change, direction from CHART6_DIRECTION"
+C7,chart,market_capitalisation,not scored,"input to the multiples, not scored"
+C7,chart,enterprise_value,not scored,"input to the multiples, not scored"
+C7,chart,ev_to_ebitda,scored,against the sector peers at the entry date
+C7,chart,pe_ratio,scored,against the sector peers at the entry date
+C7,chart,price_to_book,scored,against the sector peers at the entry date

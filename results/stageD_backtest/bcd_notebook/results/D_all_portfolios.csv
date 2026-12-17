@@ -1,0 +1,529 @@
+cohort,family,portfolio,rank,symbol
+2023,stageA,top_1,1,MAXHEALTH
+2023,stageA,top_3,1,MAXHEALTH
+2023,stageA,top_3,2,CIPLA
+2023,stageA,top_3,3,BRITANNIA
+2023,stageA,top_5,1,MAXHEALTH
+2023,stageA,top_5,2,CIPLA
+2023,stageA,top_5,3,BRITANNIA
+2023,stageA,top_5,4,BEL
+2023,stageA,top_5,5,TATAPOWER
+2023,stageA,top_10,1,MAXHEALTH
+2023,stageA,top_10,2,CIPLA
+2023,stageA,top_10,3,BRITANNIA
+2023,stageA,top_10,4,BEL
+2023,stageA,top_10,5,TATAPOWER
+2023,stageA,top_10,6,COALINDIA
+2023,stageA,top_10,7,TATACOMM
+2023,stageA,top_10,8,HINDZINC
+2023,stageA,top_10,9,PERSISTENT
+2023,stageA,top_10,10,BHARTIARTL
+2023,stageA,best_per_sector,1,MAXHEALTH
+2023,stageA,best_per_sector,2,BRITANNIA
+2023,stageA,best_per_sector,3,BEL
+2023,stageA,best_per_sector,4,TATAPOWER
+2023,stageA,best_per_sector,5,COALINDIA
+2023,stageA,best_per_sector,6,TATACOMM
+2023,stageA,best_per_sector,7,HINDZINC
+2023,stageA,best_per_sector,8,PERSISTENT
+2023,stageA,best_per_sector,9,TRENT
+2023,stageA,best_per_sector,10,BAJAJ_AUTO
+2025,stageA,top_1,1,BRITANNIA
+2025,stageA,top_3,1,BRITANNIA
+2025,stageA,top_3,2,HINDZINC
+2025,stageA,top_3,3,CIPLA
+2025,stageA,top_5,1,BRITANNIA
+2025,stageA,top_5,2,HINDZINC
+2025,stageA,top_5,3,CIPLA
+2025,stageA,top_5,4,ABB
+2025,stageA,top_5,5,TORNTPHARM
+2025,stageA,top_10,1,BRITANNIA
+2025,stageA,top_10,2,HINDZINC
+2025,stageA,top_10,3,CIPLA
+2025,stageA,top_10,4,ABB
+2025,stageA,top_10,5,TORNTPHARM
+2025,stageA,top_10,6,WIPRO
+2025,stageA,top_10,7,MARUTI
+2025,stageA,top_10,8,PERSISTENT
+2025,stageA,top_10,9,BHARTIHEXA
+2025,stageA,top_10,10,NAUKRI
+2025,stageA,best_per_sector,1,BRITANNIA
+2025,stageA,best_per_sector,2,HINDZINC
+2025,stageA,best_per_sector,3,CIPLA
+2025,stageA,best_per_sector,4,ABB
+2025,stageA,best_per_sector,5,WIPRO
+2025,stageA,best_per_sector,6,MARUTI
+2025,stageA,best_per_sector,7,BHARTIHEXA
+2025,stageA,best_per_sector,8,NAUKRI
+2025,stageA,best_per_sector,9,POWERGRID
+2025,stageA,best_per_sector,10,ONGC
+2023,stageC,shortlist_top_5,2,CIPLA
+2023,stageC,live_top_3,1,CIPLA
+2023,stageC,combined_top_3,2,CIPLA
+2023,stageC,shortlist_top_5,1,MAXHEALTH
+2023,stageC,live_top_3,2,MAXHEALTH
+2023,stageC,combined_top_3,1,MAXHEALTH
+2023,stageC,shortlist_top_5,3,BRITANNIA
+2023,stageC,live_top_3,3,BRITANNIA
+2023,stageC,combined_top_3,3,BRITANNIA
+2023,stageC,shortlist_top_5,4,BEL
+2023,stageC,live_dropped_2,4,BEL
+2023,stageC,shortlist_top_5,5,TATAPOWER
+2023,stageC,live_dropped_2,5,TATAPOWER
+2023,stageC,stageA_top_3_same_pool,1,MAXHEALTH
+2023,stageC,stageA_top_3_same_pool,2,CIPLA
+2023,stageC,stageA_top_3_same_pool,3,BRITANNIA
+2025,stageC,shortlist_top_5,4,ABB
+2025,stageC,live_top_3,1,ABB
+2025,stageC,shortlist_top_5,1,BRITANNIA
+2025,stageC,live_top_3,2,BRITANNIA
+2025,stageC,combined_top_3,1,BRITANNIA
+2025,stageC,shortlist_top_5,3,CIPLA
+2025,stageC,live_top_3,3,CIPLA
+2025,stageC,combined_top_3,3,CIPLA
+2025,stageC,shortlist_top_5,2,HINDZINC
+2025,stageC,live_dropped_2,4,HINDZINC
+2025,stageC,combined_top_3,2,HINDZINC
+2025,stageC,shortlist_top_5,5,TORNTPHARM
+2025,stageC,live_dropped_2,5,TORNTPHARM
+2025,stageC,stageA_top_3_same_pool,1,BRITANNIA
+2025,stageC,stageA_top_3_same_pool,2,HINDZINC
+2025,stageC,stageA_top_3_same_pool,3,CIPLA
+2023,stageB_component,CORE_only (N_cov + FS),1,DMART
+2023,stageB_component,CORE_only (N_cov + FS),2,TCS
+2023,stageB_component,CORE_only (N_cov + FS),3,LTM
+2023,stageB_component,CORE_only (N_cov + FS),4,MAXHEALTH
+2023,stageB_component,CORE_only (N_cov + FS),5,CIPLA
+2023,stageB_component,FINAL_0.5_0.5 (main),1,MAXHEALTH
+2023,stageB_component,FINAL_0.5_0.5 (main),2,CIPLA
+2023,stageB_component,FINAL_0.5_0.5 (main),3,BRITANNIA
+2023,stageB_component,FINAL_0.5_0.5 (main),4,BEL
+2023,stageB_component,FINAL_0.5_0.5 (main),5,TATAPOWER
+2023,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",1,BHARTIARTL
+2023,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",2,HINDZINC
+2023,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",3,MAXHEALTH
+2023,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",4,TATAPOWER
+2023,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",5,CIPLA
+2023,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",1,CIPLA
+2023,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",2,MAXHEALTH
+2023,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",3,HINDZINC
+2023,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",4,BRITANNIA
+2023,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",5,BEL
+2023,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",1,DMART
+2023,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",2,TCS
+2023,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",3,MAXHEALTH
+2023,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",4,LTM
+2023,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",5,CIPLA
+2023,stageB_component,FS_only,1,DMART
+2023,stageB_component,FS_only,2,CIPLA
+2023,stageB_component,FS_only,3,TCS
+2023,stageB_component,FS_only,4,LTM
+2023,stageB_component,FS_only,5,MAXHEALTH
+2023,stageB_component,N_cov_only,1,HAL
+2023,stageB_component,N_cov_only,2,COALINDIA
+2023,stageB_component,N_cov_only,3,NESTLEIND
+2023,stageB_component,N_cov_only,4,DMART
+2023,stageB_component,N_cov_only,5,TCS
+2023,stageB_component,QL_only (RAG answers),1,INDHOTEL
+2023,stageB_component,QL_only (RAG answers),2,MAZDOCK
+2023,stageB_component,QL_only (RAG answers),3,TMPV
+2023,stageB_component,QL_only (RAG answers),4,TORNTPHARM
+2023,stageB_component,QL_only (RAG answers),5,HINDZINC
+2023,stageB_component,RT_only (report tone),1,BHARTIARTL
+2023,stageB_component,RT_only (report tone),2,TRENT
+2023,stageB_component,RT_only (report tone),3,CIPLA
+2023,stageB_component,RT_only (report tone),4,HINDZINC
+2023,stageB_component,RT_only (report tone),5,TATAPOWER
+2023,stageB_component,TEXT_only (QL + RT),1,TATAPOWER
+2023,stageB_component,TEXT_only (QL + RT),2,IOC
+2023,stageB_component,TEXT_only (QL + RT),3,BRITANNIA
+2023,stageB_component,TEXT_only (QL + RT),4,TATACOMM
+2023,stageB_component,TEXT_only (QL + RT),5,BHARTIARTL
+2023,stageB_component,blend_0.4_CORE_0.6_TEXT,1,BRITANNIA
+2023,stageB_component,blend_0.4_CORE_0.6_TEXT,2,MAXHEALTH
+2023,stageB_component,blend_0.4_CORE_0.6_TEXT,3,CIPLA
+2023,stageB_component,blend_0.4_CORE_0.6_TEXT,4,TATAPOWER
+2023,stageB_component,blend_0.4_CORE_0.6_TEXT,5,BEL
+2023,stageB_component,blend_0.6_CORE_0.4_TEXT,1,MAXHEALTH
+2023,stageB_component,blend_0.6_CORE_0.4_TEXT,2,CIPLA
+2023,stageB_component,blend_0.6_CORE_0.4_TEXT,3,BRITANNIA
+2023,stageB_component,blend_0.6_CORE_0.4_TEXT,4,BEL
+2023,stageB_component,blend_0.6_CORE_0.4_TEXT,5,COALINDIA
+2023,stageB_item,S1_charts_only,1,ABB
+2023,stageB_item,S1_charts_only,2,LTM
+2023,stageB_item,S1_charts_only,3,ADANIGREEN
+2023,stageB_item,S1_charts_only,4,MAXHEALTH
+2023,stageB_item,S1_charts_only,5,COALINDIA
+2023,stageB_item,S1_full (29 items),1,ABB
+2023,stageB_item,S1_full (29 items),2,M&M
+2023,stageB_item,S1_full (29 items),3,SIEMENS
+2023,stageB_item,S1_full (29 items),4,DIVISLAB
+2023,stageB_item,S1_full (29 items),5,TCS
+2023,stageB_item,S1_numbers_only,1,ABB
+2023,stageB_item,S1_numbers_only,2,M&M
+2023,stageB_item,S1_numbers_only,3,SIEMENS
+2023,stageB_item,S1_numbers_only,4,DIVISLAB
+2023,stageB_item,S1_numbers_only,5,TCS
+2023,stageB_item,S1_questions_only,1,M&M
+2023,stageB_item,S1_questions_only,2,SIEMENS
+2023,stageB_item,S1_questions_only,3,ABB
+2023,stageB_item,S1_questions_only,4,TCS
+2023,stageB_item,S1_questions_only,5,NESTLEIND
+2023,stageB_item,S1_without_C1,1,ABB
+2023,stageB_item,S1_without_C1,2,M&M
+2023,stageB_item,S1_without_C1,3,SIEMENS
+2023,stageB_item,S1_without_C1,4,TCS
+2023,stageB_item,S1_without_C1,5,DIVISLAB
+2023,stageB_item,S1_without_C2,1,ABB
+2023,stageB_item,S1_without_C2,2,M&M
+2023,stageB_item,S1_without_C2,3,SIEMENS
+2023,stageB_item,S1_without_C2,4,DIVISLAB
+2023,stageB_item,S1_without_C2,5,TCS
+2023,stageB_item,S1_without_C3,1,ABB
+2023,stageB_item,S1_without_C3,2,M&M
+2023,stageB_item,S1_without_C3,3,SIEMENS
+2023,stageB_item,S1_without_C3,4,TCS
+2023,stageB_item,S1_without_C3,5,DIVISLAB
+2023,stageB_item,S1_without_C4,1,M&M
+2023,stageB_item,S1_without_C4,2,SIEMENS
+2023,stageB_item,S1_without_C4,3,ABB
+2023,stageB_item,S1_without_C4,4,DIVISLAB
+2023,stageB_item,S1_without_C4,5,TCS
+2023,stageB_item,S1_without_C5,1,ABB
+2023,stageB_item,S1_without_C5,2,M&M
+2023,stageB_item,S1_without_C5,3,SIEMENS
+2023,stageB_item,S1_without_C5,4,DIVISLAB
+2023,stageB_item,S1_without_C5,5,PERSISTENT
+2023,stageB_item,S1_without_C6,1,ABB
+2023,stageB_item,S1_without_C6,2,M&M
+2023,stageB_item,S1_without_C6,3,SIEMENS
+2023,stageB_item,S1_without_C6,4,TCS
+2023,stageB_item,S1_without_C6,5,DIVISLAB
+2023,stageB_item,S1_without_Q01,1,ABB
+2023,stageB_item,S1_without_Q01,2,M&M
+2023,stageB_item,S1_without_Q01,3,SIEMENS
+2023,stageB_item,S1_without_Q01,4,DIVISLAB
+2023,stageB_item,S1_without_Q01,5,TCS
+2023,stageB_item,S1_without_Q02,1,ABB
+2023,stageB_item,S1_without_Q02,2,M&M
+2023,stageB_item,S1_without_Q02,3,SIEMENS
+2023,stageB_item,S1_without_Q02,4,TCS
+2023,stageB_item,S1_without_Q02,5,LTM
+2023,stageB_item,S1_without_Q03,1,ABB
+2023,stageB_item,S1_without_Q03,2,M&M
+2023,stageB_item,S1_without_Q03,3,SIEMENS
+2023,stageB_item,S1_without_Q03,4,DIVISLAB
+2023,stageB_item,S1_without_Q03,5,TCS
+2023,stageB_item,S1_without_Q04,1,ABB
+2023,stageB_item,S1_without_Q04,2,M&M
+2023,stageB_item,S1_without_Q04,3,SIEMENS
+2023,stageB_item,S1_without_Q04,4,DIVISLAB
+2023,stageB_item,S1_without_Q04,5,TCS
+2023,stageB_item,S1_without_Q05,1,ABB
+2023,stageB_item,S1_without_Q05,2,M&M
+2023,stageB_item,S1_without_Q05,3,SIEMENS
+2023,stageB_item,S1_without_Q05,4,DIVISLAB
+2023,stageB_item,S1_without_Q05,5,TCS
+2023,stageB_item,S1_without_Q06,1,ABB
+2023,stageB_item,S1_without_Q06,2,M&M
+2023,stageB_item,S1_without_Q06,3,SIEMENS
+2023,stageB_item,S1_without_Q06,4,DIVISLAB
+2023,stageB_item,S1_without_Q06,5,ADANIGREEN
+2023,stageB_item,S1_without_Q07,1,ABB
+2023,stageB_item,S1_without_Q07,2,M&M
+2023,stageB_item,S1_without_Q07,3,SIEMENS
+2023,stageB_item,S1_without_Q07,4,DIVISLAB
+2023,stageB_item,S1_without_Q07,5,TCS
+2023,stageB_item,S1_without_Q08,1,ABB
+2023,stageB_item,S1_without_Q08,2,M&M
+2023,stageB_item,S1_without_Q08,3,SIEMENS
+2023,stageB_item,S1_without_Q08,4,TCS
+2023,stageB_item,S1_without_Q08,5,PERSISTENT
+2023,stageB_item,S1_without_Q09,1,ABB
+2023,stageB_item,S1_without_Q09,2,M&M
+2023,stageB_item,S1_without_Q09,3,SIEMENS
+2023,stageB_item,S1_without_Q09,4,DIVISLAB
+2023,stageB_item,S1_without_Q09,5,PERSISTENT
+2023,stageB_item,S1_without_Q10,1,M&M
+2023,stageB_item,S1_without_Q10,2,ABB
+2023,stageB_item,S1_without_Q10,3,SIEMENS
+2023,stageB_item,S1_without_Q10,4,DIVISLAB
+2023,stageB_item,S1_without_Q10,5,TCS
+2023,stageB_item,S1_without_Q11,1,ABB
+2023,stageB_item,S1_without_Q11,2,M&M
+2023,stageB_item,S1_without_Q11,3,SIEMENS
+2023,stageB_item,S1_without_Q11,4,DIVISLAB
+2023,stageB_item,S1_without_Q11,5,LTM
+2023,stageB_item,S1_without_Q12,1,ABB
+2023,stageB_item,S1_without_Q12,2,M&M
+2023,stageB_item,S1_without_Q12,3,SIEMENS
+2023,stageB_item,S1_without_Q12,4,DIVISLAB
+2023,stageB_item,S1_without_Q12,5,TCS
+2023,stageB_item,S1_without_Q13,1,ABB
+2023,stageB_item,S1_without_Q13,2,M&M
+2023,stageB_item,S1_without_Q13,3,SIEMENS
+2023,stageB_item,S1_without_Q13,4,TCS
+2023,stageB_item,S1_without_Q13,5,DIVISLAB
+2023,stageB_item,S1_without_Q14,1,ABB
+2023,stageB_item,S1_without_Q14,2,M&M
+2023,stageB_item,S1_without_Q14,3,SIEMENS
+2023,stageB_item,S1_without_Q14,4,DIVISLAB
+2023,stageB_item,S1_without_Q14,5,TCS
+2023,stageB_item,S1_without_Q19,1,ABB
+2023,stageB_item,S1_without_Q19,2,M&M
+2023,stageB_item,S1_without_Q19,3,SIEMENS
+2023,stageB_item,S1_without_Q19,4,DIVISLAB
+2023,stageB_item,S1_without_Q19,5,TCS
+2023,stageB_item,S1_without_Q20,1,ABB
+2023,stageB_item,S1_without_Q20,2,M&M
+2023,stageB_item,S1_without_Q20,3,SIEMENS
+2023,stageB_item,S1_without_Q20,4,DIVISLAB
+2023,stageB_item,S1_without_Q20,5,TCS
+2023,stageB_item,S1_without_Q21,1,ABB
+2023,stageB_item,S1_without_Q21,2,M&M
+2023,stageB_item,S1_without_Q21,3,SIEMENS
+2023,stageB_item,S1_without_Q21,4,DIVISLAB
+2023,stageB_item,S1_without_Q21,5,LTM
+2023,stageB_item,S1_without_Q22,1,SIEMENS
+2023,stageB_item,S1_without_Q22,2,ABB
+2023,stageB_item,S1_without_Q22,3,PERSISTENT
+2023,stageB_item,S1_without_Q22,4,LTM
+2023,stageB_item,S1_without_Q22,5,ADANIGREEN
+2025,stageB_component,CORE_only (N_cov + FS),1,SUNPHARMA
+2025,stageB_component,CORE_only (N_cov + FS),2,CIPLA
+2025,stageB_component,CORE_only (N_cov + FS),3,LTM
+2025,stageB_component,CORE_only (N_cov + FS),4,TORNTPHARM
+2025,stageB_component,CORE_only (N_cov + FS),5,INDUSTOWER
+2025,stageB_component,FINAL_0.5_0.5 (main),1,BRITANNIA
+2025,stageB_component,FINAL_0.5_0.5 (main),2,HINDZINC
+2025,stageB_component,FINAL_0.5_0.5 (main),3,CIPLA
+2025,stageB_component,FINAL_0.5_0.5 (main),4,ABB
+2025,stageB_component,FINAL_0.5_0.5 (main),5,TORNTPHARM
+2025,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",1,BHARTIHEXA
+2025,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",2,HINDZINC
+2025,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",3,ABB
+2025,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",4,ITC
+2025,stageB_component,"FINAL_without_FS (N_cov, QL, RT)",5,MARUTI
+2025,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",1,CIPLA
+2025,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",2,TORNTPHARM
+2025,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",3,WIPRO
+2025,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",4,HINDZINC
+2025,stageB_component,"FINAL_without_RAG (N_cov, FS, RT)",5,PERSISTENT
+2025,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",1,ABB
+2025,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",2,CIPLA
+2025,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",3,SUNPHARMA
+2025,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",4,INDUSTOWER
+2025,stageB_component,"FINAL_without_tone (N_cov, FS, QL)",5,LTM
+2025,stageB_component,FS_only,1,CIPLA
+2025,stageB_component,FS_only,2,LTM
+2025,stageB_component,FS_only,3,SUNPHARMA
+2025,stageB_component,FS_only,4,BRITANNIA
+2025,stageB_component,FS_only,5,PERSISTENT
+2025,stageB_component,N_cov_only,1,HAL
+2025,stageB_component,N_cov_only,2,INDUSTOWER
+2025,stageB_component,N_cov_only,3,VBL
+2025,stageB_component,N_cov_only,4,BEL
+2025,stageB_component,N_cov_only,5,BHARTIHEXA
+2025,stageB_component,QL_only (RAG answers),1,INDUSTOWER
+2025,stageB_component,QL_only (RAG answers),2,VEDL
+2025,stageB_component,QL_only (RAG answers),3,ABB
+2025,stageB_component,QL_only (RAG answers),4,VBL
+2025,stageB_component,QL_only (RAG answers),5,TRENT
+2025,stageB_component,RT_only (report tone),1,BHARTIHEXA
+2025,stageB_component,RT_only (report tone),2,BRITANNIA
+2025,stageB_component,RT_only (report tone),3,WIPRO
+2025,stageB_component,RT_only (report tone),4,MARUTI
+2025,stageB_component,RT_only (report tone),5,ITC
+2025,stageB_component,TEXT_only (QL + RT),1,BRITANNIA
+2025,stageB_component,TEXT_only (QL + RT),2,MARUTI
+2025,stageB_component,TEXT_only (QL + RT),3,ITC
+2025,stageB_component,TEXT_only (QL + RT),4,BAJAJ_AUTO
+2025,stageB_component,TEXT_only (QL + RT),5,HINDZINC
+2025,stageB_component,blend_0.4_CORE_0.6_TEXT,1,BRITANNIA
+2025,stageB_component,blend_0.4_CORE_0.6_TEXT,2,HINDZINC
+2025,stageB_component,blend_0.4_CORE_0.6_TEXT,3,MARUTI
+2025,stageB_component,blend_0.4_CORE_0.6_TEXT,4,CIPLA
+2025,stageB_component,blend_0.4_CORE_0.6_TEXT,5,WIPRO
+2025,stageB_component,blend_0.6_CORE_0.4_TEXT,1,CIPLA
+2025,stageB_component,blend_0.6_CORE_0.4_TEXT,2,HINDZINC
+2025,stageB_component,blend_0.6_CORE_0.4_TEXT,3,BRITANNIA
+2025,stageB_component,blend_0.6_CORE_0.4_TEXT,4,ABB
+2025,stageB_component,blend_0.6_CORE_0.4_TEXT,5,TORNTPHARM
+2025,stageB_item,S1_charts_only,1,INDHOTEL
+2025,stageB_item,S1_charts_only,2,NAUKRI
+2025,stageB_item,S1_charts_only,3,DMART
+2025,stageB_item,S1_charts_only,4,ADANIGREEN
+2025,stageB_item,S1_charts_only,5,BHARTIHEXA
+2025,stageB_item,S1_full (29 items),1,SIEMENS
+2025,stageB_item,S1_full (29 items),2,BHARTIHEXA
+2025,stageB_item,S1_full (29 items),3,ADANIPOWER
+2025,stageB_item,S1_full (29 items),4,SUNPHARMA
+2025,stageB_item,S1_full (29 items),5,M&M
+2025,stageB_item,S1_numbers_only,1,SIEMENS
+2025,stageB_item,S1_numbers_only,2,BHARTIHEXA
+2025,stageB_item,S1_numbers_only,3,ADANIPOWER
+2025,stageB_item,S1_numbers_only,4,SUNPHARMA
+2025,stageB_item,S1_numbers_only,5,M&M
+2025,stageB_item,S1_questions_only,1,SIEMENS
+2025,stageB_item,S1_questions_only,2,BHARTIHEXA
+2025,stageB_item,S1_questions_only,3,SUNPHARMA
+2025,stageB_item,S1_questions_only,4,ADANIPOWER
+2025,stageB_item,S1_questions_only,5,M&M
+2025,stageB_item,S1_without_C1,1,SIEMENS
+2025,stageB_item,S1_without_C1,2,BHARTIHEXA
+2025,stageB_item,S1_without_C1,3,SUNPHARMA
+2025,stageB_item,S1_without_C1,4,TCS
+2025,stageB_item,S1_without_C1,5,ADANIPOWER
+2025,stageB_item,S1_without_C2,1,SIEMENS
+2025,stageB_item,S1_without_C2,2,BHARTIHEXA
+2025,stageB_item,S1_without_C2,3,MAZDOCK
+2025,stageB_item,S1_without_C2,4,SUNPHARMA
+2025,stageB_item,S1_without_C2,5,M&M
+2025,stageB_item,S1_without_C3,1,SIEMENS
+2025,stageB_item,S1_without_C3,2,BHARTIHEXA
+2025,stageB_item,S1_without_C3,3,ADANIPOWER
+2025,stageB_item,S1_without_C3,4,SUNPHARMA
+2025,stageB_item,S1_without_C3,5,M&M
+2025,stageB_item,S1_without_C4,1,SIEMENS
+2025,stageB_item,S1_without_C4,2,ADANIPOWER
+2025,stageB_item,S1_without_C4,3,BHARTIHEXA
+2025,stageB_item,S1_without_C4,4,SUNPHARMA
+2025,stageB_item,S1_without_C4,5,M&M
+2025,stageB_item,S1_without_C5,1,SIEMENS
+2025,stageB_item,S1_without_C5,2,BHARTIHEXA
+2025,stageB_item,S1_without_C5,3,SUNPHARMA
+2025,stageB_item,S1_without_C5,4,ADANIPOWER
+2025,stageB_item,S1_without_C5,5,HAL
+2025,stageB_item,S1_without_C6,1,SIEMENS
+2025,stageB_item,S1_without_C6,2,BHARTIHEXA
+2025,stageB_item,S1_without_C6,3,SUNPHARMA
+2025,stageB_item,S1_without_C6,4,ADANIPOWER
+2025,stageB_item,S1_without_C6,5,M&M
+2025,stageB_item,S1_without_Q01,1,SIEMENS
+2025,stageB_item,S1_without_Q01,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q01,3,ADANIPOWER
+2025,stageB_item,S1_without_Q01,4,SUNPHARMA
+2025,stageB_item,S1_without_Q01,5,HAL
+2025,stageB_item,S1_without_Q02,1,SIEMENS
+2025,stageB_item,S1_without_Q02,2,TCS
+2025,stageB_item,S1_without_Q02,3,BHARTIHEXA
+2025,stageB_item,S1_without_Q02,4,M&M
+2025,stageB_item,S1_without_Q02,5,DIVISLAB
+2025,stageB_item,S1_without_Q03,1,SIEMENS
+2025,stageB_item,S1_without_Q03,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q03,3,ADANIPOWER
+2025,stageB_item,S1_without_Q03,4,INDHOTEL
+2025,stageB_item,S1_without_Q03,5,M&M
+2025,stageB_item,S1_without_Q04,1,SIEMENS
+2025,stageB_item,S1_without_Q04,2,ADANIPOWER
+2025,stageB_item,S1_without_Q04,3,BHARTIHEXA
+2025,stageB_item,S1_without_Q04,4,HAL
+2025,stageB_item,S1_without_Q04,5,SUNPHARMA
+2025,stageB_item,S1_without_Q05,1,SIEMENS
+2025,stageB_item,S1_without_Q05,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q05,3,TCS
+2025,stageB_item,S1_without_Q05,4,M&M
+2025,stageB_item,S1_without_Q05,5,SUNPHARMA
+2025,stageB_item,S1_without_Q06,1,SIEMENS
+2025,stageB_item,S1_without_Q06,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q06,3,ADANIGREEN
+2025,stageB_item,S1_without_Q06,4,SUNPHARMA
+2025,stageB_item,S1_without_Q06,5,MAZDOCK
+2025,stageB_item,S1_without_Q07,1,SIEMENS
+2025,stageB_item,S1_without_Q07,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q07,3,SUNPHARMA
+2025,stageB_item,S1_without_Q07,4,ADANIPOWER
+2025,stageB_item,S1_without_Q07,5,M&M
+2025,stageB_item,S1_without_Q08,1,SIEMENS
+2025,stageB_item,S1_without_Q08,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q08,3,ADANIPOWER
+2025,stageB_item,S1_without_Q08,4,SUNPHARMA
+2025,stageB_item,S1_without_Q08,5,M&M
+2025,stageB_item,S1_without_Q09,1,SIEMENS
+2025,stageB_item,S1_without_Q09,2,ADANIPOWER
+2025,stageB_item,S1_without_Q09,3,BHARTIHEXA
+2025,stageB_item,S1_without_Q09,4,SUNPHARMA
+2025,stageB_item,S1_without_Q09,5,M&M
+2025,stageB_item,S1_without_Q10,1,ADANIPOWER
+2025,stageB_item,S1_without_Q10,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q10,3,SUNPHARMA
+2025,stageB_item,S1_without_Q10,4,M&M
+2025,stageB_item,S1_without_Q10,5,SIEMENS
+2025,stageB_item,S1_without_Q11,1,SIEMENS
+2025,stageB_item,S1_without_Q11,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q11,3,ADANIPOWER
+2025,stageB_item,S1_without_Q11,4,SUNPHARMA
+2025,stageB_item,S1_without_Q11,5,M&M
+2025,stageB_item,S1_without_Q12,1,SIEMENS
+2025,stageB_item,S1_without_Q12,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q12,3,ADANIPOWER
+2025,stageB_item,S1_without_Q12,4,M&M
+2025,stageB_item,S1_without_Q12,5,DIVISLAB
+2025,stageB_item,S1_without_Q13,1,SIEMENS
+2025,stageB_item,S1_without_Q13,2,SUNPHARMA
+2025,stageB_item,S1_without_Q13,3,BHARTIHEXA
+2025,stageB_item,S1_without_Q13,4,ADANIPOWER
+2025,stageB_item,S1_without_Q13,5,HAL
+2025,stageB_item,S1_without_Q14,1,SIEMENS
+2025,stageB_item,S1_without_Q14,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q14,3,ADANIPOWER
+2025,stageB_item,S1_without_Q14,4,M&M
+2025,stageB_item,S1_without_Q14,5,DIVISLAB
+2025,stageB_item,S1_without_Q19,1,SIEMENS
+2025,stageB_item,S1_without_Q19,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q19,3,ADANIPOWER
+2025,stageB_item,S1_without_Q19,4,M&M
+2025,stageB_item,S1_without_Q19,5,DIVISLAB
+2025,stageB_item,S1_without_Q20,1,SIEMENS
+2025,stageB_item,S1_without_Q20,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q20,3,ADANIPOWER
+2025,stageB_item,S1_without_Q20,4,SUNPHARMA
+2025,stageB_item,S1_without_Q20,5,M&M
+2025,stageB_item,S1_without_Q21,1,SIEMENS
+2025,stageB_item,S1_without_Q21,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q21,3,ADANIPOWER
+2025,stageB_item,S1_without_Q21,4,SUNPHARMA
+2025,stageB_item,S1_without_Q21,5,M&M
+2025,stageB_item,S1_without_Q22,1,SIEMENS
+2025,stageB_item,S1_without_Q22,2,BHARTIHEXA
+2025,stageB_item,S1_without_Q22,3,ADANIPOWER
+2025,stageB_item,S1_without_Q22,4,ADANIGREEN
+2025,stageB_item,S1_without_Q22,5,SUNPHARMA
+2023,stageA_exEvent,top_1_ex_event_companies,1,MAXHEALTH
+2023,stageA_exEvent,top_3_ex_event_companies,1,MAXHEALTH
+2023,stageA_exEvent,top_3_ex_event_companies,2,CIPLA
+2023,stageA_exEvent,top_3_ex_event_companies,3,BRITANNIA
+2023,stageA_exEvent,top_5_ex_event_companies,1,MAXHEALTH
+2023,stageA_exEvent,top_5_ex_event_companies,2,CIPLA
+2023,stageA_exEvent,top_5_ex_event_companies,3,BRITANNIA
+2023,stageA_exEvent,top_5_ex_event_companies,4,BEL
+2023,stageA_exEvent,top_5_ex_event_companies,5,TATAPOWER
+2023,stageA_exEvent,top_10_ex_event_companies,1,MAXHEALTH
+2023,stageA_exEvent,top_10_ex_event_companies,2,CIPLA
+2023,stageA_exEvent,top_10_ex_event_companies,3,BRITANNIA
+2023,stageA_exEvent,top_10_ex_event_companies,4,BEL
+2023,stageA_exEvent,top_10_ex_event_companies,5,TATAPOWER
+2023,stageA_exEvent,top_10_ex_event_companies,6,COALINDIA
+2023,stageA_exEvent,top_10_ex_event_companies,7,TATACOMM
+2023,stageA_exEvent,top_10_ex_event_companies,8,HINDZINC
+2023,stageA_exEvent,top_10_ex_event_companies,9,PERSISTENT
+2023,stageA_exEvent,top_10_ex_event_companies,10,BHARTIARTL
+2025,stageA_exEvent,top_1_ex_event_companies,1,BRITANNIA
+2025,stageA_exEvent,top_3_ex_event_companies,1,BRITANNIA
+2025,stageA_exEvent,top_3_ex_event_companies,2,HINDZINC
+2025,stageA_exEvent,top_3_ex_event_companies,3,CIPLA
+2025,stageA_exEvent,top_5_ex_event_companies,1,BRITANNIA
+2025,stageA_exEvent,top_5_ex_event_companies,2,HINDZINC
+2025,stageA_exEvent,top_5_ex_event_companies,3,CIPLA
+2025,stageA_exEvent,top_5_ex_event_companies,4,ABB
+2025,stageA_exEvent,top_5_ex_event_companies,5,TORNTPHARM
+2025,stageA_exEvent,top_10_ex_event_companies,1,BRITANNIA
+2025,stageA_exEvent,top_10_ex_event_companies,2,HINDZINC
+2025,stageA_exEvent,top_10_ex_event_companies,3,CIPLA
+2025,stageA_exEvent,top_10_ex_event_companies,4,ABB
+2025,stageA_exEvent,top_10_ex_event_companies,5,TORNTPHARM
+2025,stageA_exEvent,top_10_ex_event_companies,6,WIPRO
+2025,stageA_exEvent,top_10_ex_event_companies,7,MARUTI
+2025,stageA_exEvent,top_10_ex_event_companies,8,PERSISTENT
+2025,stageA_exEvent,top_10_ex_event_companies,9,BHARTIHEXA
+2025,stageA_exEvent,top_10_ex_event_companies,10,NAUKRI

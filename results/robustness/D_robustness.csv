@@ -1,0 +1,73 @@
+cohort,horizon_y,measure,k,view,n_companies,ret,x_Nifty 50,x_Nifty 500,beats_both,note,ret_pct
+2023,3,end,5,1. As reported (mean of the picks),5,0.6081608994982933,4.1x,2.3x,True,,60.8
+2023,3,end,5,2. Median of the picks,5,0.34887112999624614,2.4x,1.3x,True,less affected by one big winner,34.9
+2023,3,end,5,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),5,0.5751194177277799,3.9x,2.2x,True,limits both outliers,57.5
+2023,3,end,5,4. Without the best stock,4,0.30579645625625135,2.1x,1.1x,True,removed BEL,30.6
+2023,3,end,5,5. Without the worst stock,4,0.7329603496921938,4.9x,2.7x,True,removed BRITANNIA,73.3
+2023,3,end,5,6. Worst case of dropping any ONE pick,4,0.30579645625625135,2.1x,1.1x,True,removed BEL; still ahead of both indexes in 5 of 5 drop-one cases,30.6
+2023,3,end,5,"7. Event companies removed from the universe, re-ranked",5,0.6081608994982933,4.1x,2.3x,True,"MAXHEALTH, CIPLA, BRITANNIA, BEL, TATAPOWER",60.8
+2023,3,end,0,"8. ALL companies, equal weight (reference)",48,0.5552980286456856,3.7x,2.1x,True,,55.5
+2023,3,end,0,"9. ALL companies, median (reference)",48,0.4497252024249839,3.0x,1.7x,True,,45.0
+2023,3,end,0,10. ALL companies except event companies (reference),42,0.6316171210479057,4.3x,2.4x,True,,63.2
+2023,3,end,0,11. LOWEST 5 scored (reverse check),5,0.7369295335841816,5.0x,2.8x,True,"MARUTI, M&M, IDEA, BPCL, DIVISLAB",73.7
+2023,3,end,3,1. As reported (mean of the picks),3,0.2914382316762531,2.0x,1.1x,True,,29.1
+2023,3,end,3,2. Median of the picks,3,0.1690277171971828,1.1x,0.6x,False,less affected by one big winner,16.9
+2023,3,end,3,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),3,0.2914382316762531,2.0x,1.1x,True,limits both outliers,29.1
+2023,3,end,3,4. Without the best stock,2,0.13899540795993726,0.9x,0.5x,False,removed MAXHEALTH,13.9
+2023,3,end,3,5. Without the worst stock,2,0.38267579815303376,2.6x,1.4x,True,removed BRITANNIA,38.3
+2023,3,end,3,6. Worst case of dropping any ONE pick,2,0.13899540795993726,0.9x,0.5x,False,removed MAXHEALTH; still ahead of both indexes in 2 of 3 drop-one cases,13.9
+2023,3,end,3,"7. Event companies removed from the universe, re-ranked",3,0.2914382316762531,2.0x,1.1x,True,"MAXHEALTH, CIPLA, BRITANNIA",29.1
+2023,3,peak,5,1. As reported (mean of the picks),5,1.0752143380461041,3.1x,2.6x,True,,107.5
+2023,3,peak,5,2. Median of the picks,5,0.8478820233945725,2.4x,2.0x,True,less affected by one big winner,84.8
+2023,3,peak,5,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),5,1.0752143380461041,3.1x,2.6x,True,limits both outliers,107.5
+2023,3,peak,5,4. Without the best stock,4,0.733848193267095,2.1x,1.7x,True,removed BEL,73.4
+2023,3,peak,5,5. Without the worst stock,4,1.235625263892274,3.5x,2.9x,True,removed CIPLA,123.6
+2023,3,peak,5,6. Worst case of dropping any ONE pick,4,0.733848193267095,2.1x,1.7x,True,removed BEL; still ahead of both indexes in 5 of 5 drop-one cases,73.4
+2023,3,peak,5,"7. Event companies removed from the universe, re-ranked",5,1.0752143380461041,3.1x,2.6x,True,"MAXHEALTH, CIPLA, BRITANNIA, BEL, TATAPOWER",107.5
+2023,3,peak,0,"8. ALL companies, equal weight (reference)",48,1.152900673175805,3.3x,2.7x,True,,115.3
+2023,3,peak,0,"9. ALL companies, median (reference)",48,0.9600194817600555,2.8x,2.3x,True,,96.0
+2023,3,peak,0,10. ALL companies except event companies (reference),42,1.1703052020209777,3.4x,2.8x,True,,117.0
+2023,3,peak,0,11. LOWEST 5 scored (reverse check),5,1.210789604988617,3.5x,2.9x,True,"MARUTI, M&M, IDEA, BPCL, DIVISLAB",121.1
+2023,3,peak,3,1. As reported (mean of the picks),3,0.6958369165579358,2.0x,1.7x,True,,69.6
+2023,3,peak,3,2. Median of the picks,3,0.4525691000817329,1.3x,1.1x,True,less affected by one big winner,45.3
+2023,3,peak,3,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),3,0.6958369165579358,2.0x,1.7x,True,limits both outliers,69.6
+2023,3,peak,3,4. Without the best stock,2,0.44306986737157905,1.3x,1.1x,True,removed MAXHEALTH,44.3
+2023,3,peak,3,5. Without the worst stock,2,0.8269700575061912,2.4x,2.0x,True,removed CIPLA,82.7
+2023,3,peak,3,6. Worst case of dropping any ONE pick,2,0.44306986737157905,1.3x,1.1x,True,removed MAXHEALTH; still ahead of both indexes in 3 of 3 drop-one cases,44.3
+2023,3,peak,3,"7. Event companies removed from the universe, re-ranked",3,0.6958369165579358,2.0x,1.7x,True,"MAXHEALTH, CIPLA, BRITANNIA",69.6
+2025,1,end,5,1. As reported (mean of the picks),5,0.11631036416818563,1.24x*,1.17x*,True,,11.6
+2025,1,end,5,2. Median of the picks,5,0.17417939719673448,1.30x*,1.23x*,True,less affected by one big winner,17.4
+2025,1,end,5,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),5,0.11630969809391267,1.24x*,1.17x*,True,limits both outliers,11.6
+2025,1,end,5,4. Without the best stock,4,0.05831253484256224,1.17x*,1.11x*,True,removed TORNTPHARM,5.8
+2025,1,end,5,5. Without the worst stock,4,0.19185260070841292,1.32x*,1.25x*,True,removed BRITANNIA,19.2
+2025,1,end,5,6. Worst case of dropping any ONE pick,4,0.05831253484256224,1.17x*,1.11x*,True,removed TORNTPHARM; still ahead of both indexes in 5 of 5 drop-one cases,5.8
+2025,1,end,5,"7. Event companies removed from the universe, re-ranked",5,0.11631036416818563,1.24x*,1.17x*,True,"BRITANNIA, HINDZINC, CIPLA, ABB, TORNTPHARM",11.6
+2025,1,end,0,"8. ALL companies, equal weight (reference)",50,-0.030333332851803858,1.07x*,1.02x*,True,,-3.0
+2025,1,end,0,"9. ALL companies, median (reference)",50,-0.050552407900885665,1.05x*,1.00x*,False,,-5.1
+2025,1,end,0,10. ALL companies except event companies (reference),44,0.0013510382251384547,1.11x*,1.05x*,True,,0.1
+2025,1,end,0,11. LOWEST 5 scored (reverse check),5,0.10844920959933627,1.23x*,1.16x*,True,"COALINDIA, IDEA, DMART, TECHM, IOC",10.8
+2025,1,end,3,1. As reported (mean of the picks),3,-0.03834804709172505,1.07x*,1.01x*,True,,-3.8
+2025,1,end,3,2. Median of the picks,3,-0.10336495647918609,0.99x*,0.94x*,False,less affected by one big winner,-10.3
+2025,1,end,3,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),3,-0.03834804709172505,1.07x*,1.01x*,True,limits both outliers,-3.8
+2025,1,end,3,4. Without the best stock,2,-0.1446117692359548,0.95x*,0.90x*,False,removed HINDZINC,-14.5
+2025,1,end,3,5. Without the worst stock,2,0.035407220358774194,1.15x*,1.09x*,True,removed BRITANNIA,3.5
+2025,1,end,3,6. Worst case of dropping any ONE pick,2,-0.1446117692359548,0.95x*,0.90x*,False,removed HINDZINC; still ahead of both indexes in 2 of 3 drop-one cases,-14.5
+2025,1,end,3,"7. Event companies removed from the universe, re-ranked",3,-0.03834804709172505,1.07x*,1.01x*,True,"BRITANNIA, HINDZINC, CIPLA",-3.8
+2025,1,peak,5,1. As reported (mean of the picks),5,0.32046541856560584,5.3x,6.3x,True,,32.0
+2025,1,peak,5,2. Median of the picks,5,0.44884523178222624,7.5x,8.8x,True,less affected by one big winner,44.9
+2025,1,peak,5,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),5,0.32046541856560584,5.3x,6.3x,True,limits both outliers,32.0
+2025,1,peak,5,4. Without the best stock,4,0.272894023483204,4.5x,5.3x,True,removed HINDZINC,27.3
+2025,1,peak,5,5. Without the worst stock,4,0.3914264778421421,6.5x,7.7x,True,removed BRITANNIA,39.1
+2025,1,peak,5,6. Worst case of dropping any ONE pick,4,0.272894023483204,4.5x,5.3x,True,removed HINDZINC; still ahead of both indexes in 5 of 5 drop-one cases,27.3
+2025,1,peak,5,"7. Event companies removed from the universe, re-ranked",5,0.32046541856560584,5.3x,6.3x,True,"BRITANNIA, HINDZINC, CIPLA, ABB, TORNTPHARM",32.0
+2025,1,peak,0,"8. ALL companies, equal weight (reference)",50,0.23979071579194677,4.0x,4.7x,True,,24.0
+2025,1,peak,0,"9. ALL companies, median (reference)",50,0.1901940383790398,3.2x,3.7x,True,,19.0
+2025,1,peak,0,10. ALL companies except event companies (reference),44,0.2434837845443769,4.1x,4.8x,True,,24.3
+2025,1,peak,0,11. LOWEST 5 scored (reverse check),5,0.34278847423340586,5.7x,6.7x,True,"COALINDIA, IDEA, DMART, TECHM, IOC",34.3
+2025,1,peak,3,1. As reported (mean of the picks),3,0.2156365187168995,3.6x,4.2x,True,,21.6
+2025,1,peak,3,2. Median of the picks,3,0.09953737579602473,1.7x,1.9x,True,less affected by one big winner,10.0
+2025,1,peak,3,3. Winsorised (each stock capped at the 5th/95th percentile of all 50),3,0.2156365187168995,3.6x,4.2x,True,limits both outliers,21.6
+2025,1,peak,3,4. Without the best stock,2,0.06807927862774277,1.1x,1.3x,True,removed HINDZINC,6.8
+2025,1,peak,3,5. Without the worst stock,2,0.3051441873456189,5.1x,6.0x,True,removed BRITANNIA,30.5
+2025,1,peak,3,6. Worst case of dropping any ONE pick,2,0.06807927862774277,1.1x,1.3x,True,removed HINDZINC; still ahead of both indexes in 3 of 3 drop-one cases,6.8
+2025,1,peak,3,"7. Event companies removed from the universe, re-ranked",3,0.2156365187168995,3.6x,4.2x,True,"BRITANNIA, HINDZINC, CIPLA",21.6

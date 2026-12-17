@@ -1,0 +1,61 @@
+cohort,symbol,sector,qid,scope,status,score,enough,n_cited,n_sources
+2023,MAXHEALTH,Healthcare,L1,sector,insufficient,,False,2,3
+2023,MAXHEALTH,Healthcare,L2,sector,scored,0.85,True,3,3
+2023,MAXHEALTH,Healthcare,L3,sector,insufficient,,False,3,3
+2023,MAXHEALTH,Healthcare,L4,company,insufficient,,False,5,6
+2023,MAXHEALTH,Healthcare,L5,company,insufficient,,False,4,5
+2023,MAXHEALTH,Healthcare,L6,company,insufficient,,False,1,1
+2023,CIPLA,Healthcare,L1,sector,insufficient,,False,2,3
+2023,CIPLA,Healthcare,L2,sector,scored,0.85,True,3,3
+2023,CIPLA,Healthcare,L3,sector,insufficient,,False,3,3
+2023,CIPLA,Healthcare,L4,company,scored,0.75,True,4,6
+2023,CIPLA,Healthcare,L5,company,scored,0.65,True,3,3
+2023,CIPLA,Healthcare,L6,company,insufficient,,False,2,2
+2023,BRITANNIA,FMCG,L1,sector,insufficient,,False,2,3
+2023,BRITANNIA,FMCG,L2,sector,scored,0.6,True,3,3
+2023,BRITANNIA,FMCG,L3,sector,scored,0.6,True,3,3
+2023,BRITANNIA,FMCG,L4,company,insufficient,,False,1,1
+2023,BRITANNIA,FMCG,L5,company,insufficient,,False,2,4
+2023,BRITANNIA,FMCG,L6,company,no_sources,,False,0,0
+2023,BEL,Capital Goods,L1,sector,insufficient,,False,2,4
+2023,BEL,Capital Goods,L2,sector,scored,0.65,True,3,3
+2023,BEL,Capital Goods,L3,sector,scored,0.6,True,3,3
+2023,BEL,Capital Goods,L4,company,no_sources,,False,0,0
+2023,BEL,Capital Goods,L5,company,insufficient,,False,3,3
+2023,BEL,Capital Goods,L6,company,no_sources,,False,0,0
+2023,TATAPOWER,Power,L1,sector,insufficient,,False,3,3
+2023,TATAPOWER,Power,L2,sector,insufficient,,False,4,5
+2023,TATAPOWER,Power,L3,sector,insufficient,,False,2,4
+2023,TATAPOWER,Power,L4,company,scored,0.8,True,1,1
+2023,TATAPOWER,Power,L5,company,insufficient,,False,1,1
+2023,TATAPOWER,Power,L6,company,scored,0.85,True,1,1
+2025,BRITANNIA,FMCG,L1,sector,insufficient,,False,1,4
+2025,BRITANNIA,FMCG,L2,sector,insufficient,,False,3,3
+2025,BRITANNIA,FMCG,L3,sector,scored,0.65,True,3,3
+2025,BRITANNIA,FMCG,L4,company,scored,0.8,True,3,3
+2025,BRITANNIA,FMCG,L5,company,scored,0.75,True,3,3
+2025,BRITANNIA,FMCG,L6,company,scored,0.75,True,5,5
+2025,HINDZINC,Metals & Mining,L1,sector,insufficient,,False,2,4
+2025,HINDZINC,Metals & Mining,L2,sector,scored,0.85,True,3,4
+2025,HINDZINC,Metals & Mining,L3,sector,insufficient,,False,4,4
+2025,HINDZINC,Metals & Mining,L4,company,insufficient,,False,1,1
+2025,HINDZINC,Metals & Mining,L5,company,insufficient,,False,1,1
+2025,HINDZINC,Metals & Mining,L6,company,scored,0.75,True,3,3
+2025,CIPLA,Healthcare,L1,sector,insufficient,,False,3,3
+2025,CIPLA,Healthcare,L2,sector,scored,0.75,True,4,4
+2025,CIPLA,Healthcare,L3,sector,scored,0.6,True,2,2
+2025,CIPLA,Healthcare,L4,company,scored,0.75,True,4,4
+2025,CIPLA,Healthcare,L5,company,scored,0.6,True,4,4
+2025,CIPLA,Healthcare,L6,company,scored,0.7,True,3,4
+2025,ABB,Capital Goods,L1,sector,insufficient,,False,3,4
+2025,ABB,Capital Goods,L2,sector,scored,0.75,True,4,4
+2025,ABB,Capital Goods,L3,sector,insufficient,,False,3,3
+2025,ABB,Capital Goods,L4,company,scored,0.75,True,2,2
+2025,ABB,Capital Goods,L5,company,scored,0.65,True,2,2
+2025,ABB,Capital Goods,L6,company,scored,0.85,True,3,3
+2025,TORNTPHARM,Healthcare,L1,sector,insufficient,,False,3,3
+2025,TORNTPHARM,Healthcare,L2,sector,scored,0.75,True,4,4
+2025,TORNTPHARM,Healthcare,L3,sector,scored,0.6,True,2,2
+2025,TORNTPHARM,Healthcare,L4,company,insufficient,,False,1,1
+2025,TORNTPHARM,Healthcare,L5,company,scored,0.3,True,3,3
+2025,TORNTPHARM,Healthcare,L6,company,insufficient,,False,2,2

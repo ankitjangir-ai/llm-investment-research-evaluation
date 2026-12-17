@@ -1,0 +1,17 @@
+{
+ "created": "2026-12-17 16:59:57.712763",
+ "stage_a_files": {
+  "method_scores.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_A_Backtest/_stageA_unzipped/run_18/part5_scoring/method_scores.csv",
+   "sha256": "c3aec9801af59ecb441a24eb0e6be41a62bb41e29f4a7d52a429f8e044616e47"
+  },
+  "ablation_scores.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_A_Backtest/_stageA_unzipped/run_18/part5_scoring/ablation_scores.csv",
+   "sha256": "c81331152d1e05b65e48744ef12ec508e0fb2746e63059faa977d25bc7204d72"
+  },
+  "final_selections.csv": {
+   "path": "/content/drive/MyDrive/LLMFA/Stage_A_Backtest/_stageA_unzipped/run_18/part5_scoring/final_selections.csv",
+   "sha256": "80f03b66277259f733370c7f9f808c975deee0fe58dbcac1a022b6b4a13cda4f"
+  }
+ }
+}

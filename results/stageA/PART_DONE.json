@@ -1,0 +1,53 @@
+{
+ "part": 5,
+ "title": "scoring and top-K",
+ "run": "run_18",
+ "finished": "2026-12-17 16:51:32.333823",
+ "cohorts": [
+  2025,
+  2023
+ ],
+ "info": {
+  "cohorts_scored": [
+   2023,
+   2025
+  ],
+  "files": [
+   "run_config_stage1.json",
+   "extraction_status.csv",
+   "stage1_skipped.csv",
+   "stage1_inputs_log.csv",
+   "stage1_scores_all_cohorts.csv",
+   "stage1_topk_all_cohorts.csv",
+   "q22_governance.csv",
+   "q22_evidence.csv",
+   "stage1_metric_coverage.csv",
+   "qual_answers.csv",
+   "hybrid_scores_all_cohorts.csv",
+   "hybrid_topk_all_cohorts.csv",
+   "method_scores.csv",
+   "direction_applied.csv",
+   "method_topk.csv",
+   "fs_raw.csv",
+   "report_tone_raw.csv",
+   "final_selections.csv",
+   "ablation_scores.csv",
+   "ablation_topk.csv",
+   "ablation_summary.csv",
+   "data_quality_flags.csv",
+   "rescued_values.csv",
+   "stage1_scores_cohort_2025.csv",
+   "stage1_item_parts_cohort_2025.csv",
+   "stage1_submetrics_cohort_2025.csv",
+   "stage1_topk_cohort_2025.csv",
+   "hybrid_scores_cohort_2025.csv",
+   "hybrid_topk_cohort_2025.csv",
+   "stage1_scores_cohort_2023.csv",
+   "stage1_item_parts_cohort_2023.csv",
+   "stage1_submetrics_cohort_2023.csv",
+   "stage1_topk_cohort_2023.csv",
+   "hybrid_scores_cohort_2023.csv",
+   "hybrid_topk_cohort_2023.csv"
+  ]
+ }
+}

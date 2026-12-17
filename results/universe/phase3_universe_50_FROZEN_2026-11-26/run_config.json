@@ -1,0 +1,128 @@
+{
+  "T0": "2025-11-03",
+  "sell_date": "2026-11-03",
+  "amfi_period": "six months ended 30 Jun 2025",
+  "amfi_file": "AMFI_30Jun2025.xlsx",
+  "nifty_file": "ind_nifty500list.csv",
+  "exclude_sectors": [
+    "Financial Services"
+  ],
+  "n_sectors": 10,
+  "min_per_sector": 5,
+  "target_per_sector": 5,
+  "max_rank_scan": 10,
+  "list_before": "2023-04-01",
+  "need_fys": [
+    2023,
+    2024,
+    2025
+  ],
+  "need_currency": "INR",
+  "report_lag_days": 120,
+  "corporate_action_rule": "exclude if a demerger of the company is effective and its record date is after the period end of the latest annual report public before T0 and on/before the sell date",
+  "corporate_action_register": [
+    {
+      "symbol": "TMPV",
+      "type": "demerger",
+      "status": "effective",
+      "record_date": "2025-10-14",
+      "detail": "Demerger of the Tata Motors commercial-vehicle business. The FY reports describe the combined Tata Motors; the stock traded at T0 is passenger vehicles only."
+    },
+    {
+      "symbol": "VEDL",
+      "type": "demerger",
+      "status": "effective",
+      "record_date": "2026-05-01",
+      "detail": "Demerger of Vedanta Limited."
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "type": "demerger",
+      "status": "effective",
+      "record_date": "2025-12-05",
+      "detail": "Demerger of the ice-cream business into Kwality Wall's."
+    },
+    {
+      "symbol": "SIEMENS",
+      "type": "demerger",
+      "status": "effective",
+      "record_date": "2025-04-07",
+      "detail": "Demerger of the energy business into Siemens Energy India."
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "type": "demerger",
+      "status": "pending",
+      "record_date": null,
+      "detail": "Board approved a consumer-finance demerger (Harita ARC) on 28 Oct 2026; appointed date proposed Jul 2027; record date not set."
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "type": "merger_surviving_acquirer",
+      "status": "effective",
+      "record_date": "2026-07-17",
+      "detail": "Acquirer in the JB Chemicals merger (effective 8 Jul 2026, record date 17 Jul 2026); the deal was public before T0."
+    },
+    {
+      "symbol": "HINDALCO",
+      "type": "asset_sale_by_subsidiary",
+      "status": "pending",
+      "record_date": null,
+      "detail": "Subsidiary Novelis agreed on 14 Nov 2026 to sell two China units (about 1% of sales)."
+    }
+  ],
+  "universe_symbols": [
+    "ABB",
+    "ADANIENT",
+    "ADANIGREEN",
+    "ADANIPOWER",
+    "BAJAJ-AUTO",
+    "BEL",
+    "BHARTIARTL",
+    "BPCL",
+    "BRITANNIA",
+    "CGPOWER",
+    "CIPLA",
+    "COALINDIA",
+    "DIVISLAB",
+    "DMART",
+    "EICHERMOT",
+    "ETERNAL",
+    "GODREJCP",
+    "HAL",
+    "HINDALCO",
+    "HINDZINC",
+    "IDEA",
+    "INDHOTEL",
+    "INDUSTOWER",
+    "IOC",
+    "ITC",
+    "ITI",
+    "JSWSTEEL",
+    "LTM",
+    "M&M",
+    "MARUTI",
+    "MAXHEALTH",
+    "MAZDOCK",
+    "NAUKRI",
+    "NTPC",
+    "ONGC",
+    "PERSISTENT",
+    "POWERGRID",
+    "RELIANCE",
+    "SUNPHARMA",
+    "TATACOMM",
+    "TATAPOWER",
+    "TATASTEEL",
+    "TCS",
+    "TECHM",
+    "TORNTPHARM",
+    "TRENT",
+    "TVSMOTOR",
+    "UNITDSPR",
+    "VBL",
+    "WIPRO"
+  ],
+  "universe_fingerprint_sha256": "88d5e915a595aad9ca9b8c0b84d3d0c2fb2f70d66307e01172139c7cdde841a0",
+  "run_date": "2026-11-26"
+}

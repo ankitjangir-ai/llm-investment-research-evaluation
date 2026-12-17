@@ -1,0 +1,11 @@
+sector_rank,industry,total_mcap_cr,n_companies,largest_company,share_of_eligible_cap_%,passes_min_companies
+1,Information Technology,3672002.8192740623,24,Tata Consultancy Services Ltd.,12.987801578715917,True
+2,Oil Gas & Consumable Fuels,3163798.0686835414,17,Reliance Industries Ltd,11.190291395067588,True
+3,Capital Goods,2668699.5963182505,66,Hindustan Aeronautics Limited,9.439137859113336,True
+4,Automobile and Auto Components,2623308.6284724833,39,Maruti Suzuki India  Ltd.,9.278590900719864,True
+5,Fast Moving Consumer Goods,2550719.9397883555,28,Hindustan Unilever Ltd.,9.02184613992063,True
+6,Healthcare,2334972.2849772763,42,Sun Pharmaceutical Industries Ltd.,8.258750938290707,True
+7,Power,1644191.5995909914,17,NTPC Limited,5.815473272730492,True
+8,Metals & Mining,1620260.9246302468,17,Adani Enterprises Ltd.,5.730830947184472,True
+9,Telecommunication,1412942.6878301324,11,Bharti Airtel  Ltd.,4.997550430874456,True
+10,Consumer Services,1343323.0454337075,19,Avenue Supermarts Limited,4.751307128260466,True
