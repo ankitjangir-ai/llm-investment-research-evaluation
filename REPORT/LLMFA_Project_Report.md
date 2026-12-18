@@ -144,6 +144,19 @@ Index returns: cohort 2025, 1 year: Nifty 50 -9.7%, Nifty 500 -4.7% (both fell).
 
 `*` = the index return was below 5%, so the figure is the ratio of ending values (100 rupees in the portfolio vs 100 rupees in the index). In the 1-year window both indexes fell while the top 5 rose; in plain terms the top 5 was +11.6% against -9.7% (Nifty 50) and -4.7% (Nifty 500).
 
+**All portfolios in one table** (equal weight, buy and hold; 1 year = cohort 2025, 3 years = cohort 2023; peak = best-case ceiling, not a return):
+
+| Portfolio | 1 year, end | 3 years, end | 1 year, peak | 3 years, peak |
+|---|---:|---:|---:|---:|
+| Top 3 | -3.8% | +29.1% | +21.6% | +69.6% |
+| Top 5 | +11.6% | +60.8% | +32.0% | +107.5% |
+| Top 10 | -1.8% | +66.0% | +23.4% | +108.3% |
+| Best company of each sector | -7.2% | +68.5% | +20.4% | +136.1% |
+| Nifty 50 | -9.7% | +14.8% | +6.0% | +34.8% |
+| Nifty 500 | -4.7% | +26.7% | +5.1% | +42.0% |
+| *Baseline: lowest 5 by score* | +10.8% | +73.7% | +34.3% | +121.1% |
+| *Baseline: all 50 companies, equal weight* | -3.0% | +55.5% | +24.0% | +115.3% |
+
 **The picks (best score first):**
 
 - 2025 top 5: BRITANNIA, HINDZINC, CIPLA, ABB, TORNTPHARM (top 3: the first three).

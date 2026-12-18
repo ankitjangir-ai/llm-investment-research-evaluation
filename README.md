@@ -28,6 +28,21 @@ Top 5 portfolio against the indexes (equal weight, buy and hold):
 - **1 year:** both indexes fell while the top 5 rose, about 21 percentage points ahead of the Nifty 50 and 16 ahead of the Nifty 500. (As ratios of ending values this is 1.24x and 1.17x.)
 - **3 years:** the top 5 returned 4.1x the Nifty 50's return and 2.3x the Nifty 500's.
 
+All portfolios, equal weight, buy and hold (1 year = cohort 2025, 3 years = cohort 2023):
+
+| Portfolio | 1 year, end | 3 years, end | 1 year, peak | 3 years, peak |
+|---|---:|---:|---:|---:|
+| Top 3 | -3.8% | +29.1% | +21.6% | +69.6% |
+| Top 5 | +11.6% | +60.8% | +32.0% | +107.5% |
+| Top 10 | -1.8% | +66.0% | +23.4% | +108.3% |
+| Best company of each sector | -7.2% | +68.5% | +20.4% | +136.1% |
+| Nifty 50 | -9.7% | +14.8% | +6.0% | +34.8% |
+| Nifty 500 | -4.7% | +26.7% | +5.1% | +42.0% |
+| *Baseline: lowest 5 by score* | +10.8% | +73.7% | +34.3% | +121.1% |
+| *Baseline: all 50 companies, equal weight* | -3.0% | +55.5% | +24.0% | +115.3% |
+
+*End* is the return at the exit date (1 October 2026). *Peak* is the highest close inside the window against the entry close, averaged across the picks. It is a best-case ceiling that cannot be earned, because every stock would have to be sold at its own high. Per-company end and peak returns are in `results/stageD_backtest/backtest_notebook/results/D_holdings.csv`.
+
 **This is not evidence that the score picks winners.** The lowest-scored 5 did about as well, the rank correlation between score and later return is negative (-0.16 to -0.23, intervals include 0), and the 2023 result leans heavily on one stock (BEL). The live-news check added nothing reliable. Two cohorts and 50 companies are a small sample. Full results, baselines, robustness and all limitations are in [`REPORT/LLMFA_Project_Report.md`](REPORT/LLMFA_Project_Report.md).
 
 ## Repository layout
